@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE settings
+.idea/
+
+# macOS
+.DS_Store
+
+# Generated output files
+*_temiz*.csv
+*_temiz*.xlsx
+
+# Local test scripts
+test_kurulum.py
