@@ -1,4 +1,5 @@
-from dosya_islemleri import dosya_yolu_al
+import duckdb
+from dosya_islemleri import dosya_yolu_al, dosyayi_yukle, dosya_bilgisi_goster
 
 
 def main():
@@ -12,9 +13,11 @@ def main():
         print("Görüşmek üzere! 👋")
         return
 
-    print(f"\n✅ Dosya bulundu: {yol.name}")
-    print(f"   Klasör : {yol.parent}")
-    print(f"   Uzantı : {yol.suffix}")
+    con = duckdb.connect()
+
+    print(f"\n⏳ {yol.name} yükleniyor...")
+    dosyayi_yukle(con, yol)
+    dosya_bilgisi_goster(con, yol)
 
 
 if __name__ == "__main__":

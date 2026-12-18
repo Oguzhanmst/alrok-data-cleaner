@@ -1,4 +1,5 @@
 from pathlib import Path
+import duckdb
 
 DESTEKLENEN_UZANTILAR = [".csv", ".xlsx"]
 
@@ -29,3 +30,39 @@ def dosya_yolu_al():
             continue
 
         return yol
+
+
+def dosyayi_yukle(con, yol):
+    guvenli_yol = str(yol).replace("'", "''")
+    uzanti = yol.suffix.lower()
+
+    if uzanti == ".csv":
+        okuma = f"read_csv('{guvenli_yol}')"
+    elif uzanti == ".xlsx":
+        con.execute("INSTALL excel")
+        con.execute("LOAD excel")
+        okuma = f"read_xlsx('{guvenli_yol}', stop_at_empty = false)"
+
+    con.execute(f"CREATE OR REPLACE TABLE veri AS SELECT * FROM {okuma}")
+
+
+def dosya_bilgisi_goster(con, yol):
+    toplam_satir = con.execute("SELECT COUNT(*) FROM veri").fetchall()[0][0]
+    benzersiz_satir = con.execute("SELECT COUNT(*) FROM (SELECT DISTINCT * FROM veri)").fetchall()[0][0]
+    sutun_sayisi = len(con.execute("DESCRIBE veri").fetchall())
+    boyut_kb = yol.stat().st_size / 1024
+
+    print("\n" + "-" * 40)
+    print("📄 DOSYA BİLGİLERİ")
+    print("-" * 40)
+    print(f"Dosya adı        : {yol.name}")
+    print(f"Boyut            : {boyut_kb:.1f} KB")
+    print(f"Satır sayısı     : {toplam_satir}")
+    print(f"Sütun sayısı     : {sutun_sayisi}")
+    print(f"Tekrar eden satır: {toplam_satir - benzersiz_satir}")
+
+    print("\nSütunlar ve veri tipleri:")
+    con.sql("SELECT column_name AS sutun, column_type AS tip FROM (DESCRIBE veri)").show()
+
+    print("İlk 5 satır:")
+    con.sql("SELECT * FROM veri LIMIT 5").show()

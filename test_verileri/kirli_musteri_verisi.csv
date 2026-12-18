@@ -1,0 +1,1071 @@
+Müşteri ID,Ad,Soyad,Cinsiyet,Doğum Tarihi,Yaş,Şehir,Telefon,E-posta,Üyelik Tarihi,Üyelik Tipi,Aktif mi?,Toplam Harcama (TL),Son Sipariş Tutarı,Puan,Notlar
+M0001,Ahmet,Aydın,Erkek,25.01.1970,56,Kayseri,0552 809 02 93,ahmet.aydin@hotmail.com,2020-02-03,standart,,794.57,736.35,3,
+M0002,Emre,Şahin,E,1979-11-27,47,Kayseri,0541 696 04 53,emre.sahin@outlook.com,03.11.2025,Standart,Hayır,"17614,30",722.30,4,VIP müşteri
+M0003,Dilek,Kurt,kadın,1969-03-09,57,ISTANBUL,5535408072, dilek.kurt@yahoo.com ,08/06/2021,Standart,Hayır,"10.029,12 TL","2743,75",4,
+M0004,Zeynep,Aslan,K,24/01/1993,33,Trabzon,(0538) 939-8441, zeynep.aslan@gmail.com ,17.11.2019,Standart,1,"17007,09","2.660,13 TL",5,İade talebi var
+M0005,Oğuzhan,Arslan,E,1986-09-06,150,Bursa,,oguzhan.arslan@hotmail.com,2021-11-21,premium ,Evet,6021.79,282.33,3,
+M0006,Ali,Özkan,E,1969-04-04,-5,ankara,+90 543 6944126, ali.ozkan@yahoo.com ,21/11/2015,Standart,Evet,"6.961,93 TL",1640.74,4,
+M0007,Elif ,Kurt,Kadın,07/08/1983,43,Eskisehir,0558 198 37 38,,2019-08-10,premium ,Evet,2447.72,1644.73,,
+M0008,Emre,Kaya,erkek,2002-10-03,24, İstanbul,0548 977 08 38,emre.kaya@outlook.com,2026-06-08,Standart,0,"2002,79","1.805,35 TL",2,
+M0009,ŞEYMA,Özkan,K,1961-03-09,65,ankara,0533 360 79 83,seyma.ozkan@hotmail.com,21/11/2018,premium ,E,,2509,3,
+M0010,Serkan,Aydın,ERKEK,1957-07-05,0,trabzon,(0541) 166-9324,serkan.aydin@hotmail.com,12.02.2025,GOLD,H,"14022,67",,1,
+M0011,Çağrı,Yıldız,erkek,01.04.1981,150,Antalya,0542 650 73 21,,2019-06-21,standart,Evet,19684.36,,4,
+M0012,Hüseyin,Kaya,ERKEK,1961-06-14,65,Kayseri,5516539837,huseyin.kaya@gmail.com,10.09.2019,standart,true,"9629,89","801,43 TL",3,
+M0013,Merve,Yıldız,K,1994-11-03,32,Antalya,0551 662 35 25,merve.yildiz@hotmail.com,2018-04-05,Gold,Hayır,"10747,20","1981,38",4,"Adres değişti, kontrol edilecek"
+M0014,Gül,Özkan,kadın,1967-03-26,59,İstanbul,,gul.ozkan@yahoo.com,14.09.2026,premium ,Evet,"19460,51","2.422,12 TL",3,
+M0015,Serkan,Aydın,ERKEK,2004-07-14,22,ANKARA,0544 797 55 34,serkan.aydin@yahoo.com,01/12/2024,GOLD,Hayır,5862.34,2684.43,4,VIP müşteri
+M0016,Serkan,Aslan,erkek,1989-07-19,37,Eskişehir,5302408404, serkan.aslan@hotmail.com ,2017-01-09,Gold,Hayır,6823.38,"1197,13",3,VIP müşteri
+M0017,Ebru,Aslan,Kadın,16.03.1971,55,Konya,+90 548 4656838,EBRU.ASLAN@OUTLOOK.COM,20/10/2017,Standart,hayir,16253,,4,
+M0018,Uğur,Özdemir,erkek,17.02.1991,35,ankara,(0530) 804-7416,ugur.ozdemir@gmail.com,2020-11-27,Standart,true,2547.53,"2.558,37 TL",1,Telefonla ulaşılamadı
+M0019,Ceren,Kurt,K,2004-03-16,22,Konya,0555 533 44 34,ceren.kurt@outlook.com,2023-04-03,GOLD,Hayır,"20.768,28 TL",2650.81,4,"Adres değişti, kontrol edilecek"
+M0020,Murat,Çetin,E,2005-12-07,150,Kayseri,,murat.cetin@hotmail.com,09.08.2026,Premium,Evet,11831,1305.24,4,
+M0021,Ayşe,Kurt,kadın,1963-02-13,63,Eskişehir,0548 189 94 11,ayse.kurt@outlook.com,18.02.2018,Gold,hayir,"21.817,99 TL","1.434,72 TL",1,"Adres değişti, kontrol edilecek"
+M0022,Şeyma,Aslan,Kadın,1974-05-02,52, Bursa ,5525743227,seyma.aslan@yahoo.com,26.05.2018,Gold,true,5275.63,513.32,1,
+M0023,  Serkan,Çelik,E,1959-10-09,67,Eskişehir,,serkan.celik@outlook.com,17.08.2017,Premium,Evet,,"1.237,40 TL",4,"Adres değişti, kontrol edilecek"
+M0024,Murat,Doğan,E,27/09/1981,45,ADANA,+90 551 8750676,murat.dogan@hotmail.com,2024-08-21,Standart,evet,7205.44,2450.02,5,
+M0025,İrem,Kara,Kadın,1962-07-27,0,trabzon,+90 545 5089126,irem.kara@hotmail.com,24/09/2024,Standart,E,"2330,23",2743,3,
+M0026,Emre,Aydın,ERKEK,1955-10-13,71,Izmir,0554 789 16 62,emre.aydin@yahoo.com,22.07.2021,Standart,Hayır,,1678.16,5,Kampanya ile geldi
+M0027,Fatma,Çetin,kadin,21.06.1961,65,İzmir,(0554) 918-6400,fatma.cetin@gmail.com,22/11/2018,Gold,false,11737.27,,5,Telefonla ulaşılamadı
+M0028,Mehmet,ÇETIN,,1965-08-19,61,ISTANBUL,+90 544 5261032, mehmet.cetin@gmail.com ,2022-05-22,Standart,Hayır,,,3,
+M0029,İbrahim, Aydın,ERKEK,25.05.1984,42,ankara,0549 691 09 64,ibrahim.aydin@hotmail.com,25.12.2025,Standart,0,9534.11,"922,82",10,
+M0030,Büşra,Kaya,K,24/05/1992,34,Adana,+90 555 2932227,busra.kaya@gmail.com,24.11.2018,GOLD,,5019,2635.56,5,VIP müşteri
+M0031,Özge,Şahin,kadin,10.12.1984,42,Konya,0533 334 50 69,ozge.sahin@gmail.com,2022-02-04,Standart,true,"16.870,91 TL","1877,66",4,Kurumsal fatura istiyor
+M0032,Emre,Aslan,Erkek,1992-09-21,34,Eskisehir,0542 562 85 22,emre.aslangmail.com,2022-02-22,Standart,Evet,"10202,90",146.51,4,
+M0033,Ali,Demir,erkek,2003-03-01,23,Konya,5554991829,ali.demir@gmail.com,2015-03-24,Standart,false,19716.09,"867,96 TL",3,
+M0034,Mehmet,Çetin,E,1987-06-20,39,Eskisehir,5345614002,mehmet.cetin@outlook.com,2024-09-10,GOLD,Evet,"24100,65",1463.00,4,Telefonla ulaşılamadı
+M0035,Çağrı,Kurt,ERKEK,2001-02-03,25,konya,(0553) 725-1976,cagri.kurt@gmail.com,11.09.2023,GOLD,1,9968,,3,VIP müşteri
+M0036,Can,Kaya,erkek,22.10.1973,53,Izmir,0538 148 57 53,can.kayaoutlook.com,06/01/2020,GOLD,Evet,5606.12,"2543,85",4,
+M0037,özge,Yıldırım,K,1979-10-15,47,Kayseri,0536 959 57 44,ozge.yildirim@yahoo.com,2025-11-19,Premium,Evet,22083.55,,,
+M0360,Fatma,Şahin,Kadın,16.12.1964,62,IZMIR,0554 536 20 68,fatma.sahin@yahoo.com,2022-12-09,Standart,hayir,10322.33,"2.743,28 TL",2,
+M0038,  Emine,Yıldırım,Kadın,2004-02-28,22,Eskisehir,5437785090,emine.yildirim@yahoo.com,2021-01-11,premium ,,"10766,38",1621.12,5,VIP müşteri
+M0039,Ali,Aslan,E,1992-04-04,34,bursa,5363910830,ali.aslan@gmail.com,15.08.2025,premium ,0,,"1.918,01 TL",5,Telefonla ulaşılamadı
+M0040,Hasan,Arslan,E,1964-10-20,62,Kayseri,+90 544 1688246,hasan.arslan@hotmail.com,05/09/2022,premium ,Evet,8798,1412,,Kurumsal fatura istiyor
+M0041,  Gül,Yıldız,kadın,09.05.1957,69,konya,0551 352 28 45,gul.yildizhotmail.com,23.11.2019,Standart,H,"22948,42",2334.67,5,İade talebi var
+M0042,Ceren,Arslan,Kadın,28.05.1963,63,ADANA,0546 983 37 34, ceren.arslan@outlook.com ,2024-03-20,Standart,Evet,455,"2855,95",4,
+M0043,Ahmet,Aslan,E,1978-08-25,48,Eskişehir,+90 542 9437374,AHMET.ASLAN@HOTMAIL.COM,2024-03-28,premium ,,13350.28,,5,Kurumsal fatura istiyor
+M0044,Serkan,Şahin,erkek,1973-02-12,53,Adana,(0540) 266-2338,SERKAN.SAHIN@OUTLOOK.COM,10/01/2017,premium ,false,23660,"1380,83",1,"Adres değişti, kontrol edilecek"
+M0045,Ayşe,Demir,kadin,1956-11-17,70,ANKARA,0552 340 88 19,ayse.demir@gmail.com,2018-10-14,Standart,Hayır,,753.40,2,İade talebi var
+M0046,Çağrı,Koç,E,06.11.1990,,ANTALYA,,cagri.koc@yahoo.com,23.02.2017,premium ,Evet,406.06,1067.17,5,
+M0047,Hasan,Özdemir,Erkek,11/07/1987,39,bursa,+90 545 9347057,HASAN.OZDEMIR@OUTLOOK.COM,2026-07-03,Standart,Hayır,8924.35,2604.10,5,
+M0048,hüseyin,Çetin,ERKEK,05.01.1993,33,Istanbul,0551 835 13 20,huseyin.cetin@gmail.com,2025-06-12,Standart,H,21750.93,"2.994,54 TL",1,
+M0049,Ceren,Demir,K,1991-12-16,35,Bursa,+90 534 2242387,,2025-06-22,Standart,Hayır,"647,83 TL",1577,5,
+M0050,uğur,Yıldız,erkek,14.09.2005,21,bursa,0556 223 73 31,ugur.yildiz@outlook.com,2022-08-22,Standart,,"657,10","1138,29",2,
+M0051,Mustafa,Aslan,erkek,1987-03-21,39,Antalya,+90 547 2567468,mustafa.aslan@hotmail.com,06.03.2024,standart,,,715.14,5,
+M0052,Gül, Özkan,Kadın,1971-08-14,55,Eskisehir,5366707484, gul.ozkan@outlook.com ,2020-12-28,GOLD,Evet,"13639,44","941,18 TL",4,
+M0053,Büşra,Şahin,,1972-08-10,54,ADANA,+90 532 7597509,busra.sahin@hotmail.com,2020-01-02,premium ,E,"6.206,76 TL",521,5,VIP müşteri
+M0054,Emine,Doğan,,18/06/2003,,Trabzon,0554 342 04 04,emine.dogan@yahoo.com,05.01.2015,premium ,Hayır,"9.063,09 TL","1189,73",2,İade talebi var
+M0055,Dilek,Şimşek,K,10.10.1975,51,Kayseri,5531447065,,08.10.2024,premium ,Evet,"12.682,87 TL","1495,05",1,VIP müşteri
+M0056,Gül,Öztürk,kadin,1957-11-16,69,konya,+90 540 3905518,gul.ozturk@outlook.com,22.12.2025,Premium,H,"3.785,78 TL",,1,
+M0057,Ali,Özdemir,E,2004-03-10,22,eskisehir,0552 232 58 93,ali.ozdemir@yahoo.com,2026-08-07,Premium,Hayır,"14012,19",2178.91,3,Kampanya ile geldi
+M0058,Ali,Öztürk,Erkek,1958-08-21,68,Ankara ,0539 638 82 99,ali.ozturkgmail.com,2016-11-19,Standart,Evet,"8.257,34 TL",2059,3,
+M0059,İbrahim,Kara,Erkek,1966-09-15,60,ISTANBUL,0555 288 98 99,ibrahim.kara@yahoo.com,01.03.2026,Premium,H,"14199,05",2949.83,3,Kampanya ile geldi
+M0060,Uğur,Kılıç,erkek,1982-05-21,44,Izmir,5372042273,ugur.kilic@yahoo.com,17/11/2021,Premium,false,8090.04,,5,
+M0061,Elif,Öztürk,K,1963-02-19,63,ADANA,0556 948 06 65,elif.ozturk@hotmail.com,04.08.2023,premium ,Evet,18933,"2.485,53 TL",2,
+M0062,Özge, Aslan,K,1984-01-10,42,İSTANBUL,(0554) 327-2119,ozge.aslan@yahoo.com,28/08/2021,GOLD,true,-6361.43,,2,İade talebi var
+M0063,Ebru,Doğan,kadın,24.04.1962,64,İstanbul,5318033690,ebru.dogan@gmail.com,2016-02-20,Standart,evet,"24462,27","2.171,33 TL",4,
+M0064,Çağrı ,Kaya,E,1963-09-16,63,Kayseri,(0541) 739-4713,cagri.kaya@outlook.com,2021-03-10,premium ,evet,5922,2957.80,5,Kurumsal fatura istiyor
+M0065,büşra,Kaya,kadin,07.02.1990,36,bursa,+90 548 4640933,busra.kaya@outlook.com,07/04/2015,Standart,false,,"2.770,57 TL",4,
+M0066,Can,Yıldırım,ERKEK,1980-06-11,46,Eskisehir,5484712363,can.yildirim@gmail.com,2024-10-24,Standart,evet,16218.03,1110.95,4,
+M0067,Gül,Arslan,kadin,27.02.1971,55,Eskişehir,+90 554 1107102,gul.arslan@hotmail.com,2017-01-07,standart,Evet,"18319,31","462,88",3,Kampanya ile geldi
+M0068,Burak,Kara,E,1956-04-20,,trabzon,0556 694 65 34,burak.kara@yahoo.com,2021-08-19,Gold,E,"428,56",2038,2,Telefonla ulaşılamadı
+M0069,Burak,Kaya,Erkek,28.04.1960,66,İzmir,0548 897 75 71,burak.kaya@gmail.com,19.09.2019,Standart,,12496.46,,2,Kampanya ile geldi
+M0070,ebru,Kılıç,kadin,20.06.1959,67,trabzon,,ebru.kilic@outlook.com,2019-08-16,GOLD,true,9596.16,"2.381,97 TL",5,VIP müşteri
+M0071,Şeyma,Özdemir,kadın,1970-09-18,56,ADANA,0533 144 06 01,seyma.ozdemir@gmail.com,2020-07-01,GOLD,hayir,9017.51,,2,
+M0072,Mustafa,Kılıç,Erkek,1965-03-10,61,Izmir,(0542) 657-3679,MUSTAFA.KILIC@YAHOO.COM,2020-08-11,Standart,E,6899.05,,4,
+M0073,Zeynep,Kılıç,kadın,15/12/1975,51,konya,(0536) 835-6053,ZEYNEP.KILIC@GMAIL.COM,2021-11-16,Premium,evet,7007.50,1126.80,3,VIP müşteri
+M0074,Mehmet,Çetin,ERKEK,21.03.1993,33,Trabzon,,,2021-02-01,Gold,Hayır,"19768,02","2.691,73 TL",2,Kurumsal fatura istiyor
+M0075,Murat,Doğan,erkek,1980-09-16,46,Konya,5338351204,murat.dogan@yahoo.com,26.01.2019,Standart,,12069.28,2765.62,3,
+M0076,Can,Öztürk,ERKEK,1988-12-07,38,bursa,5542049645,can.ozturk@hotmail.com,2018-08-04,premium ,Hayır,,1989.06,4,VIP müşteri
+M0077,Oğuzhan,Şahin,E,1977-10-13,49,Kayseri,5453906397,oguzhan.sahin@yahoo.com,2017-06-27,Standart,,16802.75,753.79,3,
+M0078,Merve,Kurt,kadin,1987-09-17,39,Eskişehir,(0533) 549-4430,merve.kurt@outlook.com,2015-12-15,GOLD,Evet,"2066,77","2295,12",3,
+M0079,Ayşe,Çetin,Kadın,1971-01-19,55,Bursa,0538 382 49 03,ayse.cetin@outlook.com,22.09.2019,Standart,hayir,"20267,57",,3,
+M0080,Mustafa,Çelik,ERKEK,1970-08-16,56,Eskişehir,5302562657,mustafa.celik@yahoo.com,2026-06-28,GOLD,evet,,1271,2,"Adres değişti, kontrol edilecek"
+,,,,,,,,,,,,,,,
+M0081,Ebru,Özdemir,K,23/04/1976,50,İstanbul,0558 606 44 62,ebru.ozdemir@outlook.com,2020-05-03,Standart,Evet,2489.37,1405.77,4,Kurumsal fatura istiyor
+M0082,İbrahim,Demir,erkek,2000-12-26,26,trabzon,(0540) 716-6661,ibrahim.demir@hotmail.com,2017-11-22,Standart,H,"232,17","2.460,47 TL",3,Kurumsal fatura istiyor
+M0083,İrem,Çelik,Kadın,01.12.1981,45,İzmir,0551 606 08 36,irem.celik@hotmail.com,02.11.2019,Gold,Hayır,14739.35,2891.58,5,Telefonla ulaşılamadı
+M0084,EMRE,Yılmaz,ERKEK,1978-07-17,48,Konya,(0552) 940-6206,emre.yilmaz@yahoo.com,2016-11-18,Standart,E,19068.15,2322.58,,
+M0085,Mustafa,Kurt,Erkek,24.11.1975,51,ANTALYA,0535 300 39 21,mustafa.kurt@hotmail.com,2017-08-12,Premium,Evet,10937.15,"753,98",2,
+M0086,Mehmet,Yılmaz,Erkek,1976-04-24,50,eskisehir,0531 120 61 59,mehmet.yilmaz@yahoo.com,2017-03-28,GOLD,evet,12769.55,"2.585,11 TL",2,Kurumsal fatura istiyor
+M0087,Ebru,Demir,kadın,1991-06-07,35, Bursa ,5556098752,ebru.demir@hotmail.com,25.08.2024,Gold,Evet,24535.35,"253,33 TL",5,
+M0088,Burak ,Yılmaz,Erkek,1976-12-12,999, Bursa ,5532424426,burak.yilmaz@hotmail.com,2021-02-19,GOLD,0,,2885.50,5,
+M0089,Uğur,Kılıç,erkek,1999-08-10,27,ankara,0557 301 18 15,UGUR.KILIC@OUTLOOK.COM,2026-10-02,standart,Evet,3402.80,371.47,5,
+M0090,Ayşe,Özdemir,kadin,21/11/1971,55,Trabzon,,ayse.ozdemir@gmail.com,2016-04-21,Standart,Evet,,2391,4,
+M0049,Ceren,Demir,K,1991-12-16,35,Bursa,+90 534 2242387,,2025-06-22,Standart,Hayır,"647,83 TL",1577,5,
+M0091,Büşra ,Kaya,kadin,1965-07-18,61,İSTANBUL,+90 532 5693862,busra.kaya@yahoo.com,21/04/2023,Standart,true,"17080,32",683.41,3,İade talebi var
+M0092,Hasan,Özkan,,08.02.1987,39,Kayseri,(0538) 995-3825,HASAN.OZKAN@GMAIL.COM,28/10/2018,GOLD,1,,,5,
+M0093,Şeyma, Arslan,,2002-10-08,24,Konya,0545 101 14 67,SEYMA.ARSLAN@HOTMAIL.COM,06/12/2020,standart,Evet,14077.72,"2.964,62 TL",5,
+M0094,Serkan,Koç,ERKEK,1978-04-22,48,Kayseri,0535 734 82 31,serkan.koc@outlook.com,23/01/2026,GOLD,,,,4,
+M0095,Hatice,Şimşek,K,1969-12-03,57,ankara,5552812519,hatice.simsek@gmail.com,06/07/2026,premium ,true,8670.25,1926.75,5,"Adres değişti, kontrol edilecek"
+M0096,Oğuzhan,Öztürk,,20/06/1965,61,ISTANBUL,5589098979,oguzhan.ozturkyahoo.com,2017-10-14,Standart,1,6528.19,1058.33,2,Kurumsal fatura istiyor
+M0097,Uğur, Kurt,ERKEK,16.02.1971,55,Kayseri,+90 539 7668395,ugur.kurt@outlook.com,2023-07-06,GOLD,1,3839.75,1311.44,4,"Adres değişti, kontrol edilecek"
+M0098,Elif,Aydın,Kadın,1991-10-08,35,konya,,elif.aydin@gmail.com,22/10/2023,Standart,Evet,,"1.683,13 TL",4,
+M0099,Çağrı,Yıldırım,erkek,26.01.1963,63,IZMIR,(0548) 976-7135,cagri.yildirim@gmail.com,2017-10-19,Standart,Evet,"7.993,74 TL",2431.66,3,
+M0100,Uğur,DOĞAN,ERKEK,1981-06-01,45,istanbul,0555 608 44 18, ugur.dogan@yahoo.com ,2025-02-28,Premium,false,"6.885,35 TL",1845,5,
+M0101,Oğuzhan,Demir,ERKEK,07/03/1967,59,trabzon,0536 196 68 29,oguzhan.demir@yahoo.com,2020-12-07,premium ,Hayır,20525.43,,3,Telefonla ulaşılamadı
+M0102,Hatice,Kara,K,1993-04-21,33,Konya,5365514473, hatice.kara@gmail.com ,16/01/2025,Standart,H,20941,2501.07,1,Kampanya ile geldi
+M0103,Hüseyin,Aydın,erkek,1982-05-22,44,eskisehir,, huseyin.aydin@outlook.com ,23/11/2019,Premium,evet,16929.90,"1221,60",5,
+M0104,Çağrı,Şimşek,ERKEK,1980-11-12,46,antalya,(0557) 385-1902,cagri.simsek@hotmail.com,2022-03-24,Standart,0,22672,"2223,36",4,
+M0105,İrem,Özdemir,K,1981-09-10,45,Eskişehir,0557 352 96 42,irem.ozdemir@hotmail.com,2024-08-05,Standart,hayir,11763.41,1771.55,4,
+M0106,Ayşe ,Yılmaz,kadın,25.06.1983,43,Eskişehir,5361300582,ayse.yilmaz@hotmail.com,2020-05-05,Premium,Evet,3235.15,1316.76,1,
+,,,,,,,,,,,,,,,
+M0107,Özge,Şimşek,K,1988-10-17,38,eskisehir,+90 541 1626854,OZGE.SIMSEK@OUTLOOK.COM,20/01/2024,Standart,0,18752,2725.34,4,
+M0108,Merve,Şahin,Kadın,1990-02-26,36,antalya,(0536) 435-1238,merve.sahin@hotmail.com,2021-05-06,premium ,evet,"16541,61","846,43 TL",2,
+M0109,Gül, Demir,Kadın,12.05.1962,64,Trabzon,5408147013, gul.demir@gmail.com ,2015-01-28,Standart,1,18089.09,"804,88 TL",5,Kampanya ile geldi
+M0110,İrem, Demir,kadin,1978-07-19,48,antalya,0548 835 11 52,IREM.DEMIR@YAHOO.COM,28.01.2024,Standart,Hayır,,1294.13,3,VIP müşteri
+M0111,Fatma,Aydın,kadın,21/01/1996,30,Konya,(0546) 887-3361,fatma.aydin@hotmail.com,2022-06-08,Premium,Evet,"10.821,20 TL","1.471,69 TL",3,VIP müşteri
+M0112,Elif,Demir,kadin,1984-09-18,42,eskisehir,,ELIF.DEMIR@OUTLOOK.COM,2018-08-11,premium ,false,"2967,67","1977,45",3,
+M0113,Gül,Öztürk,K,1955-02-28,71,trabzon,5444197381,GUL.OZTURK@GMAIL.COM,27.11.2015,Standart,hayir,17552,"534,26 TL",4,Kampanya ile geldi
+M0114,Mustafa,Kara,ERKEK,13/05/1955,,Trabzon,(0539) 859-7490,mustafa.kara@hotmail.com,2026-12-17,standart,false,"17295,44","2.454,97 TL",5,
+M0115,Şeyma,Özdemir,kadın,1998-07-26,28,trabzon,+90 533 1423996,seyma.ozdemir@gmail.com,25.05.2018,Premium,0,17758.82,1708,4,Kurumsal fatura istiyor
+M0116,Ali,Kurt,erkek,1957-09-02,69,trabzon,5384407238,ALI.KURT@YAHOO.COM,23.12.2025,Gold,hayir,"5939,89",2406.52,4,"Adres değişti, kontrol edilecek"
+M0117,GÜL,Demir,Kadın,1966-08-26,60,ADANA,(0541) 222-2736,gul.demir@outlook.com,03.09.2017,Standart,true,"13.914,97 TL","1.772,76 TL",3,
+M0118,Elif,Arslan,kadin,26/07/1976,50,Trabzon,+90 542 5304875,elif.arslan@outlook.com,17.06.2023,premium ,Hayır,2868.05,759,4,
+M0119,Fatma,Şahin,Kadın,15.01.1965,61, Bursa ,0531 246 83 57,FATMA.SAHIN@HOTMAIL.COM,19.02.2023,Premium,true,15737.86,"2071,95",4,VIP müşteri
+M0120,Merve,Şahin,Kadın,1989-03-18,-5,Konya,(0553) 755-9766,,22/05/2017,standart,Evet,"7.245,91 TL","1.839,37 TL",4,
+M0121,Şeyma,Şimşek,K,15.09.1980,46,bursa,5325876342,seyma.simsek@outlook.com,16/10/2026,standart,Evet,"22640,70",470.24,5,
+M0122,Uğur,Yıldırım,erkek,1975-08-15,51,Kayseri,+90 554 6124966,ugur.yildirim@gmail.com,2024-02-27,Standart,Hayır,20192.49,"547,49",4,Telefonla ulaşılamadı
+M0984,Elif, Öztürk,kadın,12.06.1980,46,Ankara ,5474303493,elif.ozturk@gmail.com,2018-03-02,Premium,Evet,901.17,"2892,38",5,Telefonla ulaşılamadı
+M0123,Fatma,Yılmaz,kadın,1987-03-15,39, İstanbul,+90 532 7656950,fatma.yilmaz@gmail.com,06.11.2024,Standart,Hayır,6515.41,"1.642,05 TL",4,Kampanya ile geldi
+M0748,Zeynep,Aydın,Kadın,1964-02-13,62,konya,0549 828 97 42,zeynep.aydin@yahoo.com,2022-07-10,GOLD,Hayır,21219,1368.75,4,
+M0124,Mustafa,KARA,E,17.12.1977,49,Konya,5385417710,mustafa.kara@hotmail.com,19.06.2021,Standart,Hayır,1070.21,,4,
+M0125,Hasan,Doğan,,1986-07-26,40,Izmir,5339078508,hasan.dogan@yahoo.com,2017-11-27,Gold,Evet,4140.15,"1.948,26 TL",5,
+M0126,Ahmet,Özkan,ERKEK,05.10.1964,62,Kayseri,5564051509,ahmet.ozkan@outlook.com,2025-06-15,Standart,evet,21962.72,2472.84,4,
+M0127,Ebru,Koç,kadin,1998-09-14,28,Kayseri,+90 531 9888846,EBRU.KOC@YAHOO.COM,19.06.2021,Standart,true,21943.82,"2.269,53 TL",3,
+M0128,Mehmet,Özdemir,Erkek,1993-05-28,33,Kayseri,5487134489,MEHMET.OZDEMIR@YAHOO.COM,2021-09-26,Standart,1,"12.994,05 TL","655,99 TL",2,
+M0129,Çağrı,Kılıç,erkek,2002-02-27,24,Eskisehir,0559 830 44 21,cagri.kilic@outlook.com,02.10.2016,GOLD,H,"23731,13",1549.61,1,Kampanya ile geldi
+M0130,Ceren, Yıldız,K,1995-05-25,,Bursa,+90 551 7629401,ceren.yildiz@hotmail.com,03/12/2026,Premium,false,19598,,5,
+M0131,Ebru,Aydın,Kadın,15/12/1969,57,Antalya,(0548) 911-3963,,15/11/2022,Standart,Hayır,10178.37,263.54,3,Telefonla ulaşılamadı
+M0132,Ali,Öztürk,E,24.03.1975,51,bursa,+90 559 4190481,ali.ozturk@hotmail.com,2018-05-07,Gold,,"2325,24",2472.17,4,
+M0133,Fatma,Kara,K,1994-08-18,-5,Eskisehir,(0541) 760-5473,fatma.kara@hotmail.com,2016-12-17,Standart,Evet,"21719,22",2953.96,4,
+M0134,Şeyma,Aydın,K,1966-02-24,60,Konya,(0537) 825-1427,seyma.aydin@hotmail.com,16.03.2026,Standart,true,"12.469,25 TL",,5,Telefonla ulaşılamadı
+M0135,Can,Arslan,Erkek,18/09/2005,21,Adana,0538 677 37 15,can.arslan@gmail.com,2025-10-07,Standart,hayir,17263.58,2450.76,4,İade talebi var
+M0136,İrem,Çetin,kadın,09.12.1960,66,IZMIR,(0542) 555-0787,irem.cetin@outlook.com,2023-08-14,Standart,Evet,"10545,41","1244,08",5,Kurumsal fatura istiyor
+M0137,mehmet,Yıldırım,ERKEK,1965-12-10,61,Trabzon,+90 534 3202464,mehmet.yildirim@hotmail.com,28/06/2025,premium ,Hayır,,"2.306,74 TL",3,
+M0138,Mustafa,Kurt,ERKEK,27.09.1966,60,trabzon,0534 676 94 31,mustafa.kurt@gmail.com,2022-08-10,GOLD,hayir,22723.08,720.03,4,
+M0139,Ali,Aslan,ERKEK,07/07/1990,36,Adana,0535 329 21 70,ali.aslan@yahoo.com,2019-12-20,standart,Evet,6574.51,,5,
+M0140,Fatma,Özdemir,,27.02.1972,54,ankara,0534 194 01 67,fatma.ozdemir@yahoo.com,07/03/2022,Premium,,368.12,1289.72,5,Kurumsal fatura istiyor
+M0141,Ceren,Çetin,Kadın,16.05.1970,,Trabzon,(0536) 704-6955,,2018-11-14,Standart,hayir,11820.64,970.72,1,
+M0142,Ayşe ,Özkan,Kadın,2005-03-16,21,Bursa,(0547) 682-7024,ayse.ozkan@yahoo.com,2015-12-13,Standart,E,12497,"1.048,35 TL",1,"Adres değişti, kontrol edilecek"
+M0143,Emre,Kara,ERKEK,06/12/1967,59,ANTALYA,(0549) 710-8168,emre.kara@hotmail.com,18.11.2016,Gold,Hayır,"22861,85","253,19",5,
+M0144,Hasan,Aslan,Erkek,1996-01-12,30,izmir,0552 218 90 67,hasan.aslan@hotmail.com,26.08.2016,standart,Hayır,"21837,32",1481,4,
+M0145,Ahmet,Şimşek,Erkek,04.12.1972,54, Bursa ,5487005628, ahmet.simsek@yahoo.com ,2017-03-18,standart,0,2427.98,,4,"Adres değişti, kontrol edilecek"
+M0146,Uğur,Arslan,ERKEK,1990-05-20,36,Konya,0534 606 40 62,ugur.arslan@hotmail.com,25.01.2020,Premium,Hayır,"14.078,62 TL","2.308,84 TL",4,Kampanya ile geldi
+M0147,Ayşe,Çetin,kadın,1977-10-21,49,bursa,0553 740 12 81,ayse.cetingmail.com,2020-06-27,Standart,,"20276,86","1229,40",5,Kampanya ile geldi
+M0148,burak,Kılıç,erkek,1958-03-05,,Konya,+90 545 1827302,burak.kilic@outlook.com,25.07.2023,Standart,Hayır,"3.829,94 TL","2.992,23 TL",3,Telefonla ulaşılamadı
+M0149,Emre,Şimşek,ERKEK,27/10/2002,24,Konya,+90 544 3446428,emre.simsek@hotmail.com,25.03.2020,Standart,Evet,"2813,25",1127.54,1,Kampanya ile geldi
+M0150,Serkan,Özdemir,ERKEK,19/07/1955,71,ISTANBUL,0546 172 95 07,serkan.ozdemir@gmail.com,2026-10-09,Standart,Evet,5225.24,651.21,4,Telefonla ulaşılamadı
+M0151,Fatma,Yılmaz,kadin,1973-04-17,53,Trabzon,5457600153,fatma.yilmaz@gmail.com,2020-06-21,Premium,hayir,22596.80,1811.46,4,VIP müşteri
+M0152,Serkan,Yılmaz,ERKEK,1990-10-11,36,İzmir,5344468811, serkan.yilmaz@hotmail.com ,23/12/2019,Standart,true,,,4,
+,,,,,,,,,,,,,,,
+M0153,Oğuzhan,Yıldız,erkek,1975-03-25,51,Konya,0534 409 95 31,oguzhan.yildiz@outlook.com,2024-04-20,Standart,1,18176.99,"2646,39",4,
+M0154,Oğuzhan,Kara,ERKEK,2000-04-03,26,izmir,5449219877, oguzhan.kara@yahoo.com ,2021-07-25,GOLD,false,4831.50,"2305,39",,Kurumsal fatura istiyor
+M0155,Emre,Koç,ERKEK,1996-04-10,30,Eskişehir,(0558) 610-9570,emre.koc@outlook.com,20/05/2021,Standart,Hayır,21944,"1.636,71 TL",4,Kurumsal fatura istiyor
+M0156,Mustafa,Özkan,Erkek,15.12.1999,27,Izmir,5329788196,mustafa.ozkan@hotmail.com,2021-01-25,standart,H,14757,645,3,
+M0157,Mustafa,Kaya,E,1981-10-16,45,İzmir,+90 548 8981122,mustafa.kaya@yahoo.com,08/01/2024,Premium,H,"22463,55",60,4,
+M0158,Zeynep,Kaya,,1996-08-24,30,Kayseri,0559 160 12 96,zeynep.kaya@outlook.com,2021-02-25,Standart,E,"8.277,78 TL",371.22,5,
+M0159,Merve,Koç,Kadın,1968-03-20,58,Eskisehir,+90 546 9350710, merve.koc@hotmail.com ,10/12/2018,Standart,Evet,17216.36,"2959,52",5,
+M0160,Ali,Şimşek,erkek,13.06.1981,45,Istanbul,(0549) 148-8508,ali.simsek@hotmail.com,16/11/2020,Standart,0,5029.68,2381.08,5,"Adres değişti, kontrol edilecek"
+M0161,Emre ,Arslan,E,13.06.1984,42,Kayseri,5563784505,emre.arslan@yahoo.com,23/05/2016,Standart,E,"-13.879,43 TL","1.753,32 TL",5,
+M0395,zeynep, Arslan,Kadın,1971-09-06,55,ADANA,0540 195 14 88,zeynep.arslan@gmail.com,20.01.2023,standart,1,3827.44,,4,Telefonla ulaşılamadı
+M0162,Ebru,Özdemir,Kadın,25/03/1968,58,Bursa,5569659503,ebru.ozdemir@hotmail.com,13.08.2015,Standart,Evet,11094.35,1473.86,4,Kampanya ile geldi
+M0163,Hasan,Çetin,Erkek,1957-05-04,69,Kayseri,0549 962 45 06,hasan.cetin@outlook.com,23.03.2019,Gold,Evet,15971.27,"641,64",4,
+M0164,Ahmet,Çelik,Erkek,25.12.1956,70,Ankara ,,ahmet.celik@yahoo.com,2016-12-15,Premium,0,"9797,92","2679,26",4,"Adres değişti, kontrol edilecek"
+M0165,Elif,Çelik,K,1994-09-04,32,konya,0552 279 48 48,ELIF.CELIK@GMAIL.COM,2023-08-13,Gold,H,12187.67,383.02,5,"Adres değişti, kontrol edilecek"
+M0166,Hatice,Yıldırım,K,1999-08-06,27,Trabzon,5422167822,hatice.yildirim@yahoo.com,2025-11-02,Standart,H,,"2231,13",2,
+M0167,Burak,Çelik,erkek,01.10.1983,43, Bursa ,(0546) 778-1307,burak.celik@outlook.com,01.01.2023,standart,Evet,21935,2393,4,
+M0168,Şeyma,Kılıç,kadın,03.01.1995,31,Izmir,5349165493,seyma.kilic@hotmail.com,2025-07-28,GOLD,H,3476.72,"2.537,82 TL",5,İade talebi var
+M0169,İbrahim,Doğan,erkek,24.03.1969,57,trabzon,+90 557 5687895,ibrahim.dogan@gmail.com,2024-02-08,Standart,0,"10270,95","1132,56",5,
+M0170,Uğur,Arslan,ERKEK,1989-01-21,37,Kayseri,5351866037,UGUR.ARSLAN@OUTLOOK.COM,2024-01-10,Standart,Hayır,10525.40,"2404,76",0,
+M0171,Emine,Aydın,kadın,1971-10-27,-5,eskisehir,(0545) 792-8115,emine.aydin@hotmail.com,2026-11-06,standart,Evet,"20196,02","2117,29",1,
+M0153,Oğuzhan,Yıldız,erkek,1975-03-25,51,Konya,0534 409 95 31,oguzhan.yildiz@outlook.com,2024-04-20,Standart,1,18176.99,"2646,39",4,
+M0172,Büşra,Kılıç,kadın,22/09/1985,41,ADANA,5339913623,busra.kilic@yahoo.com,2025-05-11,Standart,E,"11864,74",2617.32,,Telefonla ulaşılamadı
+M0173,Can,Özkan,erkek,2004-04-02,22,Konya,,,23/02/2025,Standart,,"16820,05",85.29,4,Telefonla ulaşılamadı
+M0174,Mustafa,ŞAHIN,Erkek,09/01/1999,27,eskisehir,+90 538 3985161,,2018-10-13,premium ,Evet,19233.98,"2019,36",2,
+M0175,Mehmet,Çetin,E,2000-10-01,,Eskişehir,+90 554 9232235, mehmet.cetin@yahoo.com ,2016-09-08,premium ,Evet,"22.412,81 TL",,5,
+M0354,Hüseyin,Şimşek,Erkek,1987-11-10,39,konya,0543 447 51 71,huseyin.simsek@yahoo.com,2019-05-15,standart,Evet,5380.23,860.62,3,
+M0176,Emine,Kılıç,K,1958-11-23,68,Ankara ,5328348147,emine.kilic@hotmail.com,2015-12-19,GOLD,Evet,"19011,33","649,21",4,"Adres değişti, kontrol edilecek"
+M0177,Serkan,Çetin,Erkek,1956-01-24,70,Adana,+90 550 1319824,serkan.cetin@gmail.com,2025-03-01,Standart,E,5291,1593.20,3,Kampanya ile geldi
+M0178,Şeyma,Demir,Kadın,1961-01-19,65,bursa,0532 302 57 73,seyma.demir@yahoo.com,2020-09-06,Standart,Evet,8433.58,2226,3,Kampanya ile geldi
+M0179,Zeynep, Yılmaz,K,03.10.1986,,ADANA,0555 605 32 93,zeynep.yilmaz@gmail.com,17/02/2018,standart,,"17308,96","1.937,49 TL",3,
+M0180,Gül,Yıldırım,kadin,04.01.1972,54,Eskişehir,0559 395 09 04,gul.yildirim@gmail.com,08.02.2016,standart,true,3993.99,"209,38",5,
+M0181,Fatma,Arslan,kadin,07.12.1969,57,Bursa,0538 439 25 35,fatma.arslan@gmail.com,2015-05-05,premium ,Hayır,"11.774,76 TL","2676,94",4,
+M0182,oğuzhan,Yıldız,erkek,2005-04-11,21,Ankara ,,oguzhan.yildiz@gmail.com,16.01.2015,Standart,true,"21.424,34 TL","2.987,21 TL",5,Kurumsal fatura istiyor
+M0183,Murat,Kara,ERKEK,1970-10-24,56,Bursa,(0544) 878-0612,murat.kara@yahoo.com,15.11.2020,Standart,,"8960,14",2996.91,,Kurumsal fatura istiyor
+M0184,Ayşe,Özdemir,kadın,1982-06-12,44,ANKARA,5472124172,ayse.ozdemir@hotmail.com,2020-04-18,premium ,false,,"2.838,70 TL",2,Kurumsal fatura istiyor
+M0185,İrem,Öztürk,K,1975-08-20,51,İstanbul,0551 210 10 48,irem.ozturk@yahoo.com,10/03/2021,Standart,Evet,9320.34,1529.28,3,
+M0186,Ebru,Yıldırım,kadın,1988-07-19,,eskisehir,+90 550 6474513,ebru.yildirim@yahoo.com,2024-03-26,Premium,evet,"10.503,25 TL",,4,
+M0187,Emine,Çetin,kadın,11/11/1965,61,izmir,+90 534 7256474,emine.cetin@hotmail.com,13/01/2016,Standart,Hayır,,2981.63,5,Kurumsal fatura istiyor
+M0188,Emre,Arslan,erkek,20.07.1996,30,Kayseri,0544 699 60 68,emre.arslan@gmail.com,2018-10-17,Premium,evet,8467.11,"1.462,99 TL",,"Adres değişti, kontrol edilecek"
+M0189,Mehmet,Koç,Erkek,24/04/1980,46,konya,(0553) 797-2774,mehmet.koc@outlook.com,24/07/2026,Standart,,"3.698,65 TL",1140.41,5,
+M0190,Ebru,Koç,Kadın,1976-09-16,50,İSTANBUL,(0556) 606-6600,ebru.koc@outlook.com,2026-08-08,Standart,Evet,15970.15,,3,Telefonla ulaşılamadı
+M0191,Gül,Özdemir,Kadın,1981-12-27,45,ANKARA,(0546) 129-4357,gul.ozdemir@hotmail.com,15/06/2017,Standart,1,12326.26,1816.73,4,VIP müşteri
+M0192,Hasan,Kaya,erkek,1973-02-18,53,İzmir,0556 341 11 79,hasan.kaya@outlook.com,11/07/2022,Standart,Evet,14969.06,"1.001,69 TL",5,
+M0193,Emre,Şimşek,Erkek,1999-08-20,27,ADANA,5403889156,emre.simsek@gmail.com,05/04/2016,Standart,false,22900.78,437.13,,
+M0194,İbrahim, Şahin,,1959-10-07,999,Ankara,5364100124,ibrahim.sahin@gmail.com,2026-05-19,Standart,,"19.826,38 TL","224,83",2,
+M0195,Mehmet,Şahin,E,1992-03-27,34,İzmir,0542 811 50 80,mehmet.sahin@hotmail.com,2020-02-15,Standart,Hayır,"24339,50","681,35",5,İade talebi var
+M0196,Mehmet,Arslan,E,16.11.1986,40,Eskişehir,+90 542 8349399,mehmet.arslan@gmail.com,2021-07-23,Standart,false,,,4,
+M0197,Elif,Arslan,kadin,1967-08-17,59,eskisehir,0554 862 75 05,elif.arslan@outlook.com,2018-11-05,Standart,,19120.43,"1801,27",4,
+M0198,Gül,Arslan,kadin,1964-07-04,62,Eskişehir,+90 540 7313879,gul.arslan@gmail.com,28.11.2023,Standart,Hayır,"7.339,07 TL",1539.14,3,VIP müşteri
+M0199,Fatma,Özkan,kadin,1998-01-19,28,Eskisehir,0556 714 73 41,FATMA.OZKAN@GMAIL.COM,2025-06-13,standart,1,"21.358,79 TL",1204.59,5,
+M0200,Gül,Özdemir,Kadın,1992-06-13,34,Konya,(0540) 263-9564,gul.ozdemir@gmail.com,2018-06-16,standart,Evet,"492,80",1409.68,4,VIP müşteri
+M0201,Gül,Demir,kadin,12.04.1989,37, Bursa ,+90 550 6064152,gul.demir@outlook.com,2023-06-07,Premium,H,"18.572,20 TL","2540,35",2,İade talebi var
+M0202,Ayşe,Koç,kadin,05.04.1966,60,ANTALYA,(0554) 603-7789,ayse.koc@yahoo.com,07.11.2016,Premium,,13317.98,2318.90,1,Telefonla ulaşılamadı
+M0203,İbrahim,Öztürk,E,1962-05-22,,eskisehir,,IBRAHIM.OZTURK@YAHOO.COM,11.02.2015,Standart,true,13995,"1958,42",,
+M0204,Ebru,Çelik,K,1970-04-05,56,Eskişehir,+90 536 5606139, ebru.celik@outlook.com ,2015-08-18,Standart,1,"5.951,92 TL","2.429,73 TL",4,
+M0205,Uğur,Çelik,Erkek,1978-08-13,48,Istanbul,0542 528 71 43,ugur.celik@hotmail.com,2017-08-21,GOLD,hayir,22936.43,796,5,"Adres değişti, kontrol edilecek"
+M0206,Merve,Arslan,kadın,15.11.2000,26,ANTALYA,+90 534 1051603,merve.arslan@outlook.com,2016-02-06,Standart,,"1.659,18 TL","2.201,23 TL",1,
+M0373,Emine,Arslan,kadın,1957-07-06,69,Trabzon,5463539743,emine.arslan@hotmail.com,2016-03-01,Premium,true,"3505,51",,5,
+M0207,  Ebru,Çelik,K,1971-02-15,55,Bursa,0552 383 12 55,ebru.celik@yahoo.com,2017-02-12,Standart,Evet,"10362,41","2.635,35 TL",4,"Adres değişti, kontrol edilecek"
+M0651,Emine,Aydın,kadin,1959-12-08,67,Konya,+90 554 3295382,emine.aydin@gmail.com,2022-03-07,Premium,Evet,"12524,58",,3,
+M0208,Murat,Şahin,E,1969-07-26,57,ANTALYA,0539 539 22 66,murat.sahinyahoo.com,22.10.2020,Standart,Evet,"12.354,20 TL",2576,5,Kurumsal fatura istiyor
+M0209,elif,Kılıç,Kadın,2000-11-12,26,ISTANBUL,5581689962,elif.kilic@outlook.com,2022-06-15,standart,false,"23.276,62 TL",1095.19,1,
+M0849,Ahmet,Kara,E,2004-06-23,22,ISTANBUL,+90 554 6269035, ahmet.kara@gmail.com ,2021-07-26,Standart,E,"17.887,42 TL",2081.32,2,VIP müşteri
+M0210,Zeynep,Kara,K,1972-01-07,54,Kayseri,0537 407 26 01,zeynep.kara@outlook.com,04/07/2022,premium ,Evet,"12.924,32 TL",,3,İade talebi var
+M0211,Büşra,Şahin,K,08.02.2001,25,izmir,(0551) 258-2179,busra.sahin@gmail.com,2025-02-13,Standart,,18748.42,1711.58,1,"Adres değişti, kontrol edilecek"
+M0212,Burak,KARA,E,1984-01-24,42,Istanbul,0549 739 86 78,burak.kara@outlook.com,01/02/2021,Standart,true,"15559,12",2844.88,3,Telefonla ulaşılamadı
+M0213,emine,Kara,kadın,1982-07-21,44,Konya,0531 961 24 40,emine.kara@yahoo.com,2025-11-23,premium ,Hayır,"20801,32","1.494,39 TL",4,
+M0214,Fatma,Kara,kadın,22.08.1974,52,trabzon,+90 556 5251016,FATMA.KARA@GMAIL.COM,24.02.2015,Standart,hayir,7387.04,275.77,,
+M0215,İrem, Özdemir,K,1975-03-21,51,Konya,(0552) 779-6309,irem.ozdemir@yahoo.com,23.06.2024,GOLD,hayir,5276.71,2947.45,4,
+M0216,Ebru, Yılmaz,kadın,1999-12-23,27,bursa,0545 891 02 76,ebru.yilmaz@yahoo.com,19.05.2018,GOLD,Evet,21052.24,1638.82,3,Kurumsal fatura istiyor
+M0217,Merve, Kara,Kadın,2002-10-11,24,eskisehir,(0538) 799-8405,merve.kara@gmail.com,15.06.2025,Standart,Evet,12152.52,1853.91,4,
+M0218,Özge,Öztürk,kadin,1992-10-07,34,IZMIR,5532446060,ozge.ozturk@hotmail.com,2017-10-16,GOLD,Hayır,18074.88,1279.74,5,
+M0219,Hasan,Aydın,Erkek,28.03.1977,49,ANKARA,5462747213,HASAN.AYDIN@YAHOO.COM,26.02.2016,Standart,,"10.765,51 TL","406,03 TL",5,
+M0176,Emine,Kılıç,K,1958-11-23,68,Ankara ,5328348147,emine.kilic@hotmail.com,2015-12-19,GOLD,Evet,"19011,33","649,21",4,"Adres değişti, kontrol edilecek"
+M0220,Serkan,YILDIRIM,ERKEK,1978-05-17,48,ankara,5387248445,serkan.yildirim@yahoo.com,05.04.2025,GOLD,hayir,16177.32,456,4,VIP müşteri
+M0221,Uğur,Çetin,,1988-11-21,38,İzmir,,ugur.cetin@outlook.com,18/12/2025,standart,1,17940.64,255.26,3,İade talebi var
+M0222,Mustafa,Kılıç,ERKEK,1983-02-17,43,konya,(0546) 671-6146,mustafa.kilic@hotmail.com,2023-10-09,Premium,false,"19.385,01 TL","298,63 TL",3,Kurumsal fatura istiyor
+M0223,Hatice,Aydın,Kadın,22.05.1995,31,eskisehir,5523348331,hatice.aydin@hotmail.com,07.10.2023,standart,Hayır,-14310.88,"1049,99",3,VIP müşteri
+M0975,Çağrı,Aydın,E,06/04/1970,56,Kayseri,5318737109,cagri.aydin@outlook.com,2026-06-05,Standart,Evet,"23704,13",2671.83,5,Telefonla ulaşılamadı
+M0224,Ayşe,Aslan,kadin,1963-03-17,63,Kayseri,0552 867 91 46,ayse.aslan@gmail.com,02.08.2022,standart,Evet,"21800,37","1.927,56 TL",4,
+M0225,Emine,Kaya,K,1988-01-04,38,antalya,+90 532 1749647,emine.kaya@outlook.com,16.07.2020,Standart,hayir,699.44,"2362,19",5,"Adres değişti, kontrol edilecek"
+M0226,Mustafa,Arslan,erkek,1960-09-21,66,ADANA,0547 242 86 14,,2023-04-25,Standart,Evet,"13524,86","2.675,63 TL",3,
+M0227,Elif,Öztürk,K,2000-02-18,26,Adana,0534 406 46 76,elif.ozturk@gmail.com,2021-11-06,standart,Evet,12286.83,1052.87,3,VIP müşteri
+M0228,Zeynep,Aslan,Kadın,1975-02-16,51,Bursa,,zeynep.aslan@gmail.com,2024-11-04,Standart,E,"18.803,34 TL","1.504,29 TL",2,Telefonla ulaşılamadı
+M0229,çağrı,Çelik,ERKEK,13/11/1978,48,trabzon,5564569422,cagri.celik@outlook.com,2026-09-19,Standart,true,"1044,80",2885,3,Kurumsal fatura istiyor
+M0230,Hüseyin ,Aslan,E,1968-10-16,58,ANTALYA,+90 530 3911451,HUSEYIN.ASLAN@YAHOO.COM,26/02/2023,Standart,Hayır,11317.95,2949,5,Telefonla ulaşılamadı
+M0231,Fatma,Doğan,Kadın,1979-12-08,47,Ankara ,0545 709 01 15,fatma.doganyahoo.com,2026-10-07,GOLD,Evet,9262,"77,62 TL",5,"Adres değişti, kontrol edilecek"
+M0232,Elif,ÖZKAN,kadın,14.01.1998,28,ankara,(0550) 187-0113,elif.ozkan@outlook.com,04.05.2021,premium ,Hayır,6490.61,"722,50",4,Kurumsal fatura istiyor
+M0233,Emine,Aslan,Kadın,1989-01-16,,Kayseri,(0530) 660-8665,emine.aslan@hotmail.com,2018-06-27,standart,Hayır,"24756,62",,4,Kampanya ile geldi
+M0234,Çağrı,ŞAHIN,Erkek,1995-02-22,31,ADANA,(0531) 594-7882,cagri.sahin@yahoo.com,2021-04-28,Standart,Hayır,22252.09,"2358,81",,Kampanya ile geldi
+M0235,Hasan,Yılmaz,Erkek,1984-03-08,42,Kayseri,0531 201 48 73,hasan.yilmaz@yahoo.com,2025-06-10,Standart,Evet,"14.822,16 TL","2717,89",5,
+M0236,Ayşe,Koç,Kadın,19/10/1992,34,ADANA,+90 549 6026983,ayse.koc@hotmail.com,08/08/2015,Gold,false,4885.18,"2730,08",4,
+M0237,  Ceren,Arslan,Kadın,08/03/2002,24,Konya,0553 392 40 09,ceren.arslan@hotmail.com,2015-03-27,Standart,Evet,1843,389.81,5,Telefonla ulaşılamadı
+M0238,Mehmet,Arslan,erkek,14/10/1968,58,trabzon,(0537) 177-5026, mehmet.arslan@hotmail.com ,2019-03-11,Premium,,21959.70,"476,08 TL",4,Kampanya ile geldi
+M0239,Ali,Demir,ERKEK,08/04/2005,21,trabzon,+90 544 4932320,ali.demir@outlook.com,06/10/2021,standart,E,"12.464,69 TL",999.38,4,
+M0260,Ali,Kılıç,erkek,1982-03-20,44,Trabzon,5531576194,ali.kilic@outlook.com,09/02/2026,premium ,0,-2664,"2.564,47 TL",5,Kurumsal fatura istiyor
+M0240,Özge,Doğan,kadin,10.02.1969,57,eskisehir,(0546) 231-1290,ozge.dogan@hotmail.com,2016-06-02,standart,evet,"10812,64",1517.75,4,Kurumsal fatura istiyor
+M0291,İrem,Çetin,Kadın,1981-06-23,45,Ankara ,5561166623,irem.cetin@hotmail.com,2025-10-20,standart,Evet,8550.48,"535,37 TL",4,
+M0241,Burak,Aydın,E,1967-07-08,59,ISTANBUL,+90 553 4521118,burak.aydin@yahoo.com,2022-06-26,Gold,true,"7046,13","2990,68",1,
+M0242,Ebru,Kurt,Kadın,05/03/1956,70,Eskisehir,,ebru.kurthotmail.com,2016-09-13,Standart,1,"20.857,47 TL","1.286,48 TL",3,
+M0243,  Fatma,Kurt,kadın,06/07/1966,60,Bursa,+90 534 8019808,fatma.kurt@gmail.com,2018-03-28,GOLD,,"22783,63","657,38 TL",4,Kampanya ile geldi
+M0244,Hüseyin,Özkan,Erkek,21/05/1967,59,Izmir,5446818033,huseyin.ozkan@outlook.com,2017-07-08,GOLD,Hayır,1599.25,"2432,32",4,Kurumsal fatura istiyor
+M0245,İbrahim,Kaya,E,1970-08-06,56,ankara,+90 546 1748853,ibrahim.kaya@gmail.com,2025-12-15,GOLD,,22718.41,2297.49,2,
+M0246,Dilek,Çelik,Kadın,1975-09-24,51,Trabzon,5321188082,dilek.celik@hotmail.com,2017-04-23,Gold,Hayır,"17839,54",1438,1,İade talebi var
+M0247,Can,Şahin,Erkek,04.04.1979,47,Adana,5563816607,can.sahin@gmail.com,2016-06-11,Gold,H,23220.51,"753,69 TL",1,VIP müşteri
+M0248,Elif,Şahin,Kadın,1977-02-23,,Adana,0559 387 66 06,elif.sahin@gmail.com,13.12.2025,Standart,1,11469.40,"2454,50",2,Kurumsal fatura istiyor
+M0249,Ebru,Kara,kadin,14.12.1959,67,Trabzon,0549 233 19 37,ebru.kara@outlook.com,2018-03-13,Standart,evet,,"89,21 TL",,"Adres değişti, kontrol edilecek"
+M0250,Hasan,Çelik,,23.11.1972,54,ADANA,+90 549 7400271,hasan.celik@hotmail.com,2015-02-28,Gold,Evet,"18763,77",2211.98,1,
+M0251,Zeynep,Özkan,Kadın,28.05.1990,36,ADANA,+90 532 7032783,zeynep.ozkan@hotmail.com,20.09.2021,Standart,,,"772,53 TL",5,VIP müşteri
+M0252,Fatma,Özdemir,kadin,1993-01-28,33,eskisehir,+90 553 7279004,fatma.ozdemiryahoo.com,2026-06-13,Standart,true,11340,,4,
+M0253,Şeyma,YILDIZ,K,22.12.1967,59,trabzon,,seyma.yildiz@hotmail.com,22.10.2024,Standart,Evet,"15874,49","220,23",4,VIP müşteri
+M0254,Şeyma,Demir,kadin,1988-02-21,38,ANTALYA,(0555) 677-7952,seyma.demir@outlook.com,2026-07-23,Standart,,"7.555,49 TL",1992.53,4,Kurumsal fatura istiyor
+M0255,Merve,Özdemir,kadın,2001-05-28,25,bursa,(0550) 283-1995,merve.ozdemir@hotmail.com,2016-07-04,standart,Evet,"4.549,61 TL","1.379,45 TL",1,Telefonla ulaşılamadı
+,,,,,,,,,,,,,,,
+M0256,Ahmet,Kaya,Erkek,12.06.1972,,ankara,(0540) 628-8577,ahmet.kaya@outlook.com,02/10/2021,standart,hayir,-13058.36,"1.828,81 TL",4,Kurumsal fatura istiyor
+M0257,EBRU,Çelik,kadın,1956-11-15,70,konya,5457713657,ebru.celik@gmail.com,28.11.2022,Standart,false,15458.79,"1451,84",5,Kurumsal fatura istiyor
+M0258,Özge,Özkan,Kadın,25/03/2005,21,ANTALYA,0552 250 04 16,ozge.ozkan@gmail.com,2020-07-25,Premium,0,"24.907,62 TL",1427,4,
+M0259,Uğur,Kurt,erkek,1995-04-09,31,Kayseri,0532 286 86 88,ugur.kurt@hotmail.com,2016-10-12,standart,true,"16.099,66 TL",2166.46,3,
+M0260,Ali,Kılıç,erkek,1982-03-20,44,Trabzon,5531576194,ali.kilic@outlook.com,09/02/2026,premium ,0,-2664,"2.564,47 TL",5,Kurumsal fatura istiyor
+M0261,Ahmet,Arslan,erkek,1964-07-22,62,istanbul,+90 541 7565976,ahmet.arslan@outlook.com,2018-12-28,Standart,Evet,21419.47,"932,35",3,
+M0262,Can,Özdemir,ERKEK,14.07.1984,42,Antalya,0535 194 50 85,can.ozdemir@yahoo.com,17.02.2015,GOLD,Evet,"5244,16","627,18 TL",2,
+M0263,Merve,Kara,kadin,1974-01-19,52,Ankara ,0548 904 46 47,MERVE.KARA@GMAIL.COM,16/07/2017,GOLD,E,"21.622,39 TL",861.89,2,
+M0264,serkan,Kurt,ERKEK,1966-01-05,60,Ankara,0550 370 46 59, serkan.kurt@outlook.com ,2015-02-04,standart,Hayır,18837.71,,3,Telefonla ulaşılamadı
+M0265,Emine,Kaya,kadın,1988-04-02,38,Kayseri,,emine.kaya@hotmail.com,24.03.2019,Standart,Hayır,17377.54,2958.76,4,
+M0266,Fatma,Aydın,Kadın,01/07/1998,28,ANTALYA,0537 230 06 46,fatma.aydin@gmail.com,11.02.2021,standart,1,"17420,07",1147.82,3,
+M0267,Fatma,Kılıç,kadın,11/03/1969,57,trabzon,0542 403 11 81,fatma.kilic@yahoo.com,01.05.2017,Standart,0,14720.68,331.84,5,Kurumsal fatura istiyor
+M0268,Dilek,Doğan,kadin,2000-07-25,26,Izmir,0532 233 33 67,dilek.doganhotmail.com,2017-10-02,Premium,Hayır,,1531,4,
+M0269,İbrahim,Koç,Erkek,15/10/2001,25,Adana,,ibrahim.koc@hotmail.com,12/09/2017,GOLD,Hayır,15407.17,2250.46,5,
+M0270,Gül,ÖZTÜRK,kadin,1989-01-12,37,antalya,0544 651 21 84,gul.ozturk@gmail.com,2026-03-13,Standart,true,"5.326,65 TL",1728.08,3,İade talebi var
+M0271,İbrahim,Şahin,E,12/01/1986,150,konya,0552 432 96 83,ibrahim.sahin@outlook.com,2021-07-24,Standart,Evet,"22304,83",,4,Telefonla ulaşılamadı
+M0272,Mehmet,Aslan,E,20.07.1986,40,ADANA,0543 905 63 01,mehmet.aslan@yahoo.com,2021-04-20,Standart,evet,3285.44,2388.50,1,
+M0273,Ali,Aslan,erkek,1967-02-28,59, Bursa ,0543 980 75 54,ali.aslan@hotmail.com,2021-08-02,Standart,E,15722.70,405.36,4,
+M0274,Ali,Arslan,E,18.11.1958,,bursa,+90 534 6556810,ali.arslan@outlook.com,2024-09-20,Premium,evet,"11.801,45 TL",347.25,5,
+M0275,İrem,Şimşek,kadın,1962-01-05,64, Bursa ,(0547) 523-6674, irem.simsek@outlook.com ,2022-11-23,GOLD,Evet,"11.144,25 TL","2.828,36 TL",4,İade talebi var
+M0276,Mustafa,Şimşek,,1972-09-25,54,Kayseri,0549 555 49 16,mustafa.simsek@gmail.com,2018-10-23,premium ,Hayır,"19859,76","2.235,11 TL",3,
+M0277,Hüseyin,Aydın,E,1990-01-21,36,Istanbul,0549 719 26 40,huseyin.aydin@outlook.com,2021-10-10,Standart,0,3703,2785,4,
+M0278,Hüseyin,Yıldız,Erkek,1971-03-15,55,ADANA,+90 553 8279693,huseyin.yildiz@yahoo.com,06.08.2017,Standart,evet,"21.750,64 TL",,5,
+M0279,Ahmet,Özdemir,erkek,1965-10-04,61,ankara,(0530) 284-6089,ahmet.ozdemir@gmail.com,05/05/2016,Standart,hayir,,,3,
+M0280,  Serkan,Arslan,ERKEK,17/02/2000,26,IZMIR,0543 337 95 96,serkan.arslan@hotmail.com,2021-07-05,Premium,evet,,"214,83",2,Telefonla ulaşılamadı
+M0281,Serkan,Şahin,E,1986-11-14,40,Konya,5516059400,serkan.sahin@outlook.com,16.05.2016,Premium,hayir,,"2773,79",3,
+M0282,Mustafa,Çelik,ERKEK,16.07.1975,51,Ankara,0543 659 46 16,mustafa.celik@hotmail.com,2023-08-18,Gold,true,14446.07,"871,50",3,İade talebi var
+M0283,Can,Öztürk,Erkek,07.04.1999,27,konya,0531 331 19 22,can.ozturk@hotmail.com,2015-12-14,Standart,0,"23.940,39 TL","225,75 TL",3,Kampanya ile geldi
+M0284,Ahmet,Çelik,,1978-05-04,48,Adana,5581538869,ahmet.celik@hotmail.com,2015-07-27,premium ,Hayır,"19135,44",463.33,4,Kampanya ile geldi
+M0842,Çağrı,Kara,ERKEK,2001-09-16,25,Eskişehir,+90 557 7314805,cagri.kara@gmail.com,2021-12-28,Standart,,22046.71,,5,
+M0285,Can,Öztürk,ERKEK,1982-11-21,44,izmir,0542 376 52 93,can.ozturk@outlook.com,2018-05-04,standart,H,"10010,06",1207.26,2,
+M0073,Zeynep,Kılıç,kadın,15/12/1975,51,konya,(0536) 835-6053,ZEYNEP.KILIC@GMAIL.COM,2021-11-16,Premium,evet,7007.50,1126.80,3,VIP müşteri
+M0286,ÖZGE,Şahin,kadın,12.01.1959,,Trabzon,0542 939 22 33,ozge.sahin@yahoo.com,2017-12-22,GOLD,false,"15.959,72 TL","844,05 TL",4,
+M0287,Ceren,Kılıç,kadın,1985-08-26,41,Eskişehir,5397045105,ceren.kilic@yahoo.com,2026-11-13,Standart,Evet,"22.130,10 TL",,3,
+M0288,mustafa,Özdemir,ERKEK,25/05/1990,36,Ankara ,,mustafa.ozdemir@yahoo.com,14/07/2019,Standart,Hayır,7842.97,526,2,
+M0289,Gül,Aslan,Kadın,13/10/1987,39,Kayseri,(0537) 751-3301,gul.aslan@gmail.com,18/11/2022,premium ,Evet,18526.06,"2472,64",,VIP müşteri
+M0290,Ali,Kılıç,erkek,1976-01-26,50,Eskişehir,0543 894 24 95, ali.kilic@hotmail.com ,2025-07-09,Standart,Evet,6959.38,509.44,5,
+M0291,İrem,Çetin,Kadın,1981-06-23,45,Ankara ,5561166623,irem.cetin@hotmail.com,2025-10-20,standart,Evet,8550.48,"535,37 TL",4,
+M0292,Hatice,Şahin,Kadın,2005-10-13,21,Eskişehir,,hatice.sahin@gmail.com,10/01/2020,Standart,false,"15.857,33 TL",,,VIP müşteri
+M0293,Hatice,Kurt,kadın,26.02.1982,44,eskisehir,5321275590,hatice.kurt@yahoo.com,2026-10-18,premium ,Hayır,"9.328,04 TL",529.84,4,
+M0294,ALI,Öztürk,ERKEK,2004-05-22,22,ANKARA,5567957788,ali.ozturkgmail.com,2021-01-01,standart,,24190,1268,4,Kampanya ile geldi
+M0295,Zeynep,Özkan,kadin,1982-12-26,44, İstanbul,(0533) 757-6872, zeynep.ozkan@outlook.com ,2017-06-07,Standart,true,10727.56,"1201,71",5,
+M0296,İrem,Kurt,kadin,05.02.1960,,Konya,0550 273 50 86,irem.kurt@gmail.com,2019-05-06,premium ,,5993.05,925,4,VIP müşteri
+M0297,Ceren,Yılmaz,kadin,1981-08-20,45,ADANA,+90 530 3657314,ceren.yilmazoutlook.com,2018-10-01,Standart,evet,15838,525.26,1,
+M0298,Zeynep,Öztürk,kadin,07.03.1960,66,Bursa,,zeynep.ozturk@gmail.com,06.05.2024,premium ,true,8713,"918,25 TL",3,Kurumsal fatura istiyor
+M0299,Hatice, Şimşek,K,1961-07-26,65,Ankara ,0537 221 87 02,hatice.simsek@outlook.com,2020-02-01,Standart,false,4181.23,"1.558,50 TL",3,
+M0300,Emre,Demir,E,1979-01-09,47,Kayseri,0533 859 64 73,emre.demir@outlook.com,2018-10-01,Standart,Hayır,14348.71,2062,4,VIP müşteri
+M0301,Özge,Koç,kadin,28.08.1957,,antalya,(0559) 303-6971,ozge.koc@gmail.com,2015-01-05,standart,,"7929,74","285,31 TL",1,
+M0302,İrem,Doğan,K,1989-10-15,37,İstanbul,(0540) 348-3052,irem.dogan@yahoo.com,2025-02-17,premium ,0,"1.200,08 TL",828.00,4,Kurumsal fatura istiyor
+M0303,Fatma,Aydın,kadın,2004-08-04,22, Bursa ,+90 556 9852408,FATMA.AYDIN@OUTLOOK.COM,15.12.2019,Standart,Evet,1950.42,227.79,,"Adres değişti, kontrol edilecek"
+M0304,Emre,Yıldırım,E,2004-06-09,22,Kayseri,+90 547 2410406,emre.yildirim@hotmail.com,2023-07-17,premium ,E,3682.24,2247.83,3,VIP müşteri
+M0305,İbrahim,Yıldırım,ERKEK,08/05/1973,53,trabzon,+90 552 7787380,ibrahim.yildirim@gmail.com,2026-05-16,Gold,1,"2729,61","784,39",1,
+M0306,Mehmet,YILDIZ,erkek,22.03.1987,39,IZMIR,,mehmet.yildiz@gmail.com,2018-08-04,Standart,H,"17036,06",1029.86,4,
+M0307,Mustafa,Çelik,ERKEK,09.02.2004,22,Eskisehir,0553 134 77 46, mustafa.celik@yahoo.com ,2025-03-12,Gold,H,"8769,53",,5,
+M0308,Fatma,YILDIRIM,kadin,1979-07-26,47,Trabzon,0555 682 16 57,fatma.yildirim@gmail.com,15.03.2025,Premium,H,"6.632,73 TL",2669.58,5,"Adres değişti, kontrol edilecek"
+M0309,Ceren,Özdemir,Kadın,22/09/1955,71,İSTANBUL,,ceren.ozdemir@outlook.com,2026-04-14,Standart,E,7645.54,"1.997,75 TL",,
+M0310,Gül,Kılıç,K,1982-05-10,44,Kayseri,+90 548 8736886,GUL.KILIC@YAHOO.COM,2021-02-05,standart,Hayır,,"2634,00",4,"Adres değişti, kontrol edilecek"
+M0311,Büşra,Aslan,,25.01.1981,45,Adana,5347760247,BUSRA.ASLAN@YAHOO.COM,2023-08-27,Standart,E,18896,"942,05",3,
+M0312,Serkan,Özdemir,Erkek,20.08.1991,35, Bursa ,0533 212 64 56,serkan.ozdemir@gmail.com,2018-04-04,premium ,true,3603.80,1511.15,3,VIP müşteri
+M0313,Zeynep,Öztürk,Kadın,04/11/1989,37,Adana,5457162932,zeynep.ozturk@yahoo.com,14.08.2016,Standart,Evet,15904.93,2464.72,3,VIP müşteri
+M0314,Emine,Kaya,K,1996-09-03,30,Izmir,5346903348,emine.kaya@outlook.com,26.05.2017,Premium,true,22060.60,76,3,"Adres değişti, kontrol edilecek"
+M0315,Büşra,Şimşek,K,1997-11-04,29,IZMIR,0551 899 28 83,,04/04/2026,Standart,false,14721,"1774,26",1,VIP müşteri
+M0316,Ahmet,Şimşek,E,1971-11-10,55,Kayseri,+90 553 3719411,ahmet.simsek@hotmail.com,2015-11-22,Standart,hayir,23088.77,2111.24,3,VIP müşteri
+M0317,Serkan,Demir,ERKEK,1976-02-19,50,Bursa,0555 967 79 62,serkan.demir@gmail.com,2015-10-18,Gold,,,,3,
+M0318,hatice,Demir,K,1965-01-05,61,Adana,,hatice.demir@gmail.com,20.10.2016,Standart,1,,,1,Kampanya ile geldi
+M0319,  Uğur, Demir,Erkek,22.11.1990,36,İSTANBUL,0547 908 95 26,ugur.demir@yahoo.com,2021-12-14,Standart,Hayır,12690.11,"1322,97",4,
+M0320,Hatice,Aslan,,20.06.1958,68,Adana,0537 590 58 71,hatice.aslan@yahoo.com,2016-11-03,Gold,Hayır,"-24773,47",2173,3,
+M0321,Emine,Doğan,K,2004-05-24,22,Konya,5337247667,emine.dogan@hotmail.com,15.12.2018,premium ,Evet,1349.94,2131,4,
+M0322,MERVE,Özdemir,Kadın,26.05.1960,66,ADANA,0536 145 87 75, merve.ozdemir@yahoo.com ,2026-12-25,Standart,Hayır,11100.49,"1169,01",5,Telefonla ulaşılamadı
+M0323,Özge,Çetin,kadın,1982-04-25,44,ADANA,0540 762 03 09,ozge.cetin@outlook.com,26.05.2025,Standart,Evet,18640.85,"439,02",,
+M0324,Murat,Çetin,ERKEK,1956-05-28,70,Trabzon,0537 392 75 45,murat.cetin@gmail.com,06.01.2025,premium ,H,10215.27,"284,66 TL",2,
+M0984,Elif, Öztürk,kadın,12.06.1980,46,Ankara ,5474303493,elif.ozturk@gmail.com,2018-03-02,Premium,Evet,901.17,"2892,38",5,Telefonla ulaşılamadı
+M0325,İrem,Aydın,,14/11/1971,150,bursa,0534 141 43 06,irem.aydin@outlook.com,2021-11-12,Premium,H,2729.09,383.89,5,
+M0326,Uğur,Özkan,E,17/10/1956,70,bursa,+90 550 8014220, ugur.ozkan@gmail.com ,2023-01-20,premium ,1,20768.17,2192,2,
+M0327,Hasan,Öztürk,Erkek,2004-07-08,22,bursa,,HASAN.OZTURK@HOTMAIL.COM,19.11.2021,Premium,hayir,18319.96,1117.55,5,
+M0328,Özge,ÇELIK,kadın,06/12/1991,35,Eskişehir,(0534) 963-8539,ozge.celikyahoo.com,13.03.2020,Gold,false,4169.27,2308.25,2,
+M0329,  Oğuzhan,Şahin,ERKEK,2001-11-21,25,ADANA,0540 835 82 69,oguzhan.sahinoutlook.com,2016-04-10,Standart,H,"18.517,44 TL","2.285,10 TL",3,İade talebi var
+M0330,İbrahim,Özdemir,Erkek,10/03/1975,51,bursa,,ibrahim.ozdemir@outlook.com,2018-09-27,Standart,Evet,"12.978,37 TL",1865.66,2,İade talebi var
+M0331,Ali,Yılmaz,ERKEK,1986-02-28,,Eskisehir,,ali.yilmaz@gmail.com,2018-12-03,standart,E,"3.154,47 TL","2758,09",2,Telefonla ulaşılamadı
+,,,,,,,,,,,,,,,
+M0332,Can,Arslan,E,1957-11-07,69, Bursa ,(0534) 912-8681,can.arslan@yahoo.com,03/11/2018,Gold,Evet,"16.528,26 TL","155,13 TL",3,Kampanya ile geldi
+M0333,Zeynep,Kaya,kadın,1981-09-16,45,konya,,zeynep.kaya@outlook.com,08.06.2022,Standart,Evet,"13.261,53 TL",2639.77,4,
+M0334,Merve,Çelik,kadin,2004-08-14,22,Bursa,0559 191 65 95,merve.celik@hotmail.com,2015-05-15,Standart,Hayır,7273.26,"2674,94",5,Kampanya ile geldi
+M0335,Mustafa,Şimşek,E,1989-03-12,-5,Konya,, mustafa.simsek@gmail.com ,2023-02-17,premium ,Evet,16373.29,1118.19,3,
+M0336,Can ,Öztürk,ERKEK,27.04.1957,69,IZMIR,+90 539 6431233,can.ozturk@gmail.com,2022-04-04,premium ,true,21549.59,1538.30,1,VIP müşteri
+M0337,Murat,Özdemir,,1999-08-19,27,Eskisehir,0539 657 73 41,murat.ozdemir@gmail.com,28/04/2017,Gold,Evet,9841.13,"1662,42",1,"Adres değişti, kontrol edilecek"
+M0338,Serkan,Özkan,E,2003-06-21,23,Konya,+90 544 9103333,serkan.ozkangmail.com,2021-12-03,Standart,Evet,"912,74 TL",1816.25,4,
+M0339,Fatma,Kaya,kadın,1982-10-21,44,trabzon,5399778699,fatma.kaya@outlook.com,2019-08-15,standart,false,"9985,14",1334,5,
+M0340,İrem, Kara,Kadın,01/11/1955,71,ANTALYA,(0538) 576-7876,irem.kara@yahoo.com,20.06.2019,Premium,Hayır,"4.691,86 TL","1636,31",4,
+M0341,Mehmet,Yıldırım,ERKEK,1972-10-05,54,konya,0545 100 41 41,mehmet.yildirim@gmail.com,2022-07-22,Premium,Hayır,"24166,47",1866.87,1,VIP müşteri
+M0342,Merve,Kara,kadın,01/03/1977,49,IZMIR,(0557) 881-9455,merve.kara@outlook.com,18/10/2018,Gold,true,17783.69,,2,
+M0343,Hatice, Koç,K,1967-10-21,150,Trabzon,5358943146,hatice.koc@gmail.com,2015-10-23,Standart,,15169,861.11,5,
+M0344,Gül,Kaya,kadın,27.07.1975,51,Kayseri,0531 208 97 62,gul.kaya@hotmail.com,2016-03-15,Gold,false,"8.316,62 TL",2704.02,5,Kurumsal fatura istiyor
+,,,,,,,,,,,,,,,
+M0345,Ahmet,Özdemir,Erkek,1972-11-12,54,Kayseri,0558 513 94 78,ahmet.ozdemir@hotmail.com,2026-03-10,Premium,Evet,2204.05,"588,38 TL",1,VIP müşteri
+M0346,elif,Aydın,K,1967-12-14,59,Ankara ,0555 584 33 97,elif.aydin@outlook.com,2018-05-07,Standart,Evet,"8.878,83 TL","2328,49",3,"Adres değişti, kontrol edilecek"
+M0347,Şeyma,Arslan,K,1978-08-18,48,ANKARA,(0530) 836-5343,seyma.arslan@yahoo.com,2026-07-24,Gold,E,"-21733,23","1293,15",2,"Adres değişti, kontrol edilecek"
+M0348,Hüseyin,Kaya,ERKEK,1969-03-22,57,ADANA,0531 251 66 37,HUSEYIN.KAYA@HOTMAIL.COM,2022-07-06,Standart,evet,23849,134.24,3,
+M0349,Ebru,Yıldırım,K,1982-02-13,44,İSTANBUL,+90 554 3240199, ebru.yildirim@outlook.com ,2025-12-28,GOLD,Hayır,3983.25,"1.672,00 TL",4,Kurumsal fatura istiyor
+M0350,ahmet,Öztürk,Erkek,1993-03-10,33,Kayseri,0551 906 40 03,ahmet.ozturk@yahoo.com,17.11.2021,premium ,hayir,22864.65,"457,34",4,
+M0351,İbrahim,Yılmaz,ERKEK,26.10.1965,61,İSTANBUL,+90 544 9423195,ibrahim.yilmaz@yahoo.com,04.06.2023,GOLD,Hayır,"16345,43",1296,,
+M0695,Özge,Özkan,kadin,23.01.1956,70,izmir,0554 818 75 82, ozge.ozkan@outlook.com ,21.09.2026,Standart,0,16344,1892.79,3,"Adres değişti, kontrol edilecek"
+M0352,Hatice,Özkan,kadin,1971-01-18,55,Adana,+90 539 6987542,hatice.ozkan@yahoo.com,2025-01-20,Standart,Hayır,"11619,08",2610.30,5,
+M0353,MUSTAFA, Çelik,ERKEK,1995-09-24,31,Kayseri,+90 559 6066483,mustafa.celik@gmail.com,24.05.2026,Standart,,,,1,
+M0354,Hüseyin,Şimşek,Erkek,1987-11-10,39,konya,0543 447 51 71,huseyin.simsek@yahoo.com,2019-05-15,standart,Evet,5380.23,860.62,3,
+M0355,Şeyma,Özdemir,K,2001-09-23,25,trabzon,+90 542 5289809,seyma.ozdemir@gmail.com,2023-06-03,standart,E,11890.07,1061.70,3,Telefonla ulaşılamadı
+M0356,Zeynep ,Şimşek,Kadın,1992-10-10,34,ANTALYA,5357729618,ZEYNEP.SIMSEK@OUTLOOK.COM,2021-10-09,standart,0,18601.30,1157,2,Telefonla ulaşılamadı
+M0357,Hasan,Koç,ERKEK,1989-11-04,37,antalya,,hasan.koc@yahoo.com,2015-10-08,Standart,H,"3.924,20 TL","1.230,16 TL",,
+M0358,Elif,Yıldız,Kadın,1991-06-05,35,Kayseri,0558 151 82 44,elif.yildiz@yahoo.com,15/10/2025,Standart,Hayır,"13.801,43 TL",2558.41,4,Kampanya ile geldi
+M0359,Serkan,Yıldız,,25.12.1970,56,Istanbul,+90 547 1397957,serkan.yildiz@gmail.com,2021-12-25,GOLD,false,,"2986,83",4,"Adres değişti, kontrol edilecek"
+M0360,Fatma,Şahin,Kadın,16.12.1964,62,IZMIR,0554 536 20 68,fatma.sahin@yahoo.com,2022-12-09,Standart,hayir,10322.33,"2.743,28 TL",2,
+M0361,Hatice,Özkan,K,1978-01-28,48,Eskisehir,5393489124,hatice.ozkan@outlook.com,28/12/2023,GOLD,Hayır,"10996,56",2244.01,5,
+M0362,Oğuzhan,Koç,erkek,1975-11-07,51,trabzon,(0544) 120-4695,oguzhan.koc@hotmail.com,2020-11-02,Standart,1,"4.384,68 TL",91.99,5,İade talebi var
+M0363,Emre,Demir,erkek,1958-03-17,68,Bursa,0536 481 82 63,emre.demir@yahoo.com,11.01.2023,Standart,evet,"17.240,94 TL","168,69 TL",2,"Adres değişti, kontrol edilecek"
+M0364,Özge,Özkan,,1968-10-09,58,Adana,+90 535 6513654,,2019-05-28,standart,E,"17999,54","1.945,75 TL",4,Telefonla ulaşılamadı
+M0365,Ceren,Yıldız,kadin,1986-06-25,999,Antalya,,ceren.yildiz@hotmail.com,2017-06-06,GOLD,hayir,23132.38,1931.75,2,Telefonla ulaşılamadı
+M0366,Özge,Kara,kadın,01.07.1996,30,antalya,,ozge.kara@outlook.com,2017-08-25,Gold,evet,"23358,25",1143.83,5,
+M0367,Merve,Kılıç,kadin,09/04/1975,51,Antalya,0548 729 17 74,merve.kilic@gmail.com,2019-09-12,Premium,Evet,"1.860,67 TL",2182,1,
+M0368,Ceren,Aslan,Kadın,1964-06-25,62,Eskişehir,0558 460 39 61,ceren.aslan@yahoo.com,07.06.2020,Premium,E,"8196,05",,1,
+M0369,Merve,Aslan,Kadın,1980-12-03,46,trabzon,+90 547 2884667,merve.aslan@gmail.com,21/10/2022,Standart,hayir,"405,03",144,3,"Adres değişti, kontrol edilecek"
+M0370,Dilek,Çelik,kadin,19.04.1996,30,trabzon,+90 540 9931590,DILEK.CELIK@HOTMAIL.COM,23/06/2024,Standart,evet,"22234,92",916.75,1,
+M0371,Özge,ŞIMŞEK,K,1957-07-01,69,Konya,+90 553 4499464,ozge.simsek@yahoo.com,2018-04-25,Standart,Evet,,"531,70 TL",4,Kampanya ile geldi
+M0372,Mehmet,YILDIZ,E,2003-07-28,23,konya,(0541) 620-0630,mehmet.yildizyahoo.com,08/05/2025,Standart,0,"4774,53",2409.38,2,"Adres değişti, kontrol edilecek"
+M0373,Emine,Arslan,kadın,1957-07-06,69,Trabzon,5463539743,emine.arslan@hotmail.com,2016-03-01,Premium,true,"3505,51",,5,
+M0374,  Ahmet,Yılmaz,ERKEK,14/08/1976,, İstanbul,0547 838 89 51,ahmet.yilmaz@gmail.com,2022-05-05,standart,H,"9425,92",1599.35,4,"Adres değişti, kontrol edilecek"
+M0375,Serkan,Özkan,erkek,23/06/1967,59, Bursa ,+90 551 9722758,SERKAN.OZKAN@OUTLOOK.COM,2017-06-14,Standart,H,"2054,72",1241,4,Kurumsal fatura istiyor
+M0376,İbrahim,Kaya,Erkek,2005-09-15,21,Bursa,,,11.05.2017,premium ,hayir,"-9.919,09 TL","1468,29",4,Telefonla ulaşılamadı
+M0377,Çağrı,Koç,erkek,1971-09-06,55,ankara,0558 957 15 57,CAGRI.KOC@HOTMAIL.COM,2018-12-24,Standart,H,24377,"404,82 TL",5,İade talebi var
+M0725,BURAK,Yıldız,erkek,20.08.1963,63,Antalya,(0537) 725-8332,burak.yildiz@gmail.com,2018-06-22,standart,evet,13401.25,"2605,67",5,"Adres değişti, kontrol edilecek"
+M0378,Elif,Koç,kadın,05.06.1965,61,Izmir,0539 100 59 32,elif.koc@outlook.com,20/10/2026,Standart,hayir,"21.457,38 TL",2879.22,3,
+M0379,Çağrı,Öztürk,erkek,01.06.1980,46,bursa,+90 546 6220408,cagri.ozturk@yahoo.com,2022-05-27,premium ,Evet,1763.29,,3,Kurumsal fatura istiyor
+M0380,EMINE,Kaya,kadin,1979-12-14,47,Kayseri,(0550) 276-4796, emine.kaya@outlook.com ,09.05.2026,standart,true,"21906,06",2393.64,2,
+M0381,  Fatma,Kara,K,1970-10-04,56,Ankara ,+90 554 5003283,FATMA.KARA@YAHOO.COM,2026-12-02,premium ,,"14.016,77 TL",1158,4,
+M0382,Serkan,Aslan,E,1997-08-26,29,ANKARA,(0544) 541-5321,serkan.aslan@hotmail.com,11.11.2023,standart,hayir,23016,2200,5,
+M0383,Şeyma,Kurt,K,12.08.2002,24,Ankara,0535 641 50 10,seyma.kurt@hotmail.com,2023-12-21,Standart,true,"15986,29",1516.72,5,
+M0384,Şeyma,Kılıç,kadın,1971-04-18,55,Adana,+90 538 1442233,seyma.kilic@hotmail.com,21.08.2018,Standart,Evet,21125.24,,2,Kampanya ile geldi
+M0385,Büşra,Aslan,kadin,1990-06-18,36,Kayseri,0552 325 64 14,BUSRA.ASLAN@HOTMAIL.COM,04/03/2024,premium ,Hayır,18669.82,2946,5,Kampanya ile geldi
+M0386,Hatice,Kurt,,1969-12-05,57,Kayseri,,hatice.kurt@outlook.com,2026-01-23,GOLD,false,"12428,32",2861.83,3,VIP müşteri
+M0387,Büşra,Özdemir,kadin,1989-12-07,37,IZMIR,(0549) 400-8839,busra.ozdemir@gmail.com,2022-12-04,Standart,true,"21.568,35 TL",,2,VIP müşteri
+M0388,İbrahim,Kara,erkek,1963-01-20,63,ADANA,5471992308,ibrahim.kara@gmail.com,2023-01-01,Premium,Evet,12492,"1.234,21 TL",2,
+M0389,Mustafa,Yıldırım,E,1995-01-20,31,ankara,(0547) 301-8015,mustafa.yildirimoutlook.com,2016-06-22,Standart,Evet,"14.992,96 TL","2679,74",3,Kampanya ile geldi
+M0390,murat,Kurt,Erkek,03.09.1979,47,Konya,5409847254,MURAT.KURT@YAHOO.COM,2025-04-10,premium ,hayir,9142.34,,5,VIP müşteri
+M0391,Merve,Demir,kadin,11.11.1986,-5,antalya,0547 146 91 43,merve.demir@outlook.com,02.09.2020,GOLD,false,"24.807,18 TL",2323,1,İade talebi var
+M0392,İrem,Kaya,K,01/05/1968,58,ankara,,IREM.KAYA@YAHOO.COM,2020-07-02,Gold,H,"12381,88",1858,,VIP müşteri
+M0393,Can,Özdemir,ERKEK,23.01.1968,58,İSTANBUL,0534 474 08 92,can.ozdemir@gmail.com,2022-02-06,Standart,false,20588.87,"2535,77",5,Kurumsal fatura istiyor
+M0394,Özge,ÖZDEMIR,kadin,25.02.1973,53,Bursa,+90 532 5055922,ozge.ozdemir@outlook.com,20.08.2017,Gold,hayir,13868.75,424.99,2,Kampanya ile geldi
+M0395,zeynep, Arslan,Kadın,1971-09-06,55,ADANA,0540 195 14 88,zeynep.arslan@gmail.com,20.01.2023,standart,1,3827.44,,4,Telefonla ulaşılamadı
+M0396,Merve,Yılmaz,kadın,08.12.1991,35, İstanbul,0549 519 50 13,merve.yilmaz@yahoo.com,18/08/2017,Gold,Evet,-13639.56,"2480,80",4,VIP müşteri
+M0397,Uğur,Yıldız,Erkek,1978-08-24,48,eskisehir,+90 542 8776527,ugur.yildiz@outlook.com,2017-12-17,Gold,false,17767.15,719.61,5,Kurumsal fatura istiyor
+M0710,Hasan,Yılmaz,Erkek,04/01/1998,28,ANKARA,(0542) 812-0500, hasan.yilmaz@hotmail.com ,2023-03-05,Standart,E,19706.53,,,
+M0398,Oğuzhan ,Doğan,E,13/11/1984,42,bursa,,oguzhan.dogan@gmail.com,2021-10-22,Standart,0,"3.533,29 TL","1974,10",4,
+M0399,Hatice, Çetin,K,07.06.1970,56,Kayseri,(0536) 616-0031,hatice.cetin@outlook.com,2020-10-27,standart,false,16904.74,302.96,,İade talebi var
+M0400,Dilek,Çelik,kadın,1965-03-13,61,trabzon,(0545) 385-9809,dilek.celikoutlook.com,2024-10-06,Standart,Hayır,,"2.551,58 TL",3,
+M0401,uğur,Doğan,erkek,1959-05-07,67,ankara,+90 546 1393330,ugur.dogan@hotmail.com,2018-12-10,GOLD,1,24039.38,"2148,65",4,Telefonla ulaşılamadı
+M0402,Fatma,Arslan,Kadın,1990-07-23,36,Kayseri,5415388717,fatma.arslan@yahoo.com,2016-08-22,standart,,"7.567,76 TL",1436.86,5,
+M0403,Mehmet,Öztürk,erkek,1959-11-28,67,Ankara,5512775578,mehmet.ozturk@gmail.com,2018-12-03,Standart,Evet,"-241,13 TL","2430,61",3,
+M0241,Burak,Aydın,E,1967-07-08,59,ISTANBUL,+90 553 4521118,burak.aydin@yahoo.com,2022-06-26,Gold,true,"7046,13","2990,68",1,
+M0404,Fatma ,Kılıç,kadin,1975-03-18,51,Kayseri,5363080547,fatma.kilic@gmail.com,2020-04-06,Premium,H,"11.730,26 TL","1795,85",3,
+M0405,ebru, Doğan,K,25/10/2002,,Antalya,5412105263,ebru.dogan@outlook.com,2026-08-12,premium ,1,"1.616,33 TL","1065,46",4,
+M0406,Ahmet,Doğan,ERKEK,1981-07-12,45,eskisehir,0555 389 87 66,ahmet.dogan@hotmail.com,2015-07-16,standart,evet,11304.41,2264.13,3,
+M0407,Serkan,Kurt,ERKEK,1972-04-14,54,Adana,0539 366 09 06,serkan.kurt@outlook.com,2021-10-04,Premium,1,"12183,55",1092,4,
+M0408,Büşra,Demir,K,19/11/1956,70,bursa,(0537) 497-6500,busra.demir@hotmail.com,2022-01-11,Standart,true,"15846,79","1454,75",5,
+M0409,Murat,Şimşek,E,11.08.2001,25,IZMIR,(0547) 435-6421,,2024-10-04,Standart,false,21194,"777,43 TL",4,İade talebi var
+M0410,Ceren,Kılıç,kadın,15.10.1982,44,IZMIR,+90 533 5589441,ceren.kilic@hotmail.com,2022-05-06,standart,Evet,632.09,2299,3,İade talebi var
+M0725,BURAK,Yıldız,erkek,20.08.1963,63,Antalya,(0537) 725-8332,burak.yildiz@gmail.com,2018-06-22,standart,evet,13401.25,"2605,67",5,"Adres değişti, kontrol edilecek"
+M0411,Zeynep, Arslan,K,2001-02-03,,Adana,0533 977 08 02,zeynep.arslan@hotmail.com,2020-06-11,standart,hayir,8165.26,"151,88 TL",1,
+M0412,Burak, Kılıç,ERKEK,1999-01-02,27,İzmir,,burak.kilic@hotmail.com,25.07.2020,GOLD,Evet,"19.069,10 TL",720.82,,
+M0413,Can,Aslan,,24.11.1990,36, Bursa ,+90 538 7279721, can.aslan@hotmail.com ,2024-05-11,Premium,true,12286.63,287.85,3,
+,,,,,,,,,,,,,,,
+M0414,Gül, Koç,,2004-04-17,22,ankara,(0530) 463-0984,gul.koc@outlook.com,2026-07-24,GOLD,H,"5003,57",,5,"Adres değişti, kontrol edilecek"
+M0415,Hüseyin,Öztürk,Erkek,1959-12-12,67,ISTANBUL,0543 137 57 17, huseyin.ozturk@gmail.com ,2019-03-09,Gold,Evet,,"1175,19",1,Telefonla ulaşılamadı
+M0416,uğur,Kara,E,06/07/1966,-5,Antalya,5481738763,ugur.kara@outlook.com,07.08.2026,Standart,0,17571.92,2207,4,
+M0417,Çağrı,Yılmaz,ERKEK,1996-12-18,30, Bursa ,+90 540 6818132,cagri.yilmaz@yahoo.com,05.05.2020,premium ,0,"21.211,41 TL",1123.90,4,VIP müşteri
+M0418,Emine,Çelik,kadın,1976-12-13,50,ISTANBUL,,emine.celik@gmail.com,09/01/2024,Standart,false,12658.82,"1893,94",3,
+M0419,Hatice,Doğan,kadın,01/12/1990,36,Kayseri,+90 546 2808598,hatice.dogan@gmail.com,2019-04-25,Gold,Hayır,"18745,66",,3,
+,,,,,,,,,,,,,,,
+M0420,Ayşe,Özdemir,Kadın,1962-07-20,64,antalya,5451702543,ayse.ozdemir@gmail.com,09.01.2020,GOLD,hayir,"23.775,32 TL",1104.67,5,Kurumsal fatura istiyor
+M0421,Uğur,Doğan,,1998-10-16,,Eskişehir,0539 856 98 62,ugur.dogan@yahoo.com,19/03/2025,Standart,Hayır,"11.871,79 TL","294,75 TL",2,"Adres değişti, kontrol edilecek"
+M0422,Şeyma,KILIÇ,kadin,1989-04-01,,Izmir,(0553) 396-3386,seyma.kilic@gmail.com,28.06.2018,premium ,evet,"7334,74",906,3,
+M0423,Zeynep,Çelik,,18.07.2002,24,eskisehir,0532 209 34 60,zeynep.celik@outlook.com,2023-04-05,Standart,Evet,"19.858,43 TL","2139,81",3,"Adres değişti, kontrol edilecek"
+M0424,  Emre,Doğan,erkek,17.02.1990,36,Kayseri,0548 990 06 36,emre.dogan@hotmail.com,2018-08-26,premium ,Hayır,"2.896,25 TL",647.22,4,VIP müşteri
+M0425,Burak,Kurt,Erkek,1959-01-25,67,Eskisehir,(0557) 637-6889,burak.kurt@gmail.com,2026-06-13,Gold,false,,"535,96 TL",5,İade talebi var
+M0426,Burak,Yıldız,ERKEK,26/11/1970,56,Kayseri,(0540) 609-1832,burak.yildizoutlook.com,2022-09-16,Standart,Hayır,10432.91,"2128,20",1,
+M0427,Oğuzhan,Demir,erkek,1971-11-22,55,konya,(0549) 333-6691,oguzhan.demir@outlook.com,2025-06-23,standart,evet,"22680,44","1.078,11 TL",3,
+M0466,Ebru,Şimşek,kadın,21.05.1990,36,İzmir,+90 557 3977034,ebru.simsek@yahoo.com,2018-09-07,Gold,Hayır,"1517,79",2788.01,3,
+M0428,İrem,Özdemir,K,13.02.1995,31,Izmir,0542 105 48 12,irem.ozdemiroutlook.com,19.09.2022,GOLD,evet,9374.97,,5,Telefonla ulaşılamadı
+M0429,Oğuzhan,Şahin,Erkek,1985-01-22,41,Konya,0530 286 95 19,oguzhan.sahin@outlook.com,08.04.2018,Premium,Hayır,1025.87,367.01,2,
+M0430,Hasan,Öztürk,Erkek,06/10/1965,61,İzmir,0559 469 67 18,hasan.ozturk@gmail.com,19/07/2019,GOLD,Hayır,14281.01,2923.55,4,
+M0431,Büşra,Çetin,kadin,1964-08-20,62, İstanbul,5342297834,busra.cetin@yahoo.com,2021-04-07,GOLD,E,19126.40,2036.27,5,
+M0432,Dilek,Kara,Kadın,1956-06-08,70,Eskisehir,+90 559 5359712,dilek.kara@hotmail.com,2024-11-17,Gold,,20002.52,1068.29,4,
+M0433,Mehmet, Yıldız,E,21.10.1960,66,Eskişehir,0557 395 18 49,mehmet.yildizyahoo.com,01.04.2017,Gold,H,"7328,82",871.61,5,
+M0434,Ceren,Yıldız,kadın,1989-03-06,37,izmir,0534 321 94 74,ceren.yildiz@outlook.com,2019-08-08,Standart,false,-6141.16,"2573,45",1,
+M0435,Merve,Çelik,kadin,17/03/1955,71,trabzon,0534 161 09 70, merve.celik@outlook.com ,2016-10-14,Premium,1,22219.82,"1.959,69 TL",4,
+M0436,Ceren,Çelik,K,1983-07-02,43,Adana,0534 269 92 77,ceren.celik@gmail.com,2021-11-28,Premium,1,3557,"2.715,81 TL",4,
+M0437,Serkan,Kara,erkek,1959-08-13,67,İstanbul,0549 872 24 01,serkan.kara@outlook.com,2015-09-19,premium ,hayir,"3.648,48 TL","845,35",,
+M0438,Emre,Özkan,ERKEK,01/05/1987,39,konya,5368019182,EMRE.OZKAN@YAHOO.COM,2017-07-18,Gold,Evet,,474.66,4,
+M0439,Büşra,Demir,kadin,1969-11-22,57,Ankara,5349724962,busra.demir@hotmail.com,2015-07-16,Premium,Hayır,,,4,
+M0440,Hüseyin,Aydın,erkek,06.04.1961,65,bursa,(0559) 211-2674,huseyin.aydin@gmail.com,2021-03-14,Standart,1,,2107.28,4,
+M0441,Büşra,KILIÇ,kadın,26.02.1992,34,Kayseri,,busra.kilic@gmail.com,10/03/2015,standart,0,"8402,78",1800,2,
+M0442,Mehmet,Kaya,,10.10.1965,61,Kayseri,(0546) 220-2646,mehmet.kaya@outlook.com,2022-10-28,Standart,Hayır,"24704,62","2473,22",4,
+M0443,Hatice,Yıldız,K,1999-03-23,27,ANTALYA,5321985629,hatice.yildiz@gmail.com,05.03.2022,Premium,hayir,17641.44,2430.55,5,
+M0444,İbrahim,Aslan,E,13.11.1962,64,bursa,+90 557 6428764,ibrahim.aslan@outlook.com,2026-07-22,Standart,Evet,16404,1202.84,5,
+M0445,Büşra,Arslan,kadin,1964-04-05,62,Antalya,0551 947 21 77, busra.arslan@yahoo.com ,2024-10-20,Standart,Hayır,,"2.324,04 TL",5,
+M0446,Çağrı,Çetin,Erkek,22/04/1957,,eskisehir,0538 762 38 55,cagri.cetin@hotmail.com,2022-04-13,Standart,Evet,23226,1845.84,4,İade talebi var
+M0447,Ahmet,Koç,Erkek,2001-01-22,25,Eskisehir,,ahmet.koc@gmail.com,2026-12-09,Premium,0,5335.36,898.29,4,VIP müşteri
+,,,,,,,,,,,,,,,
+M0448,Zeynep,Doğan,Kadın,1961-06-04,65,ankara,+90 556 9968963,zeynep.dogan@gmail.com,2024-05-26,Standart,1,21830.53,59,5,İade talebi var
+M0449,can,Yılmaz,Erkek,1994-02-26,32,izmir,0555 775 21 48,can.yilmaz@hotmail.com,24.10.2022,Gold,,"8552,53",,5,"Adres değişti, kontrol edilecek"
+M0450,Murat,KILIÇ,,05.02.1975,51,Eskişehir,5499732778,murat.kilic@gmail.com,18/08/2022,standart,Evet,"93,04",2963.60,4,Telefonla ulaşılamadı
+M0451,Emine,Kurt,,1982-02-16,44,ANTALYA,0539 782 61 60,emine.kurt@outlook.com,2026-02-28,Standart,1,24101.95,,5,
+M0452,Fatma,Yıldız,K,13.02.1991,35,ANTALYA,,fatma.yildiz@yahoo.com,2020-05-24,Standart,Evet,,"285,01 TL",3,
+M0453,Ahmet,Kara,erkek,24/03/1978,48,ANKARA,0557 955 10 86,ahmet.kara@yahoo.com,19.05.2023,Gold,Hayır,"4.209,50 TL",1728.59,1,
+,,,,,,,,,,,,,,,
+M0454,  İbrahim,Yıldırım,ERKEK,09.12.1988,38,Kayseri,(0548) 409-3012,,2018-03-23,Gold,false,6734.01,2674.22,4,VIP müşteri
+M0455,Elif,Aydın,Kadın,1962-08-22,64,Adana,0550 344 80 55,elif.aydin@outlook.com,2025-11-08,Premium,true,8533.92,483.61,5,"Adres değişti, kontrol edilecek"
+M0456,Ceren,Kaya,K,23/04/2002,24,IZMIR,,ceren.kaya@outlook.com,2018-08-05,Gold,0,"6.983,20 TL",90.61,4,İade talebi var
+M0457,Uğur,Çelik,Erkek,1962-05-26,64,ANTALYA,,,2015-03-01,GOLD,H,12912.01,"1.240,96 TL",,
+M0458,Emine,Aslan,kadin,1971-08-08,55,Kayseri,5471275672,emine.aslan@gmail.com,14/04/2017,Gold,Hayır,"2.402,25 TL",,5,
+M0459,Özge,Çetin,Kadın,2000-10-04,26,ISTANBUL,0538 504 68 32,ozge.cetin@outlook.com,2025-12-24,premium ,,,"404,82",4,
+M0460,Özge,Özkan,K,02.12.1969,57,konya,0536 450 76 28,ozge.ozkan@outlook.com,08.08.2025,Standart,Evet,"13907,17","2229,76",5,
+M0461,Uğur ,Özdemir,erkek,1998-07-04,28,eskisehir,0552 378 81 91, ugur.ozdemir@outlook.com ,18.10.2017,Gold,Hayır,"190,57 TL","1622,44",2,"Adres değişti, kontrol edilecek"
+M0462,Emine,Şimşek,kadın,1968-09-16,58,ADANA,0550 326 85 84,emine.simsek@hotmail.com,08/03/2018,Standart,evet,"9.388,15 TL",2785.38,3,İade talebi var
+M0803,Oğuzhan ,Aydın,Erkek,26.03.1976,50,İSTANBUL,0542 998 49 91,oguzhan.aydin@hotmail.com,2016-11-26,GOLD,Evet,"24292,47",2257.23,2,Kampanya ile geldi
+M0463,  Hüseyin,Aydın,,06.08.1976,50,Eskişehir,0557 666 53 55,HUSEYIN.AYDIN@GMAIL.COM,01/12/2025,Standart,Evet,3492.81,"2111,39",4,Telefonla ulaşılamadı
+M0464,Mehmet,Yıldırım,E,1985-05-09,41,Istanbul,5473482081,mehmet.yildirim@yahoo.com,2023-02-05,Premium,Hayır,"18711,79",2171.71,2,VIP müşteri
+M0465,Özge,Aslan,kadın,1984-05-17,,ADANA,5407200293,ozge.aslan@outlook.com,13.10.2017,Standart,0,"15.916,70 TL","2.185,50 TL",4,
+M0076,Can,Öztürk,ERKEK,1988-12-07,38,bursa,5542049645,can.ozturk@hotmail.com,2018-08-04,premium ,Hayır,,1989.06,4,VIP müşteri
+M0466,Ebru,Şimşek,kadın,21.05.1990,36,İzmir,+90 557 3977034,ebru.simsek@yahoo.com,2018-09-07,Gold,Hayır,"1517,79",2788.01,3,
+M0467,Fatma,Çelik,K,15/02/1999,27,ADANA,0556 754 62 02,fatma.celik@yahoo.com,28/05/2020,Standart,true,"3964,82","1288,41",3,
+M0468,Gül,Yıldız,Kadın,1973-12-04,53,eskisehir,+90 547 9404879,gul.yildiz@outlook.com,20.08.2017,Standart,0,"7693,24",2596.10,3,Telefonla ulaşılamadı
+M0469,Serkan,Özdemir,E,15.09.1970,56, Bursa ,+90 555 3076663,serkan.ozdemir@hotmail.com,2016-11-22,Gold,Evet,"6.442,93 TL",2141.19,3,
+M0470,Merve, Kaya,kadin,2001-01-26,25,konya,(0533) 661-3463,merve.kaya@gmail.com,2024-09-01,GOLD,1,"2.382,69 TL","2582,22",3,
+M0471,Serkan,Şimşek,erkek,1962-02-18,64,ADANA,+90 537 7660590, serkan.simsek@outlook.com ,25/03/2024,Gold,Evet,15243,2663.36,2,
+M0472,Emre,ÇELIK,Erkek,1959-06-08,67,ANKARA,+90 542 8191881,emre.celik@gmail.com,2016-02-24,Standart,Evet,,2578,4,
+M0743,Emre,Kaya,Erkek,1968-06-07,58,antalya,0550 272 85 20,emre.kaya@hotmail.com,2022-06-12,Gold,Evet,"15951,43",231.24,4,VIP müşteri
+M0473,Ali,Doğan,Erkek,1979-07-17,47,Adana,+90 543 2824919,ali.dogan@yahoo.com,05.11.2023,Premium,E,"17122,70",2823.91,4,
+M0474,Özge,Yılmaz,K,04.01.2005,21,bursa,5441302898,ozge.yilmaz@gmail.com,2024-10-23,Premium,E,"21.570,84 TL",,4,Kurumsal fatura istiyor
+,,,,,,,,,,,,,,,
+M0475,HÜSEYIN,Özkan,ERKEK,13.10.1965,61,Kayseri,0548 516 41 18,huseyin.ozkan@gmail.com,19.05.2023,Gold,Evet,21739,2499.33,4,
+M0476,Zeynep,Aslan,,18/05/1980,46,Kayseri,+90 553 4827056,zeynep.aslan@hotmail.com,12.10.2025,Standart,0,24750,"1224,08",1,
+M0477,Uğur,Doğan,ERKEK,1981-10-13,45,Konya,,ugur.dogan@hotmail.com,04.07.2022,Standart,hayir,13731.30,"484,36 TL",3,Kampanya ile geldi
+M0478,Dilek,Şahin,kadın,01.01.1971,55, Bursa ,5468285474,dilek.sahin@yahoo.com,27/02/2015,GOLD,Hayır,19907.09,1551.64,1,
+M0479,Hasan,Yılmaz,,14.11.1958,68,Antalya,0531 718 00 73,hasan.yilmaz@outlook.com,2022-08-15,GOLD,Evet,7325.86,,3,
+M0480,Çağrı,Aslan,,1997-09-22,29,Ankara ,0532 427 60 62,cagri.aslan@yahoo.com,12.06.2017,Standart,evet,18124.70,,2,
+M0481,Dilek,Demir,kadın,1984-07-04,0,İSTANBUL,(0544) 224-7151,dilek.demir@outlook.com,24/01/2024,standart,Evet,2815.50,752.02,3,İade talebi var
+M0482,Ebru,Şahin,kadın,01.02.1982,44,Antalya,(0550) 254-8009,ebru.sahin@hotmail.com,17/05/2018,GOLD,Evet,"9.958,99 TL",2786.67,4,"Adres değişti, kontrol edilecek"
+M0483,Burak,ŞIMŞEK,erkek,1983-11-04,43,ankara,+90 552 2024902,burak.simsek@yahoo.com,25.09.2021,Standart,1,"13587,79",1254.85,4,
+M0484,Ebru,Yıldız,Kadın,1966-02-19,60,ADANA,,ebru.yildiz@gmail.com,2023-11-09,Premium,hayir,"370,80 TL",2967.18,4,
+M0485,Dilek,Kaya,kadın,1976-11-03,50,trabzon,+90 544 9515022,dilek.kaya@gmail.com,12/02/2022,Gold,Hayır,"24.375,23 TL",2089.65,3,
+M0486,Burak,Yıldız,Erkek,16.09.1956,70,Kayseri,0534 317 24 40,burak.yildiz@hotmail.com,26.01.2026,standart,0,"17.985,22 TL",1411.15,3,
+M0487,Çağrı,Öztürk,,11/12/1978,48,konya,0538 521 45 32,cagri.ozturk@yahoo.com,2021-04-05,Premium,Evet,"9523,48","2072,56",2,
+M0488,Can,Özkan,erkek,1972-03-11,54,Trabzon,+90 548 3883285, can.ozkan@hotmail.com ,17.06.2018,standart,Evet,8504.65,,3,İade talebi var
+M0489,İREM,Kılıç,K,17.11.1978,48,ADANA,,irem.kilic@yahoo.com,27.09.2018,Gold,E,"390,81",1488.92,4,
+M0490,emine,Demir,kadın,01/01/1975,51,ankara,5383511322,emine.demir@gmail.com,2016-01-25,premium ,true,"18223,31",,3,
+M0491,Emre,Kara,ERKEK,26/09/1990,36,ISTANBUL,+90 554 8183194, emre.kara@outlook.com ,14.09.2024,premium ,Hayır,"9.024,66 TL",1567.05,4,
+M0492,İrem,Arslan,K,26.02.1987,39,Kayseri,0540 142 60 69, irem.arslan@gmail.com ,2015-03-26,Gold,H,"24113,39",986.12,3,
+M0493,Dilek,Şahin,,19.07.1975,51,konya,0552 923 13 95,dilek.sahin@hotmail.com,24/08/2025,GOLD,Evet,"844,73",1917.37,2,İade talebi var
+M0494,Can,Yıldız,erkek,1978-07-24,48,İzmir,0532 971 72 83,can.yildiz@outlook.com,2018-12-18,Standart,Hayır,18426.15,"235,60 TL",1,İade talebi var
+M0495,Burak,Çetin,E,1966-07-22,60,ANTALYA,+90 553 2715469,burak.cetin@hotmail.com,2016-11-16,premium ,0,24332.40,"833,61 TL",1,Kurumsal fatura istiyor
+M0496,Uğur,Özkan,Erkek,1996-11-28,30,Konya,0550 608 68 27,ugur.ozkan@hotmail.com,2017-06-21,Gold,hayir,"4.313,60 TL",1722,3,
+M0497,Emine,Aydın,kadin,23.10.1981,45,Bursa,5358496508,emine.aydin@yahoo.com,2024-03-15,Standart,1,20206.05,,5,"Adres değişti, kontrol edilecek"
+M0498,Uğur,Kara,E,2001-09-07,25,izmir,0558 174 60 09,ugur.kara@yahoo.com,2025-08-17,premium ,1,"3266,71","2041,90",5,Kurumsal fatura istiyor
+M0839,Çağrı,Arslan,erkek,02.07.1973,53, İstanbul,0557 535 56 29,cagri.arslan@hotmail.com,2021-08-03,standart,Hayır,"24189,88","1505,56",4,"Adres değişti, kontrol edilecek"
+M0499,Hasan, Koç,Erkek,19/12/1977,49,istanbul,0557 256 98 31,hasan.koc@hotmail.com,19.12.2017,Standart,Evet,433.43,"747,05 TL",5,Telefonla ulaşılamadı
+M0500,Emre ,Yıldırım,,1958-04-06,68,ADANA,+90 551 8723303,emre.yildirim@hotmail.com,2024-12-22,Standart,true,"2.066,20 TL",1524.60,4,
+M0501,Şeyma,Kaya,kadin,21/08/1983,43,Bursa,(0555) 605-7746,seyma.kaya@gmail.com,2019-03-04,Standart,hayir,"23.137,07 TL",681.56,4,İade talebi var
+M0502,Hatice,Yılmaz,K,24.12.1991,35,Adana,5554600695,hatice.yilmaz@outlook.com,16.10.2026,Standart,evet,,621.28,5,
+M0503,Dilek,Doğan,kadın,1990-10-06,36,Bursa,0547 930 23 24,dilek.dogan@hotmail.com,24.08.2015,Standart,true,"6.483,93 TL","2.240,80 TL",4,VIP müşteri
+M0504,Zeynep,Özdemir,K,25.10.1988,38,İzmir,(0541) 809-9935,zeynep.ozdemir@outlook.com,19.08.2020,standart,1,5545.92,892,5,
+M0505,Ebru,Şahin,Kadın,25/05/1963,63, İstanbul,+90 545 3715801,ebru.sahin@gmail.com,26.02.2023,standart,Hayır,1484.96,"2.361,62 TL",4,Kurumsal fatura istiyor
+M0506,Hatice,Kaya,Kadın,1984-08-10,42,Bursa,0542 393 56 87,hatice.kaya@hotmail.com,2024-07-06,standart,Hayır,"11.548,65 TL","285,14 TL",,
+M0507,Elif,Şahin,kadın,1990-10-03,0,Kayseri,5563318980,elif.sahin@yahoo.com,2015-05-13,Standart,E,,"2819,28",4,
+M0508,Çağrı,Şahin,E,1958-06-26,68,İstanbul,0538 941 94 11,cagri.sahin@outlook.com,13.08.2024,premium ,0,18725.57,746.06,5,"Adres değişti, kontrol edilecek"
+M0509,Burak,Şahin,ERKEK,1981-07-06,45,Adana,5529646777,burak.sahin@outlook.com,15.10.2016,Standart,false,3711,2860.01,4,VIP müşteri
+M0510,  Burak,Çelik,erkek,1956-03-04,70,Ankara,5441376030,burak.celikoutlook.com,27.01.2023,Standart,Hayır,,1999,5,
+M0511,Mustafa,ŞAHIN,erkek,1983-08-22,43,Kayseri,(0556) 401-7046,mustafa.sahin@yahoo.com,2019-10-13,Standart,Evet,"24.312,98 TL","2.800,90 TL",1,Kampanya ile geldi
+M0512,Zeynep,Şimşek,kadin,1997-02-12,29,Kayseri,0545 516 26 20,zeynep.simsek@outlook.com,2026-09-18,GOLD,1,16614.59,,5,Kampanya ile geldi
+M0513,Çağrı,Kılıç,ERKEK,1966-08-01,,ANTALYA,+90 540 2714793,,2020-10-25,GOLD,E,"9.407,87 TL",2175.05,5,İade talebi var
+M0514,Çağrı,Öztürk,Erkek,1972-02-10,54,Adana,5562894922,cagri.ozturk@hotmail.com,2024-11-27,Gold,false,"24.625,31 TL",496.45,2,"Adres değişti, kontrol edilecek"
+M0515,Uğur,Yılmaz,E,1976-02-20,50,Trabzon,(0540) 152-9586,ugur.yilmaz@outlook.com,13.07.2024,premium ,hayir,"10015,21",2115,5,Kurumsal fatura istiyor
+M0516,Özge,Çelik,Kadın,1999-04-27,27,Trabzon,5357618941,ozge.celik@outlook.com,18.11.2024,Gold,false,,1675.90,5,Kampanya ile geldi
+M0517,hüseyin,Koç,E,13/12/1979,47,konya,0531 689 31 82,huseyin.koc@yahoo.com,2025-12-02,GOLD,evet,"24.472,40 TL",195.44,3,Kurumsal fatura istiyor
+M0518,Mehmet,Koç,,13/05/1992,34,Eskişehir,(0551) 559-6482,mehmet.koc@yahoo.com,11.01.2021,Premium,Evet,1228.79,"1971,42",3,
+M0519,Ebru,Doğan,kadin,1986-07-26,40,antalya,(0550) 409-2466,ebru.dogan@outlook.com,13.02.2015,standart,evet,,1543.94,4,Telefonla ulaşılamadı
+M0520,  Ebru,Yıldız,kadin,12/02/1962,64,ADANA,(0557) 944-4987,ebru.yildiz@outlook.com,13/11/2023,Standart,hayir,,"1.233,65 TL",4,
+M0521,Özge,Kılıç,Kadın,05.02.1985,41,IZMIR,0559 376 19 30,ozge.kilic@outlook.com,2022-06-08,GOLD,,"11102,21",90.18,4,İade talebi var
+M0522,ebru,Yıldız,kadın,1978-05-21,48,ankara,(0553) 344-3467,ebru.yildiz@gmail.com,23/03/2018,Premium,hayir,"12.586,57 TL","1117,99",1,Kurumsal fatura istiyor
+M0523,Burak,Şimşek,ERKEK,06.11.2001,25,Bursa,+90 558 8964694,burak.simsek@gmail.com,20.02.2015,Gold,,16612.45,2051.63,4,Telefonla ulaşılamadı
+M0524,Merve,Şimşek,kadın,2005-08-16,21,ANTALYA,(0546) 212-3416,,09/05/2019,standart,E,22344.86,727.08,10,İade talebi var
+M0525,Özge,Doğan,Kadın,1999-09-24,27,Istanbul,, ozge.dogan@hotmail.com ,2026-10-02,standart,Hayır,"17.156,01 TL",2411.34,2,"Adres değişti, kontrol edilecek"
+M0526,Ebru,Çetin,,19.04.1998,28,Ankara ,,ebru.cetin@yahoo.com,07/10/2017,Standart,false,"17.761,82 TL",,4,
+M0527,Ayşe,Şahin,,1955-12-13,71,Ankara ,(0547) 240-2766,ayse.sahin@hotmail.com,02/05/2016,Gold,Hayır,11532.73,183.66,,
+M0528,  Mehmet,Özkan,erkek,1987-03-01,39,bursa,,mehmet.ozkan@yahoo.com,01/06/2016,Standart,true,"7.733,25 TL",1786,1,VIP müşteri
+M0529,Fatma,Demir,Kadın,1955-06-25,71,ankara,+90 536 8212466,fatma.demir@hotmail.com,18.07.2017,GOLD,Evet,-24669.54,"1.368,71 TL",5,
+M0530,Emre,ASLAN,ERKEK,1990-01-23,36,trabzon,,emre.aslan@hotmail.com,15.06.2026,Standart,true,19539.73,,5,İade talebi var
+M0531,Çağrı,Özkan,E,1978-02-04,48,konya,0555 342 68 81,cagri.ozkanyahoo.com,2021-05-06,premium ,1,"24.287,89 TL",1485.64,3,
+M0532,Uğur,Aydın,E,2001-01-23,25,antalya,0553 183 51 87,ugur.aydin@yahoo.com,2026-06-14,Standart,Hayır,12152.66,990,3,
+M0533,Murat,Yıldız,E,1987-07-03,39,İstanbul,0559 726 02 77,murat.yildiz@gmail.com,21.09.2020,Standart,Evet,2223.99,2838.69,5,
+M0786,Mustafa,Özdemir,erkek,1955-12-17,71,antalya,5585268154,MUSTAFA.OZDEMIR@YAHOO.COM,2020-05-06,Standart,true,,,4,İade talebi var
+M0534,Serkan, Çetin,ERKEK,11.10.1961,65,Ankara,0530 911 79 39, serkan.cetin@gmail.com ,18.05.2024,Premium,evet,18596,2459.97,3,Kampanya ile geldi
+M0535,İbrahim,Özkan,erkek,1990-05-26,36,Kayseri,0536 218 65 39,ibrahim.ozkan@outlook.com,22.09.2020,Gold,0,6975.71,"390,92 TL",3,
+M0536,Dilek,Doğan,K,09/12/1983,43,Izmir,0559 944 53 12,,13/04/2020,Premium,true,,"855,38 TL",4,
+M0537,Büşra,Çetin,K,1972-02-02,54,Konya,5526192100, busra.cetin@gmail.com ,2016-02-04,GOLD,Evet,"9105,55","657,67",1,
+M0538,Emine,Çetin,Kadın,15/03/1998,28,ADANA,(0555) 699-5244,emine.cetin@gmail.com,2021-12-02,Standart,1,22984.43,"2763,76",3,
+M0539,Hasan,ÖZKAN,ERKEK,01/11/1971,55,Antalya,0551 210 33 17,hasan.ozkan@yahoo.com,07/10/2025,Standart,evet,"23896,54","2.306,71 TL",4,
+M0540,Zeynep,Kaya,K,1968-09-12,58,Ankara,,zeynep.kaya@outlook.com,2020-07-03,GOLD,Hayır,"13.569,03 TL","2.734,08 TL",5,Telefonla ulaşılamadı
+M0541,Şeyma,Aslan,kadin,1990-10-28,36,Antalya,(0548) 729-0929,seyma.aslan@gmail.com,13.08.2022,Standart,1,19457.35,2988.54,3,Telefonla ulaşılamadı
+M0542,Ayşe,Demir,kadin,1986-04-26,40,IZMIR,0540 259 80 11,ayse.demir@gmail.com,27.07.2025,standart,evet,2644.20,"592,12",,İade talebi var
+M0543,İbrahim,Koç,Erkek,25/06/1971,55,ADANA,0548 856 90 00,ibrahim.koc@hotmail.com,19.12.2024,Premium,Evet,11101.80,1867.99,,
+M0544,Ceren,Yıldız,kadın,23.04.1955,71,ANKARA,0530 403 55 44,ceren.yildiz@hotmail.com,2024-12-22,standart,Hayır,"11548,59","122,76 TL",4,"Adres değişti, kontrol edilecek"
+M0545,Burak,Doğan,ERKEK,1991-07-18,35, Bursa ,(0552) 184-4630,burak.doganoutlook.com,25.09.2022,Gold,Evet,"9.285,71 TL",290.58,4,
+M0546,Oğuzhan,Kara,E,05.09.1966,60,Istanbul,0556 483 59 16,oguzhan.kara@hotmail.com,2016-05-09,Premium,0,2399.36,545.96,1,Kurumsal fatura istiyor
+M0547,Can, Şahin,erkek,05.03.1959,67,Istanbul,(0545) 702-5960,can.sahin@hotmail.com,12.04.2016,Standart,hayir,"3163,32","88,49 TL",,VIP müşteri
+M0548,Ayşe,Aslan,Kadın,06/11/1971,,Konya,5327974466,ayse.aslan@gmail.com,02/10/2021,Standart,H,"23372,57","1.405,82 TL",3,
+M0549,Ahmet,Aydın,Erkek,18/07/1970,56,Kayseri,(0556) 800-7575,ahmet.aydin@yahoo.com,08.07.2015,Standart,Evet,"9.797,05 TL",289,4,
+M0550,Emine,Özkan,Kadın,1973-03-15,53,eskisehir,+90 557 3834398, emine.ozkan@yahoo.com ,10/02/2016,Premium,evet,"9787,91","953,20",4,Kurumsal fatura istiyor
+M0551,Gül,Kurt,Kadın,03.12.1999,27,trabzon,0548 737 98 09,gul.kurt@hotmail.com,24/03/2018,Premium,Hayır,,2077.37,4,
+M0552,Hasan,Kurt,Erkek,13/12/1970,56,Bursa,+90 548 5505739,hasan.kurt@yahoo.com,26/12/2026,standart,evet,1967.14,2552.60,5,
+M0553,Serkan,AYDIN,ERKEK,03.09.1980,46,Ankara ,5357695802,SERKAN.AYDIN@OUTLOOK.COM,2020-10-13,premium ,Evet,5215.54,,3,
+M0554,Emine,Çelik,K,1970-07-27,56,Izmir,(0554) 631-3929,emine.celik@hotmail.com,2015-08-19,premium ,evet,3063.50,,3,
+M0555,Gül,Şahin,kadın,1986-12-06,40,Ankara,(0558) 948-0646,gul.sahin@outlook.com,2025-11-22,Standart,Hayır,9209.01,,3,Telefonla ulaşılamadı
+M0556,Burak,Yılmaz,erkek,1999-11-27,27,bursa,(0554) 699-1310,burak.yilmazyahoo.com,2016-01-12,Standart,Evet,11569.98,1318.43,4,Telefonla ulaşılamadı
+M0557,Zeynep,Demir,kadın,06/08/1974,52,Ankara ,0536 304 04 97,zeynep.demir@outlook.com,2017-09-25,Standart,H,"661,74","2.904,60 TL",4,Telefonla ulaşılamadı
+M0558,Çağrı,Öztürk,erkek,1977-01-10,49,Bursa,(0545) 472-5540,cagri.ozturk@hotmail.com,2021-07-03,Standart,Hayır,4224.40,,4,İade talebi var
+M0559,Ahmet,Koç,erkek,03/12/1966,60,bursa,,ahmet.koc@outlook.com,2019-07-16,premium ,hayir,-964.36,417.81,3,
+M0560,Mustafa,Çelik,E,1965-01-13,61,Antalya,0558 666 28 78,mustafa.celikgmail.com,26.11.2018,Gold,Evet,8652,2581.29,3,
+M0561,gül,Kara,K,1972-09-26,54, Bursa ,5424845985,gul.kara@yahoo.com,11.02.2021,premium ,Evet,23744.45,1976.94,10,
+M0562,Uğur,Demir,Erkek,1978-08-18,48,Kayseri,0555 410 14 82,UGUR.DEMIR@GMAIL.COM,2015-05-06,Standart,0,8248.71,"1730,25",4,Telefonla ulaşılamadı
+M0563,Zeynep,Demir,kadin,1964-03-14,62,Kayseri,0545 488 09 76,zeynep.demir@hotmail.com,22.07.2025,premium ,1,"11568,94",,,İade talebi var
+M0564,Burak,Kurt,E,1981-03-08,45,Bursa,0531 365 98 52,burak.kurt@gmail.com,16.06.2015,Premium,E,"15.065,45 TL","1.177,58 TL",3,
+M0565,İrem,Kaya,K,1955-07-12,71,ANTALYA,(0531) 531-0596,irem.kaya@gmail.com,11.06.2018,premium ,evet,16634.53,"1232,70",5,
+M0566,Oğuzhan,Yıldız,E,14.08.1984,42,Izmir,0543 602 82 93, oguzhan.yildiz@gmail.com ,17.05.2024,standart,H,5568.50,,3,VIP müşteri
+M0567,Ali,Özdemir,E,1976-05-19,50,bursa,(0537) 552-3795,ali.ozdemir@outlook.com,2025-11-23,Standart,evet,17725.92,2385.54,4,VIP müşteri
+M0568,İrem,Kara,K,2001-01-16,25,ankara,0558 970 01 96,irem.kara@outlook.com,2021-06-11,Standart,,"3942,33",2993.23,1,
+M0569,Emine,Özkan,kadın,1982-07-28,44,Kayseri,0552 757 00 63,emine.ozkan@outlook.com,18/01/2022,Standart,H,"20574,01",,2,
+M0570,Emre,Özdemir,Erkek,1967-01-28,59,ankara,0539 867 59 00,emre.ozdemir@outlook.com,2025-02-01,premium ,false,"23.363,72 TL","191,77 TL",4,Kurumsal fatura istiyor
+M0571,Burak,Kılıç,,2005-05-03,21,Konya,0536 162 98 14,burak.kilic@outlook.com,26.09.2018,standart,Evet,14227.02,2272,2,Kampanya ile geldi
+M0572,İbrahim,Kılıç,erkek,07/04/1976,50,Bursa,0537 136 85 37,ibrahim.kilic@outlook.com,24.02.2022,GOLD,hayir,"3.336,91 TL",,3,
+M0573,Merve,Çelik,K,2004-12-19,22, Bursa ,0538 918 11 78,merve.celik@gmail.com,2026-03-02,Premium,Hayır,1416.64,,,Kampanya ile geldi
+M0574,Çağrı,Yılmaz,erkek,21.08.1960,66,Antalya,(0545) 638-7414,cagri.yilmaz@yahoo.com,2024-03-09,standart,0,"22.027,00 TL","2.452,26 TL",5,"Adres değişti, kontrol edilecek"
+M0941,Emine,Özdemir,kadın,2003-10-07,23,Eskisehir,0559 795 97 53,emine.ozdemir@outlook.com,2023-02-01,premium ,,8935.10,2821.36,1,VIP müşteri
+M0575,Gül,Kara,kadın,1995-04-16,31,IZMIR,5368572723,GUL.KARA@GMAIL.COM,2016-03-03,Standart,Evet,"14.969,93 TL",,3,
+M0576,Hatice,Kurt,,1981-12-12,45,Ankara ,+90 540 2835292,hatice.kurt@hotmail.com,2022-07-24,Gold,Hayır,"21.376,44 TL",1479.96,4,
+M0577,Mustafa,Çelik,E,1962-08-27,64,Kayseri,+90 546 9700075,mustafa.celik@outlook.com,2022-01-26,standart,H,"21249,93","626,13",4,Telefonla ulaşılamadı
+M0578,Şeyma,Arslan,kadın,11.08.1967,59,ADANA,5357017865,seyma.arslan@gmail.com,2021-06-18,Standart,Evet,"15866,52","2.845,50 TL",4,
+M0579,Emine,Şahin,kadin,1959-11-14,67,Bursa,5495977111,emine.sahin@hotmail.com,11.02.2021,Standart,0,"3790,87",2284.48,4,
+M0580,Fatma,Öztürk,,1996-06-24,30,Kayseri,5512889999, fatma.ozturk@hotmail.com ,2023-07-18,GOLD,E,17609,2465.82,2,Kampanya ile geldi
+M0581,Hatice,Aydın,kadın,13.12.1990,36,İstanbul,5397699071,hatice.aydin@gmail.com,2026-03-07,Standart,Evet,"19865,31","2787,80",3,VIP müşteri
+M0582,mustafa,Demir,E,1967-10-20,59,IZMIR,5495658782,mustafa.demir@gmail.com,2023-12-07,Standart,Evet,13297.44,"382,67 TL",2,VIP müşteri
+M0583,İrem,Yıldız,kadın,08/05/2000,-5,trabzon,+90 558 4941694,irem.yildizgmail.com,06/12/2023,Standart,0,"4834,79","2625,26",,
+M0584,Merve,Kurt,kadın,1999-04-27,27,Bursa,+90 558 2397572, merve.kurt@gmail.com ,2023-07-06,Standart,evet,"21.095,91 TL",660.09,4,
+M0585,Fatma,Yıldırım,kadın,1964-09-16,62,Kayseri,+90 554 1331934,fatma.yildirim@yahoo.com,2016-11-02,standart,,"2.478,73 TL",1548.90,3,İade talebi var
+M0586,Serkan,Aydın,ERKEK,1970-06-22,56,Adana,,serkan.aydin@hotmail.com,23/06/2021,GOLD,Hayır,11516.11,376.47,3,
+M0587,Mehmet,Çelik,erkek,09.08.1975,51,konya,+90 534 7912309,mehmet.celik@outlook.com,2022-10-20,Standart,Hayır,5587.89,"1333,71",5,"Adres değişti, kontrol edilecek"
+M0588,Gül,Kara,K,1971-09-21,55,ADANA,(0542) 999-9882,,2019-10-18,Premium,1,1881.70,"2418,05",2,Telefonla ulaşılamadı
+M0589,Çağrı ,Kılıç,Erkek,1955-06-17,71,Izmir,5371009139, cagri.kilic@hotmail.com ,2015-06-16,Gold,H,"3.488,52 TL","1.220,29 TL",1,Kurumsal fatura istiyor
+M0590,Emre,Doğan,ERKEK,1981-11-07,45,Konya,0541 749 95 36,EMRE.DOGAN@OUTLOOK.COM,18.08.2018,Premium,true,"1.181,08 TL",2054.99,4,"Adres değişti, kontrol edilecek"
+M0591,Uğur,Yılmaz,Erkek,1996-03-20,30,İstanbul,+90 531 7600067,,27/07/2023,Standart,E,,1148.47,5,
+M0592,Dilek,DOĞAN,kadin,1994-08-13,32,izmir,+90 539 6464008,dilek.dogan@hotmail.com,04.03.2020,Gold,Hayır,23473.52,1846.52,5,
+M0593,Hüseyin,Arslan,Erkek,2001-11-15,25,Istanbul,+90 543 5541591,huseyin.arslan@hotmail.com,23.06.2023,standart,Evet,6228.42,"595,26",4,
+M0594,Hasan,Çelik,E,2000-08-15,26,eskisehir,(0545) 486-4146,hasan.celik@hotmail.com,15/05/2017,Premium,Evet,15373,211,1,
+M0595,  Emine,Özkan,kadın,17/11/1984,42,ISTANBUL,,emine.ozkan@yahoo.com,2017-09-03,Standart,Hayır,"5.784,20 TL",139.34,4,
+M0596,  İbrahim,Yıldız,E,1975-04-10,51,ADANA,0542 933 09 61,ibrahim.yildiz@yahoo.com,19.03.2021,Standart,E,20793.31,1015,3,
+M0597,OĞUZHAN,Aydın,E,08.09.1979,47, İstanbul,0551 671 06 39,oguzhan.aydin@gmail.com,2021-11-17,Premium,Evet,"14688,55",135.53,,Kurumsal fatura istiyor
+M0598,Çağrı,Koç,ERKEK,1974-09-24,52,Kayseri,0548 186 13 78,cagri.koc@gmail.com,2024-08-24,Standart,,10951.01,"2.636,68 TL",5,
+M0599,Uğur,Çetin,E,06.02.1960,66,antalya,0550 149 80 30,UGUR.CETIN@OUTLOOK.COM,2023-02-25,Gold,H,,"2.394,67 TL",3,İade talebi var
+M0600,Dilek,Arslan,kadın,21.02.1991,-5,Ankara ,+90 540 9465658,DILEK.ARSLAN@GMAIL.COM,01.12.2022,standart,evet,11700.26,981.09,4,Kurumsal fatura istiyor
+M0601,Mehmet,Özkan,erkek,1970-09-26,56,Kayseri,0546 306 38 81,mehmet.ozkan@outlook.com,07.05.2017,Gold,true,7684.34,979.69,1,Kurumsal fatura istiyor
+M0602,Emre,Kara,Erkek,1968-07-03,58, Bursa ,5398555833,emre.kara@gmail.com,2021-07-08,Standart,1,8716.97,1232,1,
+M0603,Elif,Kılıç,kadın,1998-05-06,28,eskisehir,0542 527 63 01,elif.kilic@yahoo.com,2016-10-23,standart,0,4542,517.30,4,Telefonla ulaşılamadı
+M0604,İbrahim,Aydın,,1957-05-21,69,Trabzon,0538 860 49 04,ibrahim.aydin@hotmail.com,2018-01-19,Standart,true,"3.384,22 TL",74.40,4,Telefonla ulaşılamadı
+M0832,Gül,Doğan,kadin,1981-11-13,45,izmir,0541 799 37 89,gul.dogan@yahoo.com,2024-12-20,GOLD,Evet,9685.03,923.33,1,VIP müşteri
+M0605,Burak,Yılmaz,E,1991-03-28,35,Kayseri,(0544) 546-0760,burak.yilmaz@gmail.com,18/09/2021,Standart,hayir,19131.52,2275,4,
+M0606,Çağrı,Kaya,Erkek,01.08.1967,59,trabzon,5334901510,cagri.kaya@gmail.com,2016-06-07,GOLD,Evet,5138.66,1973.10,4,
+M0369,Merve,Aslan,Kadın,1980-12-03,46,trabzon,+90 547 2884667,merve.aslan@gmail.com,21/10/2022,Standart,hayir,"405,03",144,3,"Adres değişti, kontrol edilecek"
+M0607,Ceren, Yıldız,kadın,19.12.1957,69,Ankara,5382672768,ceren.yildiz@hotmail.com,2018-09-21,premium ,false,"18104,03",1412.38,,Telefonla ulaşılamadı
+M0608,Mustafa,Aydın,ERKEK,1989-03-10,,Izmir,0556 459 00 71,mustafa.aydin@gmail.com,2024-01-02,GOLD,Hayır,"24.574,09 TL","1744,29",2,
+M0609,AYŞE,Çelik,kadın,1989-01-11,37,İstanbul,0549 625 10 75,ayse.celik@gmail.com,2017-06-26,Standart,Evet,"14863,92",747.51,3,"Adres değişti, kontrol edilecek"
+M0610,CEREN,Kaya,kadin,14.12.1996,30,Kayseri,5452861588,ceren.kaya@gmail.com,2015-08-09,GOLD,Evet,,272.93,2,
+M0611,Hüseyin,Çelik,erkek,1966-08-06,60,Konya,5304493756,huseyin.celik@yahoo.com,2020-06-04,Standart,Hayır,"5.366,85 TL","2278,22",1,Kampanya ile geldi
+M0612,Can,Kurt,E,18/07/1956,70,konya,5545790495,can.kurt@yahoo.com,26/07/2023,GOLD,Evet,2798.67,362.02,3,
+M0613,EMRE,KOÇ,erkek,20/07/1972,54,Eskisehir,(0550) 314-5093,,2019-09-09,Premium,Hayır,,1715.44,3,
+M0614,Şeyma,Koç,Kadın,1981-04-01,45,İzmir,+90 530 9707327,seyma.koc@outlook.com,2021-08-08,Standart,Evet,"24.946,78 TL","2.194,22 TL",1,Kampanya ile geldi
+M0615,Mehmet,Aydın,Erkek,23.12.1962,,Adana,+90 542 1149424,mehmet.aydin@outlook.com,2016-09-14,Premium,true,20510.00,1508.69,3,Kampanya ile geldi
+M0616,Oğuzhan,Koç,Erkek,05.09.1972,54,bursa,0555 618 49 30,oguzhan.koc@gmail.com,2019-11-01,Gold,1,"2062,05",2653.02,3,VIP müşteri
+M0617,Hatice,Kılıç,K,1991-12-17,35,ADANA,+90 534 4732799,,2017-07-05,standart,Hayır,11040,"331,70 TL",1,Kurumsal fatura istiyor
+M0618,Zeynep,Çetin,kadin,1969-09-05,57,Antalya,+90 540 2798230,zeynep.cetinyahoo.com,26.03.2025,standart,1,"23.775,87 TL",2987.45,,VIP müşteri
+M0619,Ayşe,Kaya,kadin,1984-02-12,42,İstanbul,,ayse.kaya@outlook.com,14.07.2026,Gold,,"2131,33","1591,00",3,
+M0620,İrem,Kaya,kadin,1974-12-10,52, Bursa ,0534 535 32 34,irem.kaya@yahoo.com,2021-09-06,standart,hayir,7496.14,"124,20",1,"Adres değişti, kontrol edilecek"
+M0621,Mustafa,Kılıç,ERKEK,28.09.1983,43,konya,+90 555 5923304,mustafa.kilic@gmail.com,2024-01-21,Standart,Evet,"23.817,59 TL",,4,İade talebi var
+,,,,,,,,,,,,,,,
+M0622,Şeyma,Kara,K,20.05.1974,52,bursa,+90 541 3745204,seyma.kara@hotmail.com,2021-11-23,Premium,0,1341,"2642,18",2,
+M0623,Oğuzhan,Kara,ERKEK,2004-12-03,22,Bursa,+90 538 8042663,oguzhan.kara@yahoo.com,2015-06-28,Standart,Evet,21429.36,954.83,5,
+M0624,Gül,Aydın,Kadın,24.12.1960,66,Adana,0546 746 00 76,gul.aydin@gmail.com,2015-12-07,premium ,Hayır,7773,"1607,28",,
+M0625,Ceren,Aydın,kadin,1957-11-25,69,ankara,(0559) 361-0334,ceren.aydin@outlook.com,2024-01-24,Standart,H,"2673,45",2255,3,Telefonla ulaşılamadı
+M0626,Özge,Arslan,kadin,05.08.1978,48,Konya,5491943518,ozge.arslan@yahoo.com,2021-02-14,Standart,hayir,"8442,43",,3,
+M0627,Elif,ŞIMŞEK,kadin,24.11.2003,23,ankara,+90 541 6903868,elif.simsek@gmail.com,22/05/2025,Gold,hayir,"12129,12",168.94,2,VIP müşteri
+M0628,Mustafa,Şahin,ERKEK,14.02.1980,46,trabzon,5335125648,mustafa.sahin@outlook.com,2017-02-11,Standart,,"21.172,90 TL",2015.83,,
+M0629,Ayşe,Kara,K,1955-04-01,71,IZMIR,5592797459,AYSE.KARA@GMAIL.COM,2020-04-02,standart,Evet,21213.37,"2099,77",3,Kurumsal fatura istiyor
+M0630,İbrahim,Özdemir,E,17.08.1980,46,bursa,(0548) 812-1698,ibrahim.ozdemir@gmail.com,2018-09-11,Standart,Evet,"13.748,77 TL",1011.26,5,"Adres değişti, kontrol edilecek"
+M0631,Hasan,Şahin,Erkek,1963-04-24,63,konya,(0534) 595-9945,HASAN.SAHIN@YAHOO.COM,14.05.2020,premium ,Evet,6489.93,2819.72,,
+M0632,Elif,Kaya,kadin,1987-05-27,39,Trabzon,(0539) 944-3215,elif.kaya@yahoo.com,2021-01-06,standart,E,"12028,86",688.71,4,İade talebi var
+M0633,Zeynep,Çetin,kadin,07.06.1966,60,ADANA,+90 559 7725763,zeynep.cetin@hotmail.com,2017-04-17,premium ,H,-6266.79,1975,4,Kurumsal fatura istiyor
+M0634,Emine,Koç,Kadın,1988-08-07,38,konya,,emine.koc@outlook.com,09.07.2022,standart,evet,"19435,52","1073,22",,VIP müşteri
+,,,,,,,,,,,,,,,
+M0635,İrem,Kara,K,1987-03-16,39,Antalya,+90 542 3185029,irem.kara@hotmail.com,06/03/2026,Standart,Hayır,10908.35,"2128,17",,"Adres değişti, kontrol edilecek"
+M0636,Burak,Kara,erkek,04.03.1982,44,ISTANBUL,0548 113 19 29,burak.kara@hotmail.com,14/12/2017,Standart,Evet,,1147,4,
+M0637,Hüseyin,Kara,ERKEK,1959-05-19,67,Eskişehir,(0535) 793-3500,huseyin.kara@hotmail.com,2019-07-19,Standart,,23039,287.14,1,
+,,,,,,,,,,,,,,,
+M0638,İbrahim,Öztürk,,1990-12-20,0,ADANA,,ibrahim.ozturk@yahoo.com,2016-03-19,GOLD,evet,6502.74,1081.89,3,Kampanya ile geldi
+M0639,  Ahmet,Çelik,erkek,1982-05-27,44,Eskişehir,, ahmet.celik@yahoo.com ,2015-03-02,Standart,H,,2932,5,Kampanya ile geldi
+M0640,Zeynep,Demir,kadın,01/03/1978,48,Kayseri,0537 699 82 05,ZEYNEP.DEMIR@HOTMAIL.COM,12/06/2025,Standart,Evet,"6987,32","2745,92",3,
+M0641,Ceren,Kaya,K,1969-01-26,57, Bursa ,0541 486 70 04,CEREN.KAYA@OUTLOOK.COM,2016-03-19,standart,hayir,"4.841,03 TL",618.61,4,Kampanya ile geldi
+M0642,Mustafa,Kaya,Erkek,20/06/1962,64,eskisehir,0533 322 19 59,mustafa.kaya@yahoo.com,2018-02-16,GOLD,Evet,,522,5,
+M0643,Zeynep,Koç,kadın,1995-06-28,31, İstanbul,0531 420 53 18,zeynep.koc@gmail.com,2026-04-28,Standart,1,10643.09,2311.04,,
+M0644,Gül,Şahin,kadin,1974-09-18,52,Eskisehir,5565267659,gul.sahin@outlook.com,2023-02-19,Standart,E,"11524,89","1.425,11 TL",5,
+M0645,Gül,Kılıç,kadın,1991-07-09,35,Kayseri,5466595931,gul.kilic@outlook.com,27.04.2023,Standart,hayir,8857.25,"1.871,66 TL",,"Adres değişti, kontrol edilecek"
+M0646,Ceren,Yıldız,kadın,01.06.1956,70,konya,+90 547 4076119,ceren.yildiz@yahoo.com,2019-08-06,Gold,H,"23099,44",1931,4,Telefonla ulaşılamadı
+M0647,ebru,Yıldız,kadın,27.06.2005,21,Kayseri,+90 548 7061717,ebru.yildiz@hotmail.com,2019-11-02,Gold,H,19701.53,"1982,62",4,
+M0648,  Ali,Doğan,E,16.08.2003,23,Eskişehir,0540 771 04 54,ali.dogangmail.com,27.07.2026,premium ,true,2171,1177.85,,
+M0649,Can,Doğan,E,1955-05-23,150,Adana,0543 602 76 33,can.dogan@hotmail.com,09/06/2021,Premium,Evet,,482.51,4,
+M0650,Gül,Kılıç,Kadın,1988-02-17,38,Adana,(0530) 245-1944,gul.kilic@yahoo.com,2024-04-06,Standart,Evet,19750,581.18,4,
+M0651,Emine,Aydın,kadin,1959-12-08,67,Konya,+90 554 3295382,emine.aydin@gmail.com,2022-03-07,Premium,Evet,"12524,58",,3,
+M0652,Ali,Koç,E,1976-05-22,50,İzmir,(0539) 919-9507,ali.koc@yahoo.com,2019-04-15,Premium,E,9770.37,997.80,1,Kurumsal fatura istiyor
+M0653,Özge,Çetin,kadin,12.09.1996,30,Eskişehir,,ozge.cetin@hotmail.com,19.03.2026,Standart,hayir,"16.985,91 TL",739.83,2,Kurumsal fatura istiyor
+M0654,Ebru,KURT,kadin,1979-11-07,0,ISTANBUL,5428902122,ebru.kurt@gmail.com,2017-03-24,GOLD,,"22.485,63 TL","781,54 TL",3,
+M0655,Oğuzhan,Yılmaz,E,10.04.2004,22, Bursa ,5359640891,,2015-12-28,standart,,18998.19,"2434,60",,
+M0656,Mustafa,Şahin,ERKEK,07/08/1999,27,Ankara ,(0548) 397-4790,mustafa.sahin@gmail.com,2024-09-06,Standart,true,"17069,85",,2,
+M0657,Ali,Çetin,,1960-11-25,66,ADANA,5406074887,ali.cetin@gmail.com,20/10/2020,premium ,Evet,,"1.782,57 TL",3,
+M0658,Serkan,Kurt,erkek,1983-08-24,43,Antalya,+90 543 8910054,serkan.kurt@gmail.com,09.11.2021,Standart,1,14035,"2.338,53 TL",1,
+M0659,Gül,Aydın,Kadın,2004-01-07,22,Konya,+90 550 1527567,gul.aydin@gmail.com,2021-03-17,GOLD,Hayır,4992.83,186,3,
+M0660,Serkan,Koç,ERKEK,20/12/1975,,IZMIR,0542 284 84 91,serkan.koc@yahoo.com,2017-01-18,Standart,,23785.24,"1958,20",4,"Adres değişti, kontrol edilecek"
+M0661,Ceren,Yıldız,K,1981-02-06,45,bursa,(0553) 595-3222,ceren.yildiz@hotmail.com,2025-06-07,Standart,H,20076.72,,3,
+M0608,Mustafa,Aydın,ERKEK,1989-03-10,,Izmir,0556 459 00 71,mustafa.aydin@gmail.com,2024-01-02,GOLD,Hayır,"24.574,09 TL","1744,29",2,
+M0662,Elif,Yılmaz,Kadın,1966-01-12,60, Bursa ,0552 812 88 78,elif.yilmaz@gmail.com,25/06/2022,Standart,evet,9418,52,4,
+M0663,Uğur,KOÇ,ERKEK,25.10.1989,37,Eskişehir,0546 784 09 53,ugur.koc@gmail.com,19.05.2024,Standart,Evet,"12944,27",,3,
+M0664,İbrahim,Yıldız,ERKEK,24.10.1965,61,ADANA,0553 515 98 82, ibrahim.yildiz@yahoo.com ,2021-09-17,premium ,Hayır,"1816,79",2797.68,5,VIP müşteri
+M0665,Fatma,Öztürk,K,01/01/1971,,Kayseri,0539 599 10 68,fatma.ozturkyahoo.com,24.10.2017,Standart,hayir,2391.14,"1607,25",2,
+M0666,serkan,Özdemir,Erkek,06.05.2001,25, Bursa ,0551 327 21 77,serkan.ozdemir@gmail.com,2026-11-05,Standart,evet,20288.18,499.30,3,Kampanya ile geldi
+M0667,İbrahim,Aslan,ERKEK,1993-08-20,33,İzmir,+90 533 9828041,,24.11.2017,Premium,,16225,1236.78,4,
+M0668,fatma,Yıldız,K,05.01.1975,51,Adana,5562190891,fatma.yildiz@yahoo.com,2022-01-07,Standart,hayir,318.32,,5,
+M0669,Hüseyin,KURT,,03.06.1993,150,trabzon,(0549) 219-6088,,28.09.2026,standart,Evet,"21.650,03 TL",979.88,,Telefonla ulaşılamadı
+M0670,Özge,Özkan,K,1977-06-27,49, İstanbul,5387583389,ozge.ozkan@hotmail.com,02.07.2016,premium ,Evet,20348.58,1094.35,,
+M0671,Çağrı,Yılmaz,E,25/03/2000,26,istanbul,0553 166 95 04,cagri.yilmazoutlook.com,13.09.2023,Premium,0,,"1660,50",1,Telefonla ulaşılamadı
+M0672,Özge, Yılmaz,Kadın,09/05/1964,62,ADANA,,ozge.yilmaz@yahoo.com,2023-12-20,Standart,H,17301.23,,4,Kurumsal fatura istiyor
+M0611,Hüseyin,Çelik,erkek,1966-08-06,60,Konya,5304493756,huseyin.celik@yahoo.com,2020-06-04,Standart,Hayır,"5.366,85 TL","2278,22",1,Kampanya ile geldi
+M0673,İrem,Şimşek,K,1960-09-02,66,Bursa,0555 769 98 25,irem.simsek@gmail.com,2025-07-02,premium ,hayir,"2296,89",,2,
+M0674,Elif,Şimşek,K,1985-08-25,41,antalya,(0542) 223-1929,elif.simsek@outlook.com,14/05/2024,premium ,hayir,12006.19,"2.380,38 TL",3,VIP müşteri
+M0675,hatice,Özkan,kadın,1979-06-27,47,Adana,+90 537 1696757,hatice.ozkan@hotmail.com,2015-06-02,Standart,0,"18496,58",432.73,4,
+M0676,Oğuzhan,Şahin,erkek,1955-08-25,71,Istanbul,0544 715 16 69,oguzhan.sahin@gmail.com,2017-07-02,GOLD,Evet,5931.44,,,
+M0677,Murat,Özdemir,erkek,1997-11-18,29,ISTANBUL,0547 753 11 96,murat.ozdemir@outlook.com,2019-05-25,GOLD,Evet,7145,"1.834,68 TL",4,Telefonla ulaşılamadı
+M0678,Fatma,Kara,Kadın,1994-07-13,32,bursa,(0536) 692-7716,fatma.kara@gmail.com,2020-01-03,Gold,0,2563.72,"461,64 TL",1,Telefonla ulaşılamadı
+M0679,Mehmet,Aslan,,13/12/1986,40,trabzon,0553 712 98 38,mehmet.aslan@outlook.com,2022-10-02,premium ,Evet,"14.302,04 TL","578,77",5,Telefonla ulaşılamadı
+M0680,Burak,Özkan,ERKEK,18/07/1989,37,Kayseri,0541 886 36 05,,16.12.2026,Standart,Hayır,10742.13,413,4,Telefonla ulaşılamadı
+M0681,Zeynep ,Yıldız,kadın,26/07/1956,70,Izmir,5447309274,zeynep.yildiz@hotmail.com,08.08.2022,Standart,evet,"5317,54",670,5,Telefonla ulaşılamadı
+M0682,Zeynep,Öztürk,Kadın,1998-10-19,28,Ankara ,(0558) 115-2551,zeynep.ozturk@yahoo.com,11.02.2020,standart,Evet,15421,2405.21,4,"Adres değişti, kontrol edilecek"
+M0683,Şeyma,Şimşek,Kadın,1994-03-16,32,Istanbul,0544 466 32 03,seyma.simsek@gmail.com,23/09/2026,GOLD,true,,"2954,81",4,
+M0684,Murat,Yılmaz,Erkek,1968-12-02,58,konya,0545 553 40 19,murat.yilmaz@yahoo.com,2020-09-06,GOLD,Evet,4236.64,,1,VIP müşteri
+M0685,Ahmet,Kaya,E,23.10.1970,56,ADANA,5519126971, ahmet.kaya@outlook.com ,2024-02-09,GOLD,Evet,"23.646,61 TL","884,04",4,
+M0686,Ahmet,Özdemir,ERKEK,28/11/1993,33,ADANA,5405837150,ahmet.ozdemir@outlook.com,2015-01-23,premium ,true,"5411,96",,2,
+M0687,Elif,Özkan,kadın,1988-04-15,38,IZMIR,0547 910 47 18,elif.ozkan@outlook.com,13.01.2023,Gold,false,"9942,29","1.536,85 TL",3,
+M0688,Büşra,ÖZKAN,Kadın,13.04.1993,33,konya,5311995794,busra.ozkan@hotmail.com,2021-07-05,GOLD,1,17167.46,1723.74,3,"Adres değişti, kontrol edilecek"
+M0689,  İbrahim,Aydın,E,17.06.1976,50,konya,(0543) 990-7938,ibrahim.aydin@outlook.com,2020-02-14,Premium,1,22211.69,2974.03,5,
+M0690,Hüseyin,Demir,Erkek,2004-12-03,22,izmir,0537 784 86 14,HUSEYIN.DEMIR@OUTLOOK.COM,2019-03-07,GOLD,Evet,5039.77,"1626,51",4,
+M0691,Emre,Şimşek,E,2002-03-27,,ankara,0534 550 84 76,emre.simsek@outlook.com,2019-09-01,Standart,Hayır,6727.87,"1772,45",4,VIP müşteri
+M0692,Murat,Özdemir,erkek,1987-12-20,,Kayseri,(0534) 174-3148,murat.ozdemir@gmail.com,2023-10-25,Premium,H,16920,1774.21,3,
+M0693,Mustafa,Kaya,ERKEK,17.11.1969,57,ANTALYA,+90 536 1061967, mustafa.kaya@hotmail.com ,17/11/2020,Premium,Evet,"10.919,66 TL",1127.63,2,Telefonla ulaşılamadı
+M0694,Mustafa,ASLAN,E,07.10.1956,70,Izmir,+90 550 2450419,mustafa.aslan@gmail.com,10.03.2023,GOLD,,10499.75,2787.87,4,
+M0695,Özge,Özkan,kadin,23.01.1956,70,izmir,0554 818 75 82, ozge.ozkan@outlook.com ,21.09.2026,Standart,0,16344,1892.79,3,"Adres değişti, kontrol edilecek"
+M0696,Oğuzhan,Arslan,ERKEK,2000-09-03,26,konya,+90 532 6375513,oguzhan.arslan@gmail.com,17/06/2019,GOLD,Evet,"5.063,13 TL","2.967,06 TL",1,İade talebi var
+M0697,Özge,Çetin,Kadın,1981-09-26,,eskisehir,5349774395,ozge.cetin@gmail.com,21.01.2017,Standart,true,1981.84,"1227,49",1,Kampanya ile geldi
+M0698,Fatma,Kaya,kadın,1984-04-23,42,Adana,0543 923 47 57, fatma.kaya@yahoo.com ,2026-04-07,premium ,Evet,5597,"1.558,57 TL",5,Kurumsal fatura istiyor
+M0115,Şeyma,Özdemir,kadın,1998-07-26,28,trabzon,+90 533 1423996,seyma.ozdemir@gmail.com,25.05.2018,Premium,0,17758.82,1708,4,Kurumsal fatura istiyor
+M0699,Zeynep,Yıldırım,,1961-05-02,65,konya,0546 451 04 07,zeynep.yildirim@gmail.com,02.08.2019,Standart,hayir,16902.98,424.59,4,Telefonla ulaşılamadı
+M0700,Serkan ,Kaya,ERKEK,1967-11-09,59,Trabzon,0546 589 76 47,serkan.kaya@yahoo.com,25/01/2019,GOLD,false,18591,,3,
+M0701,Elif,Çelik,kadın,25.09.1994,32,ANKARA,0552 163 32 70,elif.celik@gmail.com,2020-12-22,Standart,,14557.30,1386.37,3,
+M0702,İrem,Doğan,kadın,1959-03-24,67,Kayseri,+90 553 6985046,irem.dogangmail.com,24/05/2022,Standart,true,19927.42,1426.36,4,
+M0703,Uğur,Yıldız,Erkek,16.12.1959,67,Antalya,5391433363,ugur.yildiz@hotmail.com,2026-03-18,Gold,evet,"5698,16",2521.44,1,
+M0704,EBRU,Doğan,kadın,06.05.2002,999,ADANA,0559 153 80 72,ebru.dogan@hotmail.com,09.04.2026,Standart,Evet,11310,2251.45,2,"Adres değişti, kontrol edilecek"
+M0705,Emre,Öztürk,,25/04/1981,45,eskisehir,0532 868 26 43,emre.ozturkyahoo.com,05/05/2021,GOLD,,15356.70,"1.925,21 TL",5,
+M0706,Zeynep,Kılıç,kadin,07/01/1968,58,Kayseri,0555 642 53 55,zeynep.kilic@hotmail.com,03.06.2020,Gold,,,,5,
+M0707,Hüseyin,Kurt,erkek,1980-06-22,46,Kayseri,0548 432 14 36,huseyin.kurt@gmail.com,2026-10-15,premium ,H,7517,2872.27,,
+M0708,Ahmet,Özdemir,ERKEK,1955-02-10,71,Adana,0532 644 54 22,ahmet.ozdemir@gmail.com,2021-08-18,Standart,hayir,12845.82,"1608,59",2,
+M0709,Mehmet,Kaya,E,26.04.1994,32,IZMIR,0541 541 70 71,mehmet.kaya@hotmail.com,2015-01-06,Standart,Hayır,"19.024,65 TL",1249.31,3,Telefonla ulaşılamadı
+M0710,Hasan,Yılmaz,Erkek,04/01/1998,28,ANKARA,(0542) 812-0500, hasan.yilmaz@hotmail.com ,2023-03-05,Standart,E,19706.53,,,
+M0711,Oğuzhan,Çelik,Erkek,1966-03-17,,Ankara,0533 460 16 86,oguzhan.celik@outlook.com,2021-11-10,Gold,E,21258.41,662.82,2,
+M0712,İbrahim,Yılmaz,E,1966-05-22,60,İzmir,0550 704 85 75, ibrahim.yilmaz@yahoo.com ,27.07.2020,standart,false,18242.06,1102.00,4,VIP müşteri
+M0713,Hatice,Özkan,kadın,13.04.1959,67,Konya,0552 722 21 67,HATICE.OZKAN@YAHOO.COM,14.07.2019,Gold,1,21808.44,"1.877,79 TL",5,Kurumsal fatura istiyor
+M0714,İbrahim,Çelik,E,2003-03-21,23,Bursa,,ibrahim.celik@hotmail.com,2018-11-10,standart,Hayır,"7240,90",2135.87,3,Kampanya ile geldi
+M0715,Ceren,Şahin,kadın,1980-12-15,46,Kayseri,+90 537 1387913,ceren.sahin@hotmail.com,16.01.2021,Standart,Evet,10382.01,"712,58",4,"Adres değişti, kontrol edilecek"
+M0716,Uğur,Yılmaz,erkek,1990-03-24,36,ankara,+90 556 3758975,ugur.yilmaz@outlook.com,2021-04-27,Standart,Hayır,24480.30,,4,Kampanya ile geldi
+M0717,Hüseyin,Yılmaz,Erkek,1968-11-18,58,ankara,5404702289,huseyin.yilmaz@gmail.com,2021-02-06,Standart,Evet,"16.050,78 TL","1180,64",4,Kampanya ile geldi
+M0718,Can,Özkan,E,18.10.1957,69,Antalya,5382486644, can.ozkan@gmail.com ,2022-10-07,Premium,Hayır,11905.95,"2.508,03 TL",5,
+M0719,Can,Özkan,,02.09.1997,29,ANTALYA,0532 166 36 31,can.ozkan@hotmail.com,17/05/2018,standart,E,"22.473,96 TL",2739,4,
+M0720,Elif,Demir,Kadın,07/02/1982,44,Eskisehir,5552640158,elif.demiroutlook.com,10/03/2015,Standart,Evet,,"1.177,36 TL",2,Telefonla ulaşılamadı
+M0721,Fatma,Şahin,K,1963-04-20,63,Izmir,0547 233 69 94,fatma.sahin@yahoo.com,2016-11-13,Premium,Evet,23347.17,2791.84,3,
+M0722,Ayşe,Demir,Kadın,10/12/2000,26,ADANA,5303330870,ayse.demir@outlook.com,2016-12-15,Premium,Hayır,"24.145,29 TL",,5,VIP müşteri
+M0723,Emine,Koç,Kadın,28/03/1991,35,Konya,+90 544 2449920,emine.koc@yahoo.com,2025-06-13,Premium,true,14771,"2.204,88 TL",4,Telefonla ulaşılamadı
+M0724,Emine,Aydın,kadin,1962-07-18,,IZMIR,,emine.aydin@gmail.com,2023-03-01,Standart,evet,"1.013,13 TL",1362.99,1,
+,,,,,,,,,,,,,,,
+M0725,BURAK,Yıldız,erkek,20.08.1963,63,Antalya,(0537) 725-8332,burak.yildiz@gmail.com,2018-06-22,standart,evet,13401.25,"2605,67",5,"Adres değişti, kontrol edilecek"
+M0726,Mustafa, Koç,ERKEK,1992-01-10,34,Antalya,0539 652 68 90,mustafa.koc@gmail.com,25/09/2017,Premium,E,"15.988,91 TL","1.110,18 TL",4,"Adres değişti, kontrol edilecek"
+M0727,Dilek,Çelik,kadın,1990-11-05,36,İSTANBUL,0556 845 97 00,DILEK.CELIK@HOTMAIL.COM,2021-10-19,standart,Hayır,5550.33,2944.95,1,"Adres değişti, kontrol edilecek"
+M0728,Oğuzhan,Özkan,erkek,1974-01-13,,Kayseri,0531 751 80 70,oguzhan.ozkan@yahoo.com,2022-05-12,Standart,Evet,20852.89,1318.28,5,VIP müşteri
+M0729,Elif,Aslan,Kadın,1997-05-10,29,IZMIR,(0556) 937-0105,elif.aslan@hotmail.com,10.09.2015,Gold,false,5498.80,877.04,3,
+M0730,Ayşe,Kaya,K,06.07.1972,54,Konya,0548 735 56 05,ayse.kaya@outlook.com,08/01/2022,Gold,evet,"23557,42","368,64",5,
+M0731,Hüseyin,Doğan,erkek,1966-08-06,60,trabzon,5393633591,huseyin.dogan@hotmail.com,2016-07-15,Standart,Evet,5659.00,2739.36,3,
+M0732,İbrahim,Şimşek,,1968-01-06,58,Bursa,5432597520,ibrahim.simsek@gmail.com,2018-11-08,Gold,Hayır,"20485,17",2914.97,3,
+M0733,Gül,Yılmaz,kadin,1966-01-24,60,izmir,0549 339 28 75,GUL.YILMAZ@OUTLOOK.COM,26/12/2020,Standart,false,21042.16,,3,Telefonla ulaşılamadı
+M0734,Murat,Kurt,E,14.07.2004,22,bursa,0540 198 00 12,murat.kurt@yahoo.com,2021-02-05,Standart,Hayır,321.21,"1864,07",2,
+M0735,Ayşe,Aslan,,1997-04-11,29,izmir,5344328977,ayse.aslan@gmail.com,03/03/2024,GOLD,,"1731,19","1461,46",1,Telefonla ulaşılamadı
+M0842,Çağrı,Kara,ERKEK,2001-09-16,25,Eskişehir,+90 557 7314805,cagri.kara@gmail.com,2021-12-28,Standart,,22046.71,,5,
+M0736,İbrahim,Öztürk,E,23.04.1986,40,Bursa,0536 340 25 17,ibrahim.ozturk@outlook.com,2025-09-28,Gold,Evet,,"772,28",4,İade talebi var
+M0737,Mehmet,Kara,E,1997-07-26,29,Kayseri,+90 552 8180149,mehmet.kara@hotmail.com,03.06.2018,premium ,Evet,,670.41,2,
+M0765,Uğur,Aslan,ERKEK,24.12.1963,63,Bursa,(0553) 379-8207, ugur.aslan@outlook.com ,2017-07-01,Standart,Hayır,,"2993,18",5,VIP müşteri
+M0738,Ceren,Öztürk,kadin,12.12.1986,40,Kayseri,+90 530 6147703,ceren.ozturk@hotmail.com,05/10/2021,GOLD,1,24435.70,,3,
+M0739,Gül, Kaya,kadin,28.07.1981,45,izmir,0541 107 33 22,gul.kaya@hotmail.com,18/08/2022,Standart,E,,,5,Kurumsal fatura istiyor
+M0740,Serkan,Çelik,Erkek,02/12/1978,48,Eskişehir,0552 552 52 54,serkan.celik@yahoo.com,2026-08-01,GOLD,0,5090.29,1612.61,3,İade talebi var
+M0741,Ayşe,Şahin,Kadın,1959-07-28,67,Istanbul,0548 739 25 49,ayse.sahinhotmail.com,2026-09-20,Standart,false,16897.23,2758.41,3,
+M0742,Hüseyin,Şimşek,Erkek,19/02/1973,53,trabzon,(0541) 183-7493,huseyin.simsek@gmail.com,2020-05-13,standart,hayir,22930,"2159,82",,Kurumsal fatura istiyor
+M0743,Emre,Kaya,Erkek,1968-06-07,58,antalya,0550 272 85 20,emre.kaya@hotmail.com,2022-06-12,Gold,Evet,"15951,43",231.24,4,VIP müşteri
+M0668,fatma,Yıldız,K,05.01.1975,51,Adana,5562190891,fatma.yildiz@yahoo.com,2022-01-07,Standart,hayir,318.32,,5,
+M0744,Hasan,Kılıç,E,1973-08-23,53,İstanbul,+90 532 2790180,hasan.kilic@yahoo.com,2023-07-04,premium ,,24051,"506,56 TL",2,Kampanya ile geldi
+M0745,EMRE,Yıldırım,Erkek,1997-12-05,29,Konya,,emre.yildirim@hotmail.com,2024-09-06,GOLD,true,"8320,99",661.77,3,Kurumsal fatura istiyor
+M0746,Özge,Kaya,kadin,16.03.1959,67,ADANA,0543 472 41 82,ozge.kaya@gmail.com,2026-12-02,Standart,,"15.118,81 TL",,3,VIP müşteri
+M0747,Elif,Yılmaz,kadin,1989-02-25,37,İzmir,0534 635 25 93,elif.yilmaz@yahoo.com,01.04.2021,Standart,Evet,"15.972,71 TL",710.09,4,
+M0964,Hüseyin,Demir,erkek,1986-11-26,40,Trabzon,+90 542 2929069,huseyin.demir@gmail.com,08.02.2016,standart,E,"23.998,33 TL",2408.37,3,
+M0748,Zeynep,Aydın,Kadın,1964-02-13,62,konya,0549 828 97 42,zeynep.aydin@yahoo.com,2022-07-10,GOLD,Hayır,21219,1368.75,4,
+M0749,Şeyma,Doğan,kadın,1964-10-23,62,ADANA,5307070764,seyma.dogan@yahoo.com,2021-01-25,premium ,hayir,"4906,92",640.86,2,
+M0750,İrem,Şahin,kadin,1957-09-28,69,İstanbul,+90 540 5848990,irem.sahin@hotmail.com,2016-10-06,GOLD,Hayır,"12.597,98 TL",1078,5,VIP müşteri
+M0751,Dilek,Koç,kadın,1981-05-13,45,İzmir,,dilek.koc@yahoo.com,02.01.2019,Standart,Evet,"21.914,91 TL","2985,00",4,
+M0752,İrem,Kılıç,K,11/04/2005,-5,Antalya,+90 557 4641837,IREM.KILIC@HOTMAIL.COM,02.01.2016,Standart,Hayır,20597,"387,90 TL",1,
+M0753,Emre, Şahin,Erkek,2001-05-23,150,izmir,+90 544 7998767,EMRE.SAHIN@HOTMAIL.COM,18/03/2021,Standart,Hayır,"8398,06",240.18,3,
+M0754,  İbrahim,KOÇ,E,25.11.1959,67,Eskisehir,+90 530 8258669,ibrahim.koc@hotmail.com,10/09/2024,Standart,Hayır,"24.534,82 TL",2548.07,4,
+M0755,Merve,Şimşek,Kadın,1969-07-08,57,Ankara ,0546 699 84 42, merve.simsek@yahoo.com ,15/03/2025,Standart,H,20307.36,"2.085,73 TL",4,VIP müşteri
+M0756,Ebru,KOÇ,kadin,1955-06-19,71,Ankara ,0534 642 67 38,ebru.koc@yahoo.com,11/07/2017,premium ,true,24737.76,"602,42 TL",3,
+M0757,Hasan,Kurt,E,12.07.1956,70,Ankara ,+90 547 9940189, hasan.kurt@gmail.com ,2019-09-14,standart,hayir,2734.01,"1193,22",2,
+M0758,Şeyma,Yıldız,K,1988-02-21,38,Eskişehir,+90 556 1606142,seyma.yildiz@hotmail.com,22.07.2015,standart,Evet,,2333.13,2,
+M0759,Elif,Şahin,Kadın,1995-06-08,31,Eskisehir,,elif.sahin@outlook.com,26.02.2026,Premium,E,4889.14,"2446,54",4,Kampanya ile geldi
+M0760,Merve,Kara,kadın,1971-06-28,55,konya,+90 551 5490723,merve.kara@outlook.com,12.11.2018,GOLD,0,6328.80,"800,44 TL",4,"Adres değişti, kontrol edilecek"
+M0761,Merve,Özdemir,kadin,27.11.1988,38,eskisehir,(0539) 509-1208,,2026-06-28,standart,Evet,"-13113,12","1548,28",4,
+,,,,,,,,,,,,,,,
+M0762,Hasan,Kaya,Erkek,28/03/1993,33,İSTANBUL,5405523826,hasan.kaya@outlook.com,2025-01-08,Standart,Evet,"4.926,84 TL",2958.14,1,
+M0763,Ayşe,Çelik,Kadın,1999-04-25,,İzmir,0557 654 67 44,ayse.celik@gmail.com,2018-11-12,Premium,,7791.30,2659.92,5,"Adres değişti, kontrol edilecek"
+M0764,Mustafa,Kurt,E,1982-11-25,44,Ankara,5312355962,mustafa.kurt@outlook.com,2022-11-10,standart,1,"13089,31",1609.16,5,"Adres değişti, kontrol edilecek"
+M0765,Uğur,Aslan,ERKEK,24.12.1963,63,Bursa,(0553) 379-8207, ugur.aslan@outlook.com ,2017-07-01,Standart,Hayır,,"2993,18",5,VIP müşteri
+M0766,Şeyma,Şimşek,kadin,11.12.1958,68,Bursa,,seyma.simsekhotmail.com,2026-12-14,Standart,Evet,,1874.48,4,
+M0767,Emre,Kurt,Erkek,1988-12-08,38,ANTALYA,+90 538 3223226,emre.kurt@outlook.com,20.03.2022,Standart,false,3806.34,"1.843,03 TL",1,Kurumsal fatura istiyor
+M0768,Emine,Yıldırım,kadın,1960-06-01,66,ADANA,,emine.yildirim@yahoo.com,2021-06-26,premium ,evet,5625,"2.665,47 TL",4,VIP müşteri
+M0769,Şeyma,Demir,kadın,2002-02-25,24,İzmir,5349620884,seyma.demir@yahoo.com,12/05/2025,Standart,1,14842,1723.24,4,
+M0770,Ayşe,Yıldız,kadın,1955-08-25,71,trabzon,0537 179 73 21,ayse.yildiz@hotmail.com,15.12.2025,Premium,0,13873.79,"678,49",1,
+M0771,Merve,Kurt,kadın,1987-01-04,39,Eskişehir,+90 551 3836338,merve.kurt@hotmail.com,07.12.2023,Standart,hayir,"1791,77","975,04 TL",1,Kurumsal fatura istiyor
+M0772,İbrahim,Öztürk,Erkek,1981-01-12,45,Eskişehir,(0538) 267-3076,ibrahim.ozturkyahoo.com,2022-02-14,standart,,"18456,98","1424,28",4,Telefonla ulaşılamadı
+M0773,Oğuzhan,Arslan,Erkek,1961-07-27,65,Ankara,+90 535 8608795,oguzhan.arslan@gmail.com,22.12.2022,GOLD,hayir,15555.39,"946,60 TL",4,Kampanya ile geldi
+M0774,Fatma,Çelik,kadin,2002-03-24,24,Trabzon,5515843410,fatma.celik@gmail.com,2021-07-06,Gold,false,23498.89,1508.54,3,Telefonla ulaşılamadı
+M0775,Ceren,Çetin,Kadın,1981-01-27,45,Konya,+90 540 7326816,ceren.cetin@yahoo.com,2022-01-07,Gold,Evet,7388.04,"1.822,85 TL",4,"Adres değişti, kontrol edilecek"
+M0776,Uğur,ÖZTÜRK,E,1980-05-03,46,Kayseri,+90 538 1836840,ugur.ozturk@hotmail.com,2016-09-15,Standart,E,"18.670,50 TL","2.867,09 TL",3,
+M0777,Fatma,Çetin,Kadın,1999-10-20,27,eskisehir,0549 195 42 91,fatma.cetin@hotmail.com,2016-02-09,GOLD,hayir,16928.63,"2.200,84 TL",5,İade talebi var
+M0778,Emre,Şimşek,Erkek,1989-04-27,37,Adana,, emre.simsek@outlook.com ,24/03/2022,GOLD,Evet,"12.312,90 TL",2069.90,4,VIP müşteri
+M0779,Dilek,Kurt,Kadın,1987-02-13,39,Adana,+90 552 4262664,DILEK.KURT@GMAIL.COM,16.02.2018,standart,E,"17.442,48 TL","661,19",4,
+M0780,Şeyma,Kaya,K,1970-05-24,56,konya,0550 358 58 24,SEYMA.KAYA@OUTLOOK.COM,15.02.2020,Standart,,"12588,05","1292,24",3,
+M0781,Uğur,DEMIR,E,1995-10-20,31,eskisehir,(0538) 263-8595,ugur.demir@outlook.com,2016-06-13,Standart,H,22450.76,363,4,"Adres değişti, kontrol edilecek"
+M0782,Emre,Arslan,E,21/06/2004,,konya,+90 559 2559402,emre.arslan@gmail.com,2018-04-20,GOLD,Hayır,3390.28,"2201,67",3,
+M0783,Elif,Özdemir,kadın,1955-12-08,71,IZMIR,0539 124 18 60,elif.ozdemir@gmail.com,2019-05-09,Premium,Evet,"2351,44","2644,70",1,
+M0784,Ali,Doğan,Erkek,18.10.1955,71,Ankara ,+90 532 4229956,ali.dogan@outlook.com,10.03.2025,Standart,0,"16434,25",1278.76,5,
+M0785,Fatma,Demir,K,1956-04-08,70,izmir,0532 519 51 15,fatma.demir@gmail.com,20.04.2023,Gold,hayir,"880,82",763.49,4,Telefonla ulaşılamadı
+M0786,Mustafa,Özdemir,erkek,1955-12-17,71,antalya,5585268154,MUSTAFA.OZDEMIR@YAHOO.COM,2020-05-06,Standart,true,,,4,İade talebi var
+M0787,Ayşe,Çetin,,1972-11-28,54,Konya,(0548) 816-2529,ayse.cetin@yahoo.com,2018-06-20,premium ,true,24352.03,1919.12,5,
+M0788,Emre,Yıldırım,E,18.10.1955,71,Izmir,0538 866 69 38,emre.yildirim@gmail.com,28/01/2025,GOLD,H,5306.66,890,4,Kampanya ile geldi
+M0789,fatma,Demir,kadin,16.07.1956,70,ANKARA,0538 403 16 76,,21/10/2020,standart,Evet,9804,,5,
+M0790,Dilek,Yılmaz,kadın,1996-06-26,30,eskisehir,(0539) 155-8555,dilek.yilmaz@outlook.com,2025-04-18,premium ,true,"7771,67","2150,20",3,
+M0791,Çağrı,Demir,E,01.04.1995,31,Kayseri,(0532) 136-4663,cagri.demir@hotmail.com,2024-07-20,Gold,Evet,"18968,52","1699,90",,İade talebi var
+M0792,Mustafa,Kara,erkek,1984-09-25,42,ADANA,0553 510 37 93,mustafa.kara@gmail.com,2017-04-08,GOLD,Evet,"10.373,85 TL",623,5,
+M0793,Elif,Şahin,kadin,09.08.1983,43,Izmir,5547280278,elif.sahin@outlook.com,2019-09-23,standart,,22254.80,"2832,44",1,
+M0794,Serkan,Yılmaz,ERKEK,2003-05-03,23,Antalya,(0554) 890-5164,serkan.yilmaz@hotmail.com,2024-01-26,Standart,H,6628,"2876,98",2,VIP müşteri
+M0795,Hatice,Koç,kadın,22/11/1964,62,trabzon,(0551) 122-6136,hatice.koc@gmail.com,2015-10-24,Standart,false,16367.35,775.71,3,Telefonla ulaşılamadı
+M0796,Merve,Demir,kadin,10.02.1960,66,Konya,+90 545 8527555,merve.demir@gmail.com,2025-07-17,Standart,E,"2169,09","2665,86",4,VIP müşteri
+M0797,Gül,Kılıç,,1990-12-08,36,Konya,+90 535 4119485, gul.kilic@outlook.com ,2020-05-27,Gold,H,"9.221,50 TL",1821.18,2,
+M0798,Ayşe,Doğan,Kadın,1959-05-15,67,antalya,0539 315 08 77,ayse.dogan@outlook.com,01/02/2019,Standart,false,7688.21,"678,98 TL",4,Telefonla ulaşılamadı
+M0799,Hatice, Demir,kadin,1989-03-12,37,ADANA,,HATICE.DEMIR@YAHOO.COM,2023-02-12,standart,0,23141.78,1463.24,4,İade talebi var
+M0800,Hasan,Şimşek,Erkek,07/09/1994,32,Izmir,0533 469 66 79,hasan.simsek@gmail.com,2026-01-24,Gold,Hayır,8257.30,2526.53,4,VIP müşteri
+M0801,Zeynep,Şimşek,K,1966-02-17,60,Kayseri,0545 424 12 23,zeynep.simsek@gmail.com,2021-02-07,standart,0,18614.07,2301.23,,
+M0802,Hasan,Öztürk,ERKEK,1957-06-15,69,Eskisehir,0556 825 04 23,hasan.ozturk@outlook.com,2019-02-26,Standart,H,"2.198,77 TL",2686.42,4,Kampanya ile geldi
+M0803,Oğuzhan ,Aydın,Erkek,26.03.1976,50,İSTANBUL,0542 998 49 91,oguzhan.aydin@hotmail.com,2016-11-26,GOLD,Evet,"24292,47",2257.23,2,Kampanya ile geldi
+M0804,İbrahim,Çelik,Erkek,1956-01-23,70,İstanbul,0534 151 17 98,ibrahim.celikyahoo.com,11.09.2019,Standart,E,8631,"2.003,04 TL",5,
+M0805,  Hatice,Demir,K,1973-05-01,53,Trabzon,(0541) 604-0478,hatice.demir@outlook.com,20/12/2021,Standart,false,"17.662,43 TL",1913.67,4,
+M0806,Can,Özkan,erkek,1987-12-13,39,İstanbul,0552 498 71 89,can.ozkan@yahoo.com,2015-07-21,Standart,,"22.514,50 TL",2530,3,
+M0807,Serkan,Yıldırım,E,19.09.1990,36,Eskişehir,5546413204,,2024-05-10,Standart,E,"18.841,63 TL","682,24 TL",,
+M0808,Ali,Özdemir,Erkek,1983-09-25,43,ADANA,5569870458, ali.ozdemir@yahoo.com ,23.07.2020,Standart,1,"5376,32",,4,İade talebi var
+M0809,Serkan,Yıldız,Erkek,14.08.1988,38,Trabzon,5461309910,serkan.yildiz@yahoo.com,16/04/2023,Premium,H,3856.56,"173,12 TL",4,
+M0810,  Elif,Doğan,K,13.09.1995,31,Konya,+90 559 3625471,ELIF.DOGAN@OUTLOOK.COM,04.11.2026,premium ,true,23094.14,1491.21,5,Kampanya ile geldi
+M0811,Ceren,Arslan,Kadın,1959-01-27,67,Kayseri,(0555) 421-5710,CEREN.ARSLAN@GMAIL.COM,16.10.2020,Standart,Evet,,750.87,1,İade talebi var
+M0812,Özge,Yıldırım,kadin,01.05.1974,52,Trabzon,5366033367, ozge.yildirim@gmail.com ,15.04.2020,standart,hayir,14193,799.42,2,Kurumsal fatura istiyor
+M0813,Dilek,Doğan,,1975-01-21,51, Bursa ,,dilek.dogan@outlook.com,20.02.2016,standart,true,"3.856,03 TL","1864,41",4,Telefonla ulaşılamadı
+M0574,Çağrı,Yılmaz,erkek,21.08.1960,66,Antalya,(0545) 638-7414,cagri.yilmaz@yahoo.com,2024-03-09,standart,0,"22.027,00 TL","2.452,26 TL",5,"Adres değişti, kontrol edilecek"
+M0814,Özge,Doğan,K,2002-03-14,24,Konya,+90 549 7220664,ozge.dogan@outlook.com,2021-01-15,Standart,,"13.927,07 TL",2037.05,3,Telefonla ulaşılamadı
+,,,,,,,,,,,,,,,
+M0815,Oğuzhan,Özkan,E,1961-05-20,65,ankara,+90 546 5102653,oguzhan.ozkan@outlook.com,2022-05-15,standart,true,"14314,67","931,86 TL",3,
+M0816,Hatice,Arslan,kadın,01.12.1974,52,Antalya,+90 538 1902080,hatice.arslan@hotmail.com,2016-06-07,premium ,Hayır,24599.76,1438.71,4,
+M0817,Hatice,Aydın,K,1984-07-09,42, Bursa ,5405535946,hatice.aydin@yahoo.com,11/09/2021,standart,Hayır,1793.91,"824,12",5,
+M0818,Zeynep,Kurt,,1978-11-21,48,Kayseri,0536 788 77 95,zeynep.kurt@hotmail.com,2025-11-10,Premium,Evet,"12.149,61 TL",2506.95,4,Kampanya ile geldi
+M0819,Murat,Şahin,erkek,1971-01-04,55,Antalya,0536 751 46 59,murat.sahin@gmail.com,01.11.2024,Standart,hayir,13899.28,"1737,12",4,VIP müşteri
+M0820,Ceren,Aydın,kadın,13.08.1991,35,trabzon,(0541) 432-0912,,2020-11-26,GOLD,Evet,"7.845,40 TL","2.716,40 TL",5,
+M0821,Ali,Aydın,Erkek,13/07/2004,22, Bursa ,0559 477 51 41,ali.aydin@yahoo.com,2016-12-09,Standart,evet,"182,53",189,3,Telefonla ulaşılamadı
+M0822,Ayşe,Çetin,kadin,25.12.1998,28,Konya,(0534) 949-9000,ayse.cetin@yahoo.com,03.02.2024,Standart,evet,"9745,80",563.61,4,
+M0823,Mustafa,Arslan,ERKEK,12.07.1965,61,Trabzon,5357287843,mustafa.arslan@outlook.com,2016-02-17,standart,Evet,21072.55,,5,
+M0370,Dilek,Çelik,kadin,19.04.1996,30,trabzon,+90 540 9931590,DILEK.CELIK@HOTMAIL.COM,23/06/2024,Standart,evet,"22234,92",916.75,1,
+M0824,Ahmet,Arslan,Erkek,1964-07-22,62,Kayseri,0530 224 99 16,ahmet.arslan@hotmail.com,02/05/2020,Standart,Evet,"11.113,98 TL","1.315,08 TL",5,VIP müşteri
+M0825,Ayşe,Koç,kadin,1985-12-20,41,Istanbul,5458064344,ayse.koc@gmail.com,2017-02-16,Premium,Hayır,"14.325,25 TL","2.001,13 TL",3,İade talebi var
+M0826,Emine,Şahin,,11.01.1987,39,Izmir,5514870352,emine.sahin@gmail.com,02/10/2019,premium ,0,21123.77,2397.74,5,
+M0827,Mehmet,Şimşek,E,1983-04-03,43,Trabzon,5507676881,,2021-01-05,GOLD,H,"4695,71","469,49",4,İade talebi var
+M0828,MURAT,Doğan,erkek,2005-02-16,,bursa,+90 559 5256734,MURAT.DOGAN@HOTMAIL.COM,2026-06-04,Standart,false,13630.91,2491.29,2,
+M0829,özge,Öztürk,kadin,1967-01-12,59,Kayseri,(0544) 195-6031,ozge.ozturk@outlook.com,2019-12-13,Standart,true,23293.30,2287,4,Telefonla ulaşılamadı
+M0830,Oğuzhan,Arslan,ERKEK,21.11.1968,58,ADANA,5372342662,OGUZHAN.ARSLAN@YAHOO.COM,2015-04-08,GOLD,false,11619,"2580,24",,
+M0943,Ebru,Kılıç,,1987-05-08,39,IZMIR,+90 557 4895575,ebru.kilic@yahoo.com,06.02.2017,standart,true,1443.95,1558.94,4,"Adres değişti, kontrol edilecek"
+M0831,Murat,Aydın,Erkek,1976-05-06,,Kayseri,(0544) 703-7761,MURAT.AYDIN@OUTLOOK.COM,2021-02-04,premium ,H,"17.522,74 TL",2189.82,2,"Adres değişti, kontrol edilecek"
+M0832,Gül,Doğan,kadin,1981-11-13,45,izmir,0541 799 37 89,gul.dogan@yahoo.com,2024-12-20,GOLD,Evet,9685.03,923.33,1,VIP müşteri
+M0833,Murat,Kaya,ERKEK,06/10/1994,32,Eskisehir,0555 844 97 42,murat.kaya@gmail.com,2022-04-12,GOLD,Evet,9364.63,"1980,05",4,VIP müşteri
+M0834,Uğur,Yıldız,erkek,09.10.1973,53,istanbul,+90 551 1038690,ugur.yildiz@outlook.com,2018-06-15,GOLD,1,"5391,88","727,87 TL",4,
+M0835,Hatice,Öztürk,K,1985-05-06,,ANTALYA,+90 539 3402037,hatice.ozturk@gmail.com,25/07/2022,Standart,1,22144.53,897.44,4,İade talebi var
+M0836,  İbrahim,Kurt,erkek,13/09/1988,38,istanbul,,ibrahim.kurt@hotmail.com,17.10.2022,Standart,Hayır,"18.052,67 TL",547,4,Kurumsal fatura istiyor
+M0837,Ceren,Yıldız,Kadın,1974-08-01,52,Eskisehir,0532 169 33 59,ceren.yildiz@yahoo.com,05/02/2025,Standart,0,14435.94,"388,82",,
+M0838,Dilek,Kara,K,11.08.1978,48,trabzon,+90 530 2638718,dilek.kara@yahoo.com,2024-08-09,Standart,evet,15487,2103.72,,"Adres değişti, kontrol edilecek"
+M0839,Çağrı,Arslan,erkek,02.07.1973,53, İstanbul,0557 535 56 29,cagri.arslan@hotmail.com,2021-08-03,standart,Hayır,"24189,88","1505,56",4,"Adres değişti, kontrol edilecek"
+M0840,Hatice,Kaya,kadin,2001-03-08,25,İzmir,(0534) 854-9131,hatice.kaya@outlook.com,2018-08-19,Standart,H,,1735.80,,Telefonla ulaşılamadı
+M0841,Uğur,Arslan,ERKEK,1962-03-10,64,ANKARA,5444996732,ugur.arslan@hotmail.com,2020-10-03,Gold,false,15038.55,2716.91,4,Kampanya ile geldi
+M0842,Çağrı,Kara,ERKEK,2001-09-16,25,Eskişehir,+90 557 7314805,cagri.kara@gmail.com,2021-12-28,Standart,,22046.71,,5,
+M0843,Ali,Aydın,ERKEK,1989-08-14,37,Kayseri,+90 558 3815092,ali.aydin@hotmail.com,05/10/2019,Gold,true,"24025,22",2176.94,2,Kampanya ile geldi
+M0844,Can,Aydın,erkek,19/07/1995,31,Eskişehir,5301193365,can.aydin@outlook.com,07/04/2024,Premium,Hayır,2718,2268.82,5,Kampanya ile geldi
+M0845,Ali,Arslan,ERKEK,1994-07-11,32,ANKARA,0553 440 22 91,ali.arslan@gmail.com,2026-11-02,premium ,true,6229.91,2379,3,
+M0846,Büşra,Koç,K,12.08.1986,40,Istanbul,5384768730,,2025-10-13,Premium,1,23026,"783,32",3,Telefonla ulaşılamadı
+M0847,Mustafa,Doğan,ERKEK,06/01/1966,60,Bursa,0543 620 47 31,mustafa.dogan@hotmail.com,01.05.2022,standart,evet,"20680,89","340,89 TL",4,
+M0848,HATICE,Kaya,kadın,1975-05-05,51,Konya,,hatice.kaya@yahoo.com,2016-10-20,standart,,20471.34,314.83,4,İade talebi var
+M0849,Ahmet,Kara,E,2004-06-23,22,ISTANBUL,+90 554 6269035, ahmet.kara@gmail.com ,2021-07-26,Standart,E,"17.887,42 TL",2081.32,2,VIP müşteri
+M0850,Merve,ÇELIK,kadin,1959-11-21,67,bursa,(0544) 872-7235,merve.celik@outlook.com,2018-12-14,Standart,false,"3285,58",52.29,1,
+M0851,Emine,Aslan,kadın,2001-09-17,25,Eskisehir,5468937840,emine.aslan@outlook.com,14/06/2025,Standart,1,"13111,13","1636,94",4,VIP müşteri
+M0852,Merve,Kurt,Kadın,05.08.1989,37,İSTANBUL,+90 544 4536273,merve.kurt@outlook.com,24.04.2023,Standart,Hayır,23731.16,"511,95",,Kampanya ile geldi
+M0853,Dilek,Koç,Kadın,2003-07-17,23,antalya,+90 543 8540358,DILEK.KOC@OUTLOOK.COM,2016-02-14,GOLD,Evet,24423.56,"653,04",4,
+M0854,Ali,Özdemir,,1970-04-25,56,Eskişehir,(0545) 908-8479,ali.ozdemir@gmail.com,16.07.2016,premium ,Evet,"14.714,28 TL",2173.29,5,VIP müşteri
+M0855,Emine,Kurt,K,1985-11-19,,istanbul,5474502761,emine.kurt@yahoo.com,2022-04-17,Standart,E,23848.41,905.71,5,
+M0856,Ceren,Özdemir,,15/02/1970,56, İstanbul,0548 792 52 41,ceren.ozdemir@outlook.com,17.03.2021,Gold,1,1986.70,"514,30",1,VIP müşteri
+M0857,Hatice,Çelik,,1983-03-12,43,izmir,5419701622,HATICE.CELIK@GMAIL.COM,28.09.2016,Standart,1,6245.29,"2.695,09 TL",4,
+M0858,Çağrı,Şahin,E,26.09.1966,60,antalya,0557 572 86 28,cagri.sahin@hotmail.com,2017-05-23,Premium,Hayır,"15.872,14 TL",1692.78,5,Kurumsal fatura istiyor
+M0859,Ebru,Çetin,,1970-11-19,56,Ankara,0542 243 05 89,ebru.cetinyahoo.com,19.09.2016,Standart,,22834.99,"499,87 TL",2,Kampanya ile geldi
+M0860,Hatice,Kılıç,kadin,01/05/1997,29,Adana,5402441563,hatice.kilic@hotmail.com,15/02/2025,Standart,E,7236.65,700.31,2,
+M0861,Şeyma,Aydın,Kadın,2005-07-09,21,ANTALYA,+90 534 3557958,seyma.aydin@yahoo.com,2015-08-24,Gold,evet,20438,,,
+M0862,Gül,Özkan,,01.02.1994,32,Bursa,0530 476 05 68,gul.ozkan@yahoo.com,2016-12-21,standart,Hayır,,1209.89,2,
+M0863,Ahmet,Demir,E,1956-08-20,70,Adana,(0547) 735-1367,ahmet.demir@outlook.com,2023-02-15,Gold,true,4143,160.48,5,
+M0864,Murat,Çetin,erkek,1955-08-04,71,eskisehir,(0554) 809-8844,murat.cetin@gmail.com,2015-03-03,Premium,Evet,,631,1,
+M0936,Gül,Kara,kadin,12.05.1990,,ANKARA,0541 615 33 43,gul.kara@hotmail.com,2022-11-23,Gold,Hayır,"18818,53",385.33,4,
+M0865,İbrahim,Çetin,E,1972-12-08,54,Kayseri,(0559) 102-1177,ibrahim.cetin@gmail.com,2026-10-19,GOLD,1,24623.17,1153.38,2,
+M0866,Oğuzhan,Kara,erkek,13/09/1996,30,Kayseri,(0551) 508-6952, oguzhan.kara@hotmail.com ,2025-07-18,Standart,E,"19083,72",,3,
+M0867,Elif,Şahin,Kadın,2003-07-05,23,Adana,,ELIF.SAHIN@OUTLOOK.COM,2021-05-13,premium ,Evet,9132.28,348.74,4,Telefonla ulaşılamadı
+M0868,Hasan,Kara,E,01.06.1955,71,Izmir,,hasan.kara@gmail.com,22.02.2016,Standart,Evet,17390,"2.186,68 TL",3,VIP müşteri
+M0869,Şeyma,Çetin,Kadın,1967-10-20,59,İzmir,+90 551 7792742,seyma.cetin@hotmail.com,2018-02-02,Premium,Hayır,-21385.39,"2034,13",4,"Adres değişti, kontrol edilecek"
+M0870,Ali,Aslan,erkek,1978-02-16,48,İzmir,(0550) 474-7095,ali.aslan@hotmail.com,23.02.2019,Gold,true,"19.302,50 TL",451.83,2,Telefonla ulaşılamadı
+M0871,Mehmet,Aslan,erkek,1984-08-04,,Kayseri,+90 558 5033238,mehmet.aslan@outlook.com,11.10.2024,Standart,Evet,17825.43,,3,VIP müşteri
+M0872,Hüseyin,Özdemir,ERKEK,1998-10-23,28,trabzon,+90 540 9383275,huseyin.ozdemir@outlook.com,22.10.2020,Standart,hayir,"12682,39",2657.19,4,
+M0873,Emre,Kara,erkek,1994-12-01,32,Istanbul,+90 536 6435832,emre.kara@gmail.com,2015-03-20,premium ,Hayır,"18243,39","2863,46",3,Kampanya ile geldi
+M0874,Ebru,Doğan,kadın,1986-12-17,40,ANTALYA,, ebru.dogan@yahoo.com ,2016-02-06,Premium,false,11285,266.80,4,
+M0875,Emre,KAYA,erkek,06.02.1978,48,Kayseri,,emre.kaya@outlook.com,2017-03-01,Standart,Evet,"15706,97",1697,3,İade talebi var
+M0876,Özge,Kara,kadın,12/01/1971,55,Eskisehir,0531 961 12 00,ozge.kara@outlook.com,2019-12-05,Standart,evet,"17454,68",667.55,5,VIP müşteri
+M0877,Büşra,Çelik,kadın,04/10/1963,,Istanbul,(0554) 337-4744, busra.celik@gmail.com ,2016-07-23,Standart,true,22610,"2064,27",4,Kampanya ile geldi
+M0827,Mehmet,Şimşek,E,1983-04-03,43,Trabzon,5507676881,,2021-01-05,GOLD,H,"4695,71","469,49",4,İade talebi var
+M0878,Özge,KARA,Kadın,2001-12-11,,antalya,5336523023,ozge.kara@gmail.com,19/03/2019,Standart,Hayır,6961.20,2831.46,5,
+M0879,Ayşe,Arslan,kadin,17.06.1956,70,ankara,5368650898,ayse.arslan@outlook.com,02/12/2019,Premium,Hayır,,2139.63,3,
+M0880,Burak,Yıldırım,E,1993-02-15,33,IZMIR,,burak.yildirim@gmail.com,2020-09-26,premium ,Evet,7983,"2.512,73 TL",3,
+M0881,Mustafa,Yıldız,E,1993-02-22,33,ANTALYA,0544 474 97 02,MUSTAFA.YILDIZ@OUTLOOK.COM,2022-07-05,Premium,1,"18270,93","584,09",4,
+M0882,Ahmet,Kurt,ERKEK,01/01/1991,35,İstanbul,+90 536 5568345,ahmet.kurt@gmail.com,19/11/2023,Gold,Evet,"21954,86",,4,
+M0883,Fatma,Şahin,kadin,2002-03-17,24,Kayseri,+90 550 9591642,fatma.sahin@gmail.com,2019-04-19,Gold,Evet,"11663,56",2790,4,
+M0884,Murat,ÖZTÜRK,E,1986-12-14,40,antalya,0550 676 06 21,murat.ozturk@hotmail.com,2022-06-19,GOLD,Evet,,"1995,37",2,
+M0885,Gül,Koç,Kadın,14.06.1968,58,Eskisehir,+90 555 2208687,,2018-05-22,Gold,Evet,,"1316,12",3,
+M0886,Serkan,Çetin,erkek,1984-05-01,42,Konya,5367858529,serkan.cetin@outlook.com,22.06.2023,Standart,evet,-16047.97,,3,
+M0887,Burak,Kılıç,E,1975-08-16,51,ANKARA,(0543) 653-2106,burak.kilic@hotmail.com,12.06.2020,Standart,Evet,15576.72,"1.802,99 TL",,"Adres değişti, kontrol edilecek"
+M0888,Elif,Aslan,K,1974-07-11,52,eskisehir,0553 779 84 82,elif.aslan@hotmail.com,2017-09-21,Standart,1,2778.93,1675.49,2,İade talebi var
+M0889,Ali,Yılmaz,E,08.04.1971,55,istanbul,(0545) 787-7694,ali.yilmaz@hotmail.com,09.01.2024,GOLD,Evet,24238.13,1031.85,,Kurumsal fatura istiyor
+M0890,İbrahim,Özkan,ERKEK,1979-10-02,47,Kayseri,0559 875 48 86,,2025-02-06,Gold,H,4593,491.52,5,Kampanya ile geldi
+M0891,Merve,Şimşek,Kadın,1985-11-20,41,Trabzon,0530 665 68 58,merve.simsek@yahoo.com,02/07/2017,Standart,Evet,"17.146,68 TL","2462,80",2,"Adres değişti, kontrol edilecek"
+M0892,Mustafa,Çetin,ERKEK,2004-02-06,22,trabzon,,mustafa.cetin@outlook.com,2021-06-17,Standart,false,19732,"2.803,92 TL",,
+M0561,gül,Kara,K,1972-09-26,54, Bursa ,5424845985,gul.kara@yahoo.com,11.02.2021,premium ,Evet,23744.45,1976.94,10,
+M0893,İbrahim,Yılmaz,erkek,01.08.1996,30,antalya,+90 552 5573210,ibrahim.yilmaz@yahoo.com,2015-07-03,premium ,Evet,"4.422,10 TL",1386.49,4,İade talebi var
+M0894,Şeyma,ÇELIK,Kadın,1987-09-17,39,ADANA,5362246055,seyma.celik@yahoo.com,2022-10-27,Standart,Evet,"2.988,16 TL","1.057,72 TL",3,
+M0895,Çağrı,Aydın,E,1963-12-04,63,Ankara ,(0552) 963-0811,cagri.aydin@yahoo.com,2016-06-06,premium ,0,19795.08,,5,"Adres değişti, kontrol edilecek"
+M0896,Ahmet,Özdemir,ERKEK,1969-01-22,57,Kayseri,+90 556 2780654,ahmet.ozdemir@outlook.com,2017-01-12,standart,0,11325.29,"2.740,44 TL",5,Telefonla ulaşılamadı
+M0897,Burak,Öztürk,erkek,20/06/2000,26,Kayseri,0544 618 80 53,burak.ozturk@hotmail.com,22.11.2021,Premium,0,"9111,86",1828.99,5,
+M0898,Fatma,Doğan,,19.12.2004,22,Konya,+90 551 8504258,fatma.dogan@gmail.com,2021-01-27,standart,Hayır,"22511,41",753,4,"Adres değişti, kontrol edilecek"
+M0899,Gül,Kaya,Kadın,1978-11-12,48,antalya,0538 654 82 42,gul.kaya@yahoo.com,2019-06-25,Standart,Hayır,"14705,77",222.02,3,
+M0900,AYŞE,Koç,K,17.02.1978,48,ADANA,5318616181,ayse.koc@hotmail.com,01/09/2026,Standart,Evet,22426.69,2021,3,
+M0901,Şeyma,Kara,K,16/05/1997,,Trabzon,+90 538 5698305,seyma.kara@yahoo.com,08/10/2017,Standart,Hayır,"20565,90",,2,Telefonla ulaşılamadı
+M0902,Ceren,Yıldız,K,1960-10-18,66,Trabzon,0545 654 72 67,ceren.yildiz@outlook.com,2022-05-03,Standart,Evet,,,4,
+M0903,Oğuzhan, Yıldırım,ERKEK,10.09.1981,45,Izmir,+90 545 5066816,oguzhan.yildirim@outlook.com,2016-06-14,GOLD,Evet,"8321,78","2964,22",4,
+M0904,Ahmet,Çetin,Erkek,06.11.1956,70,Konya,0559 925 53 62,ahmet.cetin@yahoo.com,2017-05-10,standart,true,2553.45,2134.33,4,
+M0905,Fatma,Yıldırım,kadin,1989-06-14,37,Trabzon,0556 597 36 35,fatma.yildirim@gmail.com,2023-11-17,Standart,Evet,,,3,İade talebi var
+M0906,İbrahim, Aslan,E,03.04.1992,34,ADANA,(0556) 381-1220,ibrahim.aslan@yahoo.com,07.03.2026,Standart,evet,4390,,5,İade talebi var
+M0907,Emine,Çelik,kadin,2005-03-01,21,Izmir,+90 559 9105360, emine.celik@hotmail.com ,2022-02-24,Standart,0,"23.618,53 TL",2344,4,
+M0908,Hasan,Doğan,erkek,1985-03-25,41,eskisehir,0553 312 33 88,HASAN.DOGAN@OUTLOOK.COM,10.01.2022,Premium,Evet,"16107,92",,5,
+M0909,Emine,Aslan,kadin,28.07.1988,38,Eskisehir,+90 537 9852387,emine.aslan@outlook.com,2015-05-09,Premium,false,"966,94","1.275,93 TL",2,
+M0910,İrem,Yıldız,K,1994-10-27,32,konya,,irem.yildiz@yahoo.com,01.07.2022,standart,evet,22950.49,81.17,4,Kurumsal fatura istiyor
+M0911,Ebru, Öztürk,kadin,1991-06-27,35,Ankara ,(0544) 570-1034,ebru.ozturk@hotmail.com,05.01.2022,premium ,Hayır,3594.52,"1099,77",3,
+M0912,Uğur,Kılıç,E,19.03.1978,48,konya,0532 843 41 59, ugur.kilic@outlook.com ,2019-02-18,standart,Evet,"8515,67",1731.62,5,Telefonla ulaşılamadı
+M0913,Mustafa,Kaya,erkek,1984-12-10,42,Ankara ,0531 443 10 99,mustafa.kaya@hotmail.com,2021-10-09,Standart,Hayır,"16252,78","247,95 TL",5,
+M0856,Ceren,Özdemir,,15/02/1970,56, İstanbul,0548 792 52 41,ceren.ozdemir@outlook.com,17.03.2021,Gold,1,1986.70,"514,30",1,VIP müşteri
+M0914,Ali,Doğan,erkek,1998-10-09,28,antalya,(0555) 248-5573,ali.dogan@gmail.com,2025-03-12,standart,H,"240,17 TL","1769,11",5,
+M0915,Murat,Şimşek,erkek,1971-05-26,55,konya,0541 893 54 81,murat.simsek@hotmail.com,14.10.2025,premium ,true,"10.165,91 TL",2705.13,2,"Adres değişti, kontrol edilecek"
+M0916,Ebru,Çelik,Kadın,18.09.1962,64, Bursa ,5522178359,ebru.celik@yahoo.com,2020-03-07,Standart,0,"2.089,58 TL","322,19 TL",1,İade talebi var
+M0917,Gül,Yıldırım,kadın,1967-08-03,59,Ankara ,5504651645,gul.yildirim@gmail.com,2023-08-10,Standart,Evet,23977.52,1321.56,1,
+M0918,Dilek,Öztürk,Kadın,23/06/1972,54,Eskişehir,0544 355 05 36,DILEK.OZTURK@YAHOO.COM,2018-02-13,Gold,0,"6.402,54 TL","2321,34",4,Kurumsal fatura istiyor
+M0919,GÜL,Kaya,Kadın,22.07.1975,51, Bursa ,,gul.kaya@hotmail.com,2022-01-01,standart,Hayır,15301,"657,03",1,Kampanya ile geldi
+M0920,Dilek,Demir,kadın,1972-10-21,54,bursa,5446621269, dilek.demir@gmail.com ,2022-03-05,standart,Hayır,5387,2270.28,4,
+M0921,Hasan,Aydın,Erkek,1977-09-23,49,Kayseri,0542 422 97 57,hasan.aydin@hotmail.com,2015-05-23,Premium,Hayır,19543.08,2762.05,4,VIP müşteri
+M0922,Hüseyin,Koç,ERKEK,1982-02-09,44,bursa,+90 539 1081719,huseyin.koc@gmail.com,2019-05-26,premium ,Evet,"19.168,10 TL","1230,96",3,Kurumsal fatura istiyor
+M0923,Merve,Demir,kadin,12/07/1959,67,istanbul,+90 535 7681300,merve.demir@hotmail.com,2019-04-16,Premium,hayir,21936.27,1573.37,1,Telefonla ulaşılamadı
+M0924,Gül,Arslan,kadin,13.09.1972,54,Adana,5455480450,gul.arslan@gmail.com,24/08/2026,Gold,true,"221,67",2561.12,3,
+,,,,,,,,,,,,,,,
+M0925,Serkan,KAYA,erkek,1992-01-08,34,Antalya,5465225804, serkan.kaya@hotmail.com ,2022-08-02,GOLD,Evet,19522,,1,
+M0926,Oğuzhan,Arslan,E,2000-07-05,26,antalya,0535 939 68 24,oguzhan.arslan@gmail.com,2026-12-28,premium ,evet,15326.42,"1.749,43 TL",4,Telefonla ulaşılamadı
+M0927,Can,Arslan,ERKEK,1992-01-03,34, Bursa ,0544 273 54 32,can.arslan@outlook.com,13/08/2020,Gold,Evet,5698,871,2,Kampanya ile geldi
+M0245,İbrahim,Kaya,E,1970-08-06,56,ankara,+90 546 1748853,ibrahim.kaya@gmail.com,2025-12-15,GOLD,,22718.41,2297.49,2,
+M0928,Emine,Demir,kadın,12/12/1999,27,konya,5519253428,emine.demir@gmail.com,14/03/2015,GOLD,E,"19346,71",,4,"Adres değişti, kontrol edilecek"
+M0929,Fatma,Arslan,Kadın,1988-07-04,38,trabzon,0559 773 31 79,fatma.arslan@yahoo.com,19/02/2016,Gold,Evet,"23994,65","1.589,13 TL",1,
+M0930,Ceren, Özdemir,K,1986-06-08,40,izmir,0559 259 05 94,ceren.ozdemir@gmail.com,2017-03-13,Standart,H,"12.426,04 TL","1.474,42 TL",4,Kurumsal fatura istiyor
+,,,,,,,,,,,,,,,
+M0931,Özge, Aslan,kadın,1978-11-24,48,Kayseri,+90 556 1355257,ozge.aslan@hotmail.com,2015-09-21,GOLD,false,"11484,36","1.237,41 TL",2,Kampanya ile geldi
+M0532,Uğur,Aydın,E,2001-01-23,25,antalya,0553 183 51 87,ugur.aydin@yahoo.com,2026-06-14,Standart,Hayır,12152.66,990,3,
+M0932,Ayşe,Kara,kadın,2005-10-14,,ANTALYA,(0557) 896-5351,AYSE.KARA@OUTLOOK.COM,2021-06-15,premium ,true,6783.00,2100.97,3,Kampanya ile geldi
+M0933,Emre,Şahin,E,1983-01-07,43,İstanbul,5537525330,emre.sahin@outlook.com,2020-08-08,Standart,Hayır,"4845,77",440,3,
+M0934,ALI,Arslan,E,24/07/1960,66,eskisehir,0543 450 41 90,ali.arslan@yahoo.com,2018-05-05,standart,false,"18.615,79 TL","419,18",1,İade talebi var
+M0935,ZEYNEP,Öztürk,kadın,1986-05-02,40,Ankara,0544 118 69 07,zeynep.ozturk@hotmail.com,04.11.2018,Gold,Hayır,5826.94,1441.03,1,
+M0936,Gül,Kara,kadin,12.05.1990,,ANKARA,0541 615 33 43,gul.kara@hotmail.com,2022-11-23,Gold,Hayır,"18818,53",385.33,4,
+M0937,Elif,Çelik,kadin,1995-11-22,31,trabzon,0536 454 37 99,elif.celik@outlook.com,2017-02-20,GOLD,1,"15418,51","2886,58",1,Telefonla ulaşılamadı
+M0938,Ahmet,Çelik,ERKEK,1976-04-05,999,İSTANBUL,(0541) 249-3623,ahmet.celik@gmail.com,2020-03-10,premium ,true,16155.81,928.11,5,
+M0939,İbrahim,Öztürk,ERKEK,14.06.1998,28, Bursa ,0550 717 40 35,ibrahim.ozturk@yahoo.com,2022-04-02,Standart,Evet,"15092,94","2755,01",5,"Adres değişti, kontrol edilecek"
+M0940,İbrahim,Kılıç,ERKEK,1969-07-22,57,Eskişehir,5552611253,ibrahim.kilic@gmail.com,2019-09-17,Standart,false,"17.995,41 TL",,3,Kurumsal fatura istiyor
+M0941,Emine,Özdemir,kadın,2003-10-07,23,Eskisehir,0559 795 97 53,emine.ozdemir@outlook.com,2023-02-01,premium ,,8935.10,2821.36,1,VIP müşteri
+M0942,Serkan,Özdemir,erkek,1971-11-11,55,trabzon,5412474310,serkan.ozdemir@yahoo.com,2019-12-15,Gold,Hayır,19202.84,2245,5,
+M0943,Ebru,Kılıç,,1987-05-08,39,IZMIR,+90 557 4895575,ebru.kilic@yahoo.com,06.02.2017,standart,true,1443.95,1558.94,4,"Adres değişti, kontrol edilecek"
+M0944,Özge,Kurt,K,24/11/1957,69,ADANA,0543 236 00 24,OZGE.KURT@GMAIL.COM,2015-04-24,GOLD,false,17.29,2417.02,4,VIP müşteri
+M0945,Can,Demir,,1995-02-27,31,Antalya,5406295785,can.demir@gmail.com,07.08.2020,Standart,Evet,,683,4,
+M0946,EMINE,Doğan,Kadın,27.11.1984,42,Adana,(0548) 473-4796,emine.dogan@yahoo.com,14.09.2016,premium ,Evet,"14.943,44 TL","2.323,64 TL",5,Telefonla ulaşılamadı
+M0947,Zeynep,Şimşek,K,1968-05-19,58,İSTANBUL,5341706174,zeynep.simsek@outlook.com,16/04/2015,Standart,Hayır,"22.960,23 TL","1.820,48 TL",4,
+M0948,İrem,Çetin,kadın,1971-11-03,55,Adana,0533 824 14 09,irem.cetin@gmail.com,2016-11-24,Gold,,"18020,37",2754,5,
+M0949,Zeynep,Arslan,kadın,19.01.1977,49,İSTANBUL,5502807534, zeynep.arslan@yahoo.com ,2015-05-12,Standart,Evet,19700.76,"2382,60",4,
+M0950,Ahmet,Koç,Erkek,1962-05-14,64,antalya,5385705832,ahmet.koc@outlook.com,19.01.2021,standart,,,"2.527,51 TL",4,VIP müşteri
+M0951,Can,Çetin,E,1971-07-06,55,Kayseri,0536 995 32 28,CAN.CETIN@YAHOO.COM,20.02.2024,Gold,Evet,12177.79,,1,
+M0952,özge,Kılıç,K,01.07.1962,64,Kayseri,0539 975 92 73, ozge.kilic@yahoo.com ,26.11.2024,premium ,0,3368.77,2074.83,4,VIP müşteri
+M0953,Büşra,Kara,kadin,1998-01-01,28,izmir,(0553) 976-5768,busra.kara@outlook.com,2016-08-06,Standart,1,"2168,42",1000.75,5,
+M0954,Uğur,Öztürk,E,1976-01-20,50,konya,,ugur.ozturk@hotmail.com,21.12.2019,Premium,,416.46,,4,"Adres değişti, kontrol edilecek"
+M0955,Hüseyin,Yıldırım,erkek,04.09.1998,28,Antalya,0531 742 34 31,huseyin.yildirim@outlook.com,2021-06-15,GOLD,hayir,18908.12,388.53,2,İade talebi var
+M0956,Emine,Doğan,kadın,03/02/1963,63, Bursa ,5464130061,emine.dogan@outlook.com,2018-05-11,Standart,Hayır,,1898.08,3,
+M0957,Büşra, Aslan,kadin,12.09.1979,47,antalya,(0533) 723-1355,busra.aslan@hotmail.com,2016-11-21,Premium,false,17669,1367.90,4,
+M0958,Gül,Şahin,K,1955-02-26,71,Izmir,0557 708 04 75, gul.sahin@hotmail.com ,06.08.2024,premium ,Evet,23284.34,"1411,01",2,Kurumsal fatura istiyor
+M0959,Gül,Özdemir,K,1969-02-12,57,trabzon,5349374197,gul.ozdemir@hotmail.com,2018-09-05,Premium,H,15672,,3,
+M0960,Zeynep,Yıldız,Kadın,1966-05-15,60,Eskişehir,0557 932 76 98,zeynep.yildiz@yahoo.com,14/07/2021,standart,true,7245.94,"397,10",3,"Adres değişti, kontrol edilecek"
+M0961,İrem,Çelik,kadın,1965-08-05,61,Trabzon,5524615384, irem.celik@hotmail.com ,2019-12-25,GOLD,H,3023.06,"676,95",3,VIP müşteri
+M0962,MERVE,Kaya,kadın,1972-06-04,54,ANTALYA,0538 404 19 70,merve.kaya@yahoo.com,2022-09-22,Standart,E,"22.853,65 TL","1053,15",3,
+M0963,Hüseyin,Koç,E,1961-04-23,65,konya,0548 933 06 38,huseyin.koc@yahoo.com,2023-08-16,Gold,1,"14317,90","266,09 TL",4,
+M0964,Hüseyin,Demir,erkek,1986-11-26,40,Trabzon,+90 542 2929069,huseyin.demir@gmail.com,08.02.2016,standart,E,"23.998,33 TL",2408.37,3,
+M0965,Elif,Aslan,Kadın,27.05.1971,55,Ankara,0555 250 26 09,elif.aslan@yahoo.com,2025-01-13,GOLD,Hayır,"21600,17",1211.65,5,
+M0966,Oğuzhan,Kılıç,erkek,1962-10-16,64,ADANA,+90 557 7107511,oguzhan.kilic@yahoo.com,2017-08-15,Standart,0,5593.02,"1123,31",4,
+M0967,Murat,KARA,ERKEK,1968-04-12,58, İstanbul,(0545) 592-1478,,09/05/2021,Standart,Evet,10600.26,1549.74,3,VIP müşteri
+M0968,Burak,Aslan,E,2003-05-28,23,konya,5386363949,burak.aslan@hotmail.com,2020-04-15,Standart,Hayır,"16395,57","1876,11",4,Kurumsal fatura istiyor
+M0969,İbrahim,Arslan,erkek,1969-07-19,57,eskisehir,0553 302 77 88,ibrahim.arslan@yahoo.com,02.09.2026,Premium,hayir,"6991,44","145,99 TL",5,"Adres değişti, kontrol edilecek"
+M0970,Ceren,Aydın,kadın,07/04/1960,66,Antalya,+90 559 7619755,ceren.aydin@yahoo.com,2021-07-24,Gold,,7855,2227.38,4,"Adres değişti, kontrol edilecek"
+M0971,Ceren,Özkan,Kadın,04.09.1994,32,Kayseri,0549 650 12 14,,2019-10-15,premium ,evet,"20.454,04 TL",,,
+M0972,Emine,Aydın,K,1968-01-24,58,Eskisehir,0546 889 15 19,emine.aydin@yahoo.com,28/11/2016,Standart,Evet,"14.751,05 TL",117.63,3,Kurumsal fatura istiyor
+M0973,Fatma,Yıldırım,K,1991-06-23,35,Kayseri,5309208736,fatma.yildirim@gmail.com,2021-11-12,Standart,,"23.998,84 TL",2222.44,4,
+M0974,Emre,Yıldırım,E,2003-12-22,23,Trabzon,5395401001,emre.yildirim@yahoo.com,2015-10-01,premium ,Hayır,20138,"1.576,76 TL",4,Telefonla ulaşılamadı
+M0975,Çağrı,Aydın,E,06/04/1970,56,Kayseri,5318737109,cagri.aydin@outlook.com,2026-06-05,Standart,Evet,"23704,13",2671.83,5,Telefonla ulaşılamadı
+M0976,  Zeynep,Şimşek,Kadın,1993-01-26,33,Kayseri,,zeynep.simsek@gmail.com,2025-10-12,standart,Evet,22756.36,2894.76,4,
+M0977,Emre,Çelik,erkek,1999-12-15,27,ISTANBUL,+90 546 7021604,emre.celik@yahoo.com,2018-10-26,Standart,E,13208,2094.70,1,Telefonla ulaşılamadı
+M0978,Özge,Şahin,kadın,15.11.1978,48,Trabzon,(0554) 985-6130,ozge.sahin@gmail.com,2020-10-02,Standart,H,"10.914,77 TL","437,94",3,Kampanya ile geldi
+M0979,Emine,Aydın,K,2002-11-09,24,Istanbul,0552 587 34 59,emine.aydin@outlook.com,2021-10-12,standart,H,"19055,18","881,09",5,
+M0980,Hatice,Koç,kadın,10/06/1987,39,Izmir,0533 311 71 34,hatice.koc@yahoo.com,19.12.2019,Gold,Hayır,"10.965,98 TL","1368,73",4,
+M0981,İrem,Özdemir,K,1976-11-28,50,Kayseri,+90 534 6534671,irem.ozdemir@hotmail.com,2015-03-25,premium ,E,"11546,13","2172,90",3,VIP müşteri
+M0982,Ceren,Çelik,kadin,2004-01-11,22,Konya,5416643687,ceren.celik@outlook.com,2024-06-27,GOLD,hayir,20131.73,2460.26,4,İade talebi var
+M0983,Burak,Yıldırım,ERKEK,1968-01-17,58,Adana,0552 185 25 36,burak.yildirim@gmail.com,2020-06-22,standart,hayir,14012.27,"1100,56",,Kampanya ile geldi
+M0984,Elif, Öztürk,kadın,12.06.1980,46,Ankara ,5474303493,elif.ozturk@gmail.com,2018-03-02,Premium,Evet,901.17,"2892,38",5,Telefonla ulaşılamadı
+M0985,Ali,Yıldırım,,1991-05-15,35,Istanbul,(0554) 791-5805,ali.yildirim@yahoo.com,27.05.2026,Standart,Hayır,16727.78,"1.703,52 TL",2,
+M0986,Zeynep,Kılıç,kadin,1982-07-08,44,antalya,+90 555 6490541,zeynep.kilic@yahoo.com,2019-05-20,Premium,true,"21.205,69 TL","1962,32",3,
+M0987,Hüseyin ,Kılıç,E,19.09.1994,32,Bursa,+90 538 7519642,,2016-11-18,Standart,H,"20259,34",1339.63,5,Telefonla ulaşılamadı
+M0521,Özge,Kılıç,Kadın,05.02.1985,41,IZMIR,0559 376 19 30,ozge.kilic@outlook.com,2022-06-08,GOLD,,"11102,21",90.18,4,İade talebi var
+M0988,Burak,Çelik,Erkek,17/12/1972,54,bursa,0545 941 28 18,BURAK.CELIK@OUTLOOK.COM,13.10.2020,standart,0,"5194,72","1696,09",2,Telefonla ulaşılamadı
+M0989,Uğur,Doğan,,14/04/1984,42,konya,0535 883 31 50,ugur.dogan@yahoo.com,07/06/2021,Premium,Evet,1677.60,2753.86,4,
+M0990,Emre,Aslan,erkek,1983-04-08,43,istanbul,0557 636 03 96,emre.aslan@gmail.com,2018-03-27,premium ,true,"8.144,93 TL",,1,
+M0895,Çağrı,Aydın,E,1963-12-04,63,Ankara ,(0552) 963-0811,cagri.aydin@yahoo.com,2016-06-06,premium ,0,19795.08,,5,"Adres değişti, kontrol edilecek"
+M0991,Burak,Özkan,erkek,1999-06-05,27,Trabzon,0532 987 08 66,burak.ozkanyahoo.com,19.05.2025,GOLD,1,"39,10",2946.03,2,
+M0713,Hatice,Özkan,kadın,13.04.1959,67,Konya,0552 722 21 67,HATICE.OZKAN@YAHOO.COM,14.07.2019,Gold,1,21808.44,"1.877,79 TL",5,Kurumsal fatura istiyor
+M0992,İrem,Yıldız,K,1977-02-08,49,bursa,5321181856, irem.yildiz@hotmail.com ,2017-02-13,premium ,E,22589.15,,4,"Adres değişti, kontrol edilecek"
+M0993,Büşra,Öztürk,kadin,1964-06-11,62,Antalya,0543 344 18 53,busra.ozturk@outlook.com,15/07/2017,Standart,0,19996.25,"1303,71",3,"Adres değişti, kontrol edilecek"
+M0994,  Mustafa,Çetin,E,2001-12-20,,ADANA,+90 535 5042100,mustafa.cetin@hotmail.com,2018-12-08,standart,E,"1.041,73 TL","991,66",3,Kurumsal fatura istiyor
+M0995,Fatma,Aslan,K,1976-11-22,50,Bursa,0533 141 18 77,fatma.aslan@gmail.com,11.02.2025,Standart,hayir,21517.15,720.25,5,
+M0996,MERVE,Doğan,kadın,15/04/2001,25,ISTANBUL,0531 346 15 93,merve.dogan@yahoo.com,2026-05-15,Standart,1,"12049,85",2114,1,
+,,,,,,,,,,,,,,,
+M0997,Burak,Öztürk,ERKEK,1968-08-24,58,Ankara ,0552 500 94 15,,2025-06-24,Standart,hayir,16048.60,"1153,63",4,
+M0998,Gül,Demir,kadin,1986-06-27,40, İstanbul,5536604411,gul.demir@outlook.com,28/08/2025,GOLD,,15053.95,"2.181,91 TL",,VIP müşteri
+M0999,Ayşe,Kara,kadın,1989-02-18,37,Eskişehir,5571334996,,2018-07-27,Standart,H,14524.17,"1.261,48 TL",4,İade talebi var
+M1000,Büşra,Kaya,kadin,1958-05-22,68,İzmir,+90 534 7470924,busra.kaya@gmail.com,21.07.2020,GOLD,E,"8.618,14 TL",,4,"Adres değişti, kontrol edilecek"
