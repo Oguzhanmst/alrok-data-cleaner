@@ -1,5 +1,8 @@
 import duckdb
-from dosya_islemleri import dosya_yolu_al, dosyayi_yukle, dosya_bilgisi_goster
+from dosya_islemleri import (
+    dosya_yolu_al, dosyayi_yukle, dosya_bilgisi_goster,
+    kayit_yeri_sor, yeni_dosya_yolu, dosyayi_kaydet
+)
 import pyfiglet
 from menu import menu_goster, secim_al, temizligi_uygula
 
@@ -36,6 +39,18 @@ def main():
 
     print("\n📋 Temizlenmiş verinin ilk 10 satırı:")
     con.sql("SELECT * FROM veri LIMIT 10").show()
+
+    klasor = kayit_yeri_sor(yol)
+    yeni_yol = yeni_dosya_yolu(klasor, yol)
+
+    print("\n⏳ Kaydediliyor...")
+    dosyayi_kaydet(con, yeni_yol)
+
+    print("\n" + "=" * 40)
+    print("✅ İŞLEM TAMAMLANDI")
+    print("=" * 40)
+    print(f"Dosya adı : {yeni_yol.name}")
+    print(f"Konum     : {yeni_yol.parent}")
 
 
 if __name__ == "__main__":

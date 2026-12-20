@@ -41,7 +41,7 @@ def dosyayi_yukle(con, yol):
     elif uzanti == ".xlsx":
         con.execute("INSTALL excel")
         con.execute("LOAD excel")
-        okuma = f"read_xlsx('{guvenli_yol}', stop_at_empty = false)"
+        okuma = f"read_xlsx('{guvenli_yol}', stop_at_empty = false, all_varchar = true)"
 
     con.execute(f"CREATE OR REPLACE TABLE veri AS SELECT * FROM {okuma}")
 
@@ -66,3 +66,39 @@ def dosya_bilgisi_goster(con, yol):
 
     print("İlk 5 satır:")
     con.sql("SELECT * FROM veri LIMIT 5").show()
+
+def kayit_yeri_sor(yol):
+    masaustu = Path.home() / "Desktop"
+
+    print("\n💾 Temizlenen dosya nereye kaydedilsin?")
+    print("  1. Masaüstü (varsayılan)")
+    print("  2. Orijinal dosyanın yanına")
+
+    while True:
+        secim = input("Seçiminiz (Enter = 1): ").strip()
+
+        if secim in ("", "1"):
+            if masaustu.exists():
+                return masaustu
+            print("⚠️ Masaüstü bulunamadı, orijinal dosyanın yanına kaydedilecek.")
+            return yol.parent
+
+        if secim == "2":
+            return yol.parent
+
+        print("❌ Lütfen 1 veya 2 girin.")
+
+
+def yeni_dosya_yolu(klasor, yol):
+    yeni = klasor / f"{yol.stem}_temiz{yol.suffix}"
+    sayac = 2
+    while yeni.exists():
+        yeni = klasor / f"{yol.stem}_temiz_{sayac}{yol.suffix}"
+        sayac += 1
+    return yeni
+
+
+def dosyayi_kaydet(con, yeni_yol):
+    guvenli_yol = str(yeni_yol).replace("'", "''")
+    bicim = yeni_yol.suffix.lower().lstrip(".")
+    con.execute(f"COPY veri TO '{guvenli_yol}' WITH (FORMAT {bicim}, HEADER true)")
