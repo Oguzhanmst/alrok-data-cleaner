@@ -18,7 +18,7 @@ def dosya_yolu_al():
 
         if not yol.exists():
             print("❌ Böyle bir dosya bulunamadı, tekrar deneyin.")
-            continue
+            continue #başa dönmek,
 
         if not yol.is_file():
             print("❌ Bu bir klasör, lütfen bir dosya seçin.")
@@ -37,7 +37,7 @@ def dosyayi_yukle(con, yol):
     uzanti = yol.suffix.lower()
 
     if uzanti == ".csv":
-        okuma = f"read_csv('{guvenli_yol}')"
+        okuma = f"read_csv('{guvenli_yol}', all_varchar = true)"
     elif uzanti == ".xlsx":
         con.execute("INSTALL excel")
         con.execute("LOAD excel")

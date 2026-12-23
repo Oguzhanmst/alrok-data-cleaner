@@ -7,6 +7,7 @@ import pyfiglet
 from menu import menu_goster, secim_al, temizligi_uygula
 
 
+
 def main():
 
     sirket_adi = pyfiglet.figlet_format("ALROK COMPANY")
@@ -22,7 +23,7 @@ def main():
         print("Görüşmek üzere! 👋")
         return
 
-    con = duckdb.connect()
+    con = duckdb.connect() #veritabanı baglantısı
 
     print(f"\n⏳ {yol.name} yükleniyor...")
     dosyayi_yukle(con, yol)

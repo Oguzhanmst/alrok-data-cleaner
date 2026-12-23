@@ -1,4 +1,4 @@
-from temizlik import TEMIZLIK_ADIMLARI
+from temizlik import TEMIZLIK_ADIMLARI, ONCE_CALISACAK_ADIMLAR
 
 def menu_goster():
     print("\n" + "-" * 40)
@@ -28,6 +28,11 @@ def secim_al():
 
         if not hatali:
             return secimler
+
+def sirayi_duzenle():
+    pass
+    # --------- BURADA KALDIM -------
+
 
 def temizligi_uygula(con,secimler):
     print("\n🧽 Dosya temizleniyor...")
