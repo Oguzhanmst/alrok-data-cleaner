@@ -5,7 +5,7 @@ from dosya_islemleri import (
 )
 import pyfiglet
 from menu import menu_goster, secim_al, temizligi_uygula
-
+import time
 
 
 def main():
@@ -36,7 +36,9 @@ def main():
         print("\nHiçbir işlem yapılmadı. Görüşmek üzere! 👋")
         return
 
+    baslangic = time.perf_counter()
     temizligi_uygula(con, secimler)
+    gecen_sure = time.perf_counter() - baslangic
 
     print("\n📋 Temizlenmiş verinin ilk 10 satırı:")
     con.sql("SELECT * FROM veri LIMIT 10").show()
@@ -52,6 +54,7 @@ def main():
     print("=" * 40)
     print(f"Dosya adı : {yeni_yol.name}")
     print(f"Konum     : {yeni_yol.parent}")
+    print(f"İşlem süresi : {gecen_sure:.3f} saniye")
 
 
 if __name__ == "__main__":
