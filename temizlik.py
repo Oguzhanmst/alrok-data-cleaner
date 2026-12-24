@@ -90,12 +90,46 @@ def sutun_adlarini_standartlastir(con):
     return f"{len(degisenler)} sütun adı düzenlendi:\n     " + "\n     ".join(degisenler)
 
 
+def bosluklari_temizle(con):
 
+    sutunlar = [(sutun[0], sutun[1]) for sutun in con.execute("DESCRIBE veri").fetchall()]
+
+    ilk_null_sayisi = 0
+
+    secilen = []
+    degisen = 0
+
+    for ad,tip in sutunlar:
+        if tip == "VARCHAR":
+            ifade = f'NULLIF(TRIM(regexp_replace("{ad}", \'\\s+\', \' \', \'g\')), \'\')'
+            secilen.append(f'{ifade} AS "{ad}"')
+            ilk_null_sayisi += con.execute(f'SELECT COUNT(*) FROM veri WHERE "{ad}" IS NULL').fetchall()[0][0] #Her sütun null sayısı
+            degisen += con.execute(f'SELECT COUNT(*) FROM veri WHERE "{ad}" IS DISTINCT FROM {ifade}').fetchall()[0][0]
+        else :
+            secilen.append(f'"{ad}"')
+
+    if degisen == 0:
+        return "Fazla boşluk bulunamadı, değişiklik yapılmadı."
+
+    sql_ifade = ",".join(secilen)
+    con.execute(f"CREATE OR REPLACE TABLE veri AS SELECT {sql_ifade} FROM veri")
+
+    mesaj = f"{degisen} hücrede fazla boşluk temizlendi"
+
+    toplanan = [con.execute(f'SELECT COUNT(*) FROM veri WHERE "{ad}" IS NULL').fetchall()[0][0] for ad,tip in sutunlar if tip == "VARCHAR"]
+    son_null_sayisi = sum(toplanan)
+    bosaltilan = son_null_sayisi - ilk_null_sayisi
+
+    if bosaltilan > 0:
+        mesaj += f" ({bosaltilan} hücre tamamen boşaltıldı)"
+
+    return mesaj
 
 TEMIZLIK_ADIMLARI = [
     ("Tekrar eden satırları sil", tekrar_eden_satirlari_sil),
     ("Boş satırları sil", bos_satirlari_sil),
     ("Sütun Adlarını Standartlaştır", sutun_adlarini_standartlastir),
+    ("Fazla boşlukları temizle", bosluklari_temizle),
 ]
 
 ONCE_CALISACAK_ADIMLAR = {sutun_adlarini_standartlastir}
